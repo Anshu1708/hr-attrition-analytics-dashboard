@@ -1,0 +1,37 @@
+{
+  "audit": {
+    "raw_rows": 1525,
+    "clean_rows": 1470,
+    "duplicate_employees_removed": 55,
+    "department_casing_whitespace_fixed": 342,
+    "location_typos_normalized": 305,
+    "currency_formatted_salaries_parsed": 340,
+    "negative_salary_signs_fixed": 8,
+    "age_outliers_imputed": 8,
+    "non_iso_hire_dates_standardized": 1024,
+    "boolean_variants_normalized": 225,
+    "missing_satisfaction_imputed": 12
+  },
+  "overall": {
+    "clean_employees": 1470,
+    "exits": 453,
+    "overall_attrition_pct": 30.8,
+    "avg_monthly_salary_inr": 76683.0,
+    "estimated_6m_replacement_cost_inr": 198264000
+  },
+  "highest_attrition_dept": {
+    "department": "Sales",
+    "attrition_pct": 38.8,
+    "exits": 135
+  },
+  "lowest_attrition_dept": {
+    "department": "Human Resources",
+    "attrition_pct": 21.2
+  },
+  "overtime_impact": {
+    "overtime_yes_attrition_pct": 47.1,
+    "overtime_no_attrition_pct": 23.7,
+    "risk_multiplier": 1.99
+  },
+  "under_1yr_attrition_pct": 42.4
+}

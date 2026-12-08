@@ -1,0 +1,1526 @@
+Employee_ID,Department,Location,Job_Level,Gender,Age,Hire_Date,Tenure_Years,Monthly_Income_INR,Overtime,Job_Satisfaction,Performance_Rating,Attrition
+EMP0001,Operations,Bengaluru,Senior,Female,28,28-04-2019,7.6,77500,No,1.0,4,No
+EMP0002, sales ,  BENGALURU ,Senior,Female,33,22 Mar 2023,3.7,87500,No,4.0,5,No
+EMP0003,Engineering,Bengaluru,Mid-Level,Male,29,08 Jul 2024,2.4,103500,Yes,3.0,4,No
+EMP0004, operations ,Bengaluru,Junior,Male,26,03-06-2022,4.5,33500,No,3.0,4,Yes
+EMP0005,Sales,Gandhinagar,Junior,Male,24,14-08-2024,2.3,35000,No,2.0,4,Yes
+EMP0006,Sales,Mumbai,Junior,Male,24,13-02-2021,5.8,36000,No,3.0,3,No
+EMP0007,ENGINEERING,Bengaluru,Lead,Female,35,14 Feb 2017,9.8,180000,No,3.0,4,No
+EMP0008, sales ,Bengaluru,Senior,Female,32,22 Mar 2020,6.7,84000,No,3.0,4,No
+EMP0009,Operations,Bengaluru,Lead,Female,34,2017-06-04,9.5,112500,Yes,3.0,5,Yes
+EMP0010,Engineering,Bengaluru,Mid-Level,Male,29,2020-06-03,6.5,82500,No,3.0,3,No
+EMP0011,Human Resources,Bengaluru,Junior,Male,31,09-07-2020,6.4,"₹34,500",N,4.0,3,No
+EMP0012,Human Resources,Mumbai,Senior,Female,34,15 Aug 2020,6.3,84000,No,3.0,4,Yes
+EMP0013,Engineering,Bengaluru,Mid-Level,Female,33,19 Sep 2024,2.2," 83,500 ",No,3.0,5,Yes
+EMP0014,Engineering,Mumbai,Mid-Level,Female,29,02-06-2024,2.5,93500,no,2.0,3,No
+EMP0015,OPERATIONS,Bengaluru,Junior,Male,33,14 Aug 2025,1.3,36000,No,3.0,4,Yes
+EMP0016,Finance, GANDHINAGAR,Mid-Level,Male,32,13-02-2021,5.8,INR 71000,No,2.0,3,No
+EMP0017,FINANCE,Bengaluru,Junior,Female,26,27-10-2022,4.1,41500,Yes,1.0,3,Yes
+EMP0018, finance ,Mumbai  ,Junior,Male,33,21 Mar 2026,0.7,46000, NO,1.0,3,No
+EMP0019,Human Resources,Mumbai,Senior,Female,34,03-06-2020,6.5,97500,yes,3.0,4,No
+EMP0020,Sales,Bengaluru,Mid-Level,Male,28,2023-09-20,3.2,74000,No,4.0,3,No
+EMP0021,Sales  ,Gandhinagar,Junior,Female,21,26 Oct 2025,1.1," 35,500 ",No,3.0,3,No
+EMP0022,Operations,Mumbai,Senior,Female,34,14-02-2017,9.8,80000,Yes,2.0,4,No
+EMP0023,Operations,mumbai ,Junior,Male,29,2020-04-27,6.6,31000,No,3.0,4,No
+EMP0024,Engineering,Mumbai,Mid-Level,Male,33,22 Mar 2021,5.7,"₹90,000",No,3.0,4,No
+EMP0025,Engineering, GANDHINAGAR,Mid-Level,Male,33,22 Mar 2021,5.7,88000,No,3.0,3,No
+EMP0026, finance ,Bengaluru,Lead,Female,38,2022-08-15,4.3,134000,N,2.0,2,No
+EMP0027,ENGINEERING,Gandhinagar,Senior,Male,27,15-08-2023,3.3,147500,No,4.0,5,No
+EMP0028,Finance,Bengaluru,Senior,Male,33,2023-04-27,3.6,INR 119000, NO,1.0,4,Yes
+EMP0029,SALES,Mumbai,Mid-Level,Female,30,14 Feb 2017,9.8,68500,yes,3.0,4,No
+EMP0030,Engineering,Bengaluru,Mid-Level,Female,29,2021-09-20,5.2,88500,No,3.0,3,Yes
+EMP0031,Operations,Gandhinagar,Mid-Level,Male,28,2024-07-08,2.4,53500,No,2.0,4,No
+EMP0032,Engineering,Mumbai  ,Mid-Level,Male,31,09 Jul 2020,6.4,84000,Yes,2.0,3,Yes
+EMP0033, operations ,Banglore,Mid-Level,Female,36,14-02-2017,9.8,INR 51000,Yes,3.0,4,No
+EMP0034,Human Resources  ,Gandhinagar,Senior,Non-Binary,33,2022-02-13,4.8," 85,500 ",No,3.0,3,No
+EMP0035,Sales,Gandhinagar,Mid-Level,Male,24,2017-02-14,9.8,70500,No,3.0,4,Yes
+EMP0036,Operations,Mumbai,Mid-Level,Female,27,28-04-2019,7.6,"₹46,500",Yes,3.0,3,Y
+EMP0037,Sales,Bengaluru,Mid-Level,Male,30,22 Mar 2020,6.7,65000,No,3.0,5,No
+EMP0038,Finance,bangalore,Senior,Male,31,2018-01-09,8.9,123000,No,2.0,5,No
+EMP0039,Human Resources,gandinagar,Lead,Male,36,2022-06-03,4.5,127000,No,4.0,4,Yes
+EMP0040,Finance,Mumbai,Senior,Male,32,22-03-2023,3.7,121000,No,3.0,2,Yes
+EMP0041,Finance,Bengaluru,Mid-Level,Male,28,2021-01-08,5.9,83000,yes,2.0,3,No
+EMP0042,Human Resources,Gandhinagar,Mid-Level,Male,28,15-08-2023,3.3,53500,Yes,1.0,3,Yes
+EMP0043,Operations,gandinagar,Junior,Female,21,2023-12-02,3.0,"₹34,000",No,3.0,4,No
+EMP0044,Sales,Mumbai,Senior,Male,36,03 Jun 2021,5.5,98500,No,2.0,4,Y
+EMP0045,Engineering,Banglore,Junior,Male,22,2025-04-26,1.6,56000,No,1.0,2,Yes
+EMP0046,Engineering,Mumbai,Junior,Male,21,2025-08-14,1.3,54000,No,4.0,4,No
+EMP0047, engineering ,Mumbai,Junior,Male,26,2026-02-12,0.8,49000,Yes,4.0,3,Yes
+EMP0048,Finance,Bengaluru,Senior,Female,36,14-02-2017,9.8,113000,No,4.0,3,No
+EMP0049,Operations,Bengaluru,Mid-Level,Male,31,09 Jul 2025,1.4,57000,Yes,2.0,2,No
+EMP0050,Engineering,Bengaluru,Mid-Level,Male,29,02 Dec 2020,6.0,96500,Yes,4.0,2,Yes
+EMP0051,Operations,Bengaluru,Mid-Level,Female,29,2022-01-08,4.9,55000,Yes,2.0,5,No
+EMP0052,Operations,mumbai ,Mid-Level,Male,28,20 Sep 2021,5.2," 59,500 ",No,1.0,3,No
+EMP0053,Human Resources  ,Bengaluru,Mid-Level,Female,29,26-04-2025,1.6,64500,No,3.0,4,No
+EMP0054,Engineering,Mumbai,Junior,Female,25,2025-06-02,1.5,60000,No,2.0,3,No
+EMP0055,Engineering,bangalore,Mid-Level,Male,30,2025-02-12,1.8,"₹82,000",No,2.0,5,No
+EMP0056,Engineering,Bengaluru,Mid-Level,Female,29,14-02-2024,2.8,101500,Yes,2.0,3,No
+EMP0057,Engineering,Bengaluru,Junior,Male,21,21 Mar 2024,2.7,53500,No,2.0,4,Yes
+EMP0058,Operations,mumbai ,Junior,Female,31,09 Jan 2020,6.9,29500,Yes,4.0,3,Yes
+EMP0059,Sales,bangalore,Junior,Male,22,04 Jun 2018,8.5,"₹41,000",No,3.0,3,No
+EMP0060,Human Resources,Bengaluru,Mid-Level,Male,29,21 Mar 2025,1.7," 61,000 ",Yes,2.0,5,No
+EMP0061, operations ,Gandhinagar,Junior,Female,22,21-03-2026,0.7,35500, YES ,3.0,4,No
+EMP0062,Engineering,Bengaluru,Mid-Level,Male,28,27 Oct 2023,3.1,100500,No,2.0,5,No
+EMP0063,Sales,Bengaluru,Mid-Level,Female,31,22-03-2023,3.7,66000,No,4.0,4,No
+EMP0064,Sales,Gandhinagar,Mid-Level,Female,31,26 Apr 2024,2.6,57500,yes,3.0,3,Yes
+EMP0065,Operations,Mumbai,Junior,Female,25,2024-08-14,2.3,37000,Yes,3.0,3,Yes
+EMP0066,Operations,Bengaluru,Lead,Male,36,03-06-2022,4.5,101500,No,3.0,5,No
+EMP0067,Engineering,Bengaluru,Senior,Female,31,02-12-2020,6.0,138000,No,4.0,4,No
+EMP0068,Operations,Bengaluru,Junior,Female,28,02-12-2023,3.0,36500,Yes,4.0,3,Yes
+EMP0069,Sales,Gandhinagar,Lead,Non-Binary,39,27-10-2020,6.1,134000,No,4.0,3,Yes
+EMP0070,Operations,Mumbai,Lead,Male,43,03-06-2021,5.5,109000,No,1.0,3,No
+EMP0071, operations ,Mumbai,Mid-Level,Female,29,14-02-2017,9.8,46000,yes,3.0,3,Yes
+EMP0072,Engineering,Bengaluru,Senior,Female,33,03-12-2017,9.0,128500,Yes,3.0,3,No
+EMP0073,Engineering,Mumbai,Junior,Male,24,2025-06-02,1.5,51500,No,4.0,3,No
+EMP0074,Finance  ,Bengaluru,Junior,Female,24,02-12-2020,6.0,51000,No,4.0,4,Yes
+EMP0075,Finance,Gandhinagar,Mid-Level,Male,30,14 Aug 2024,2.3," 65,500 ",No,1.0,4,Yes
+EMP0076,HUMAN RESOURCES,Bengaluru,Junior,Female,21,13-02-2021,5.8,36000, YES ,2.0,3,Yes
+EMP0077,Operations,Bengaluru,Senior,Female,26,2023-08-15,3.3,87000,Y,1.0,4,No
+EMP0078,Engineering,mumbai ,Mid-Level,Female,27,08 Jan 2021,5.9,90500,No,4.0,3,No
+EMP0079,Finance,Gandhinagar,Mid-Level,Male,32,2019-09-21,7.2,73500,No,2.0,5,No
+EMP0080,Engineering,Bengaluru,Mid-Level,Male,28,28 Apr 2021,5.6,101500,No,3.0,3,No
+EMP0081,Human Resources,Bengaluru,Lead,Female,38,15 Aug 2022,4.3,"₹124,000",No,1.0,4,No
+EMP0082, finance ,Bengaluru,Mid-Level,Male,28,2017-02-14,9.8,89000,No,,4,No
+EMP0083,Finance,Gandhinagar,Mid-Level,Non-Binary,26,27 Oct 2023,3.1,84500,N,1.0,3,No
+EMP0084,SALES,Gandhinagar,Junior,Female,25,15 Aug 2023,3.3,INR 37000,Yes,3.0,3,Yes
+EMP0085, human resources ,Bengaluru,Mid-Level,Female,28,2023-06-03,3.5,68500, NO,3.0,2,No
+EMP0086,Finance,Bengaluru,Junior,Female,26,2025-04-26,1.6," 47,000 ",No,2.0,4,Yes
+EMP0087,Finance,Gandhinagar,Senior,Female,35,2017-02-14,9.8,116500,Yes,3.0,4,No
+EMP0088, sales ,Banglore,Mid-Level,Male,26,2020-12-02,6.0,56000,No,3.0,5,Yes
+EMP0089,Engineering,Bengaluru,Junior,Male,27,20-09-2023,3.2,63500,N,2.0,4,No
+EMP0090,Sales,Mumbai,Mid-Level,Female,28,02-12-2023,3.0,64000,Yes,3.0,4,Yes
+EMP0091,SALES,Gandhinagar,Mid-Level,Non-Binary,25,2022-09-20,4.2,59500,No,3.0,2,No
+EMP0092,Engineering,Mumbai,Mid-Level,Female,33,20-09-2022,4.2,98500,No,2.0,4,No
+EMP0093, sales ,Mumbai  ,Mid-Level,Male,24,2025-04-26,1.6,INR 73500,Yes,3.0,4,Yes
+EMP0094,OPERATIONS,Gandhinagar,Junior,Male,21,19-09-2025,1.2,33500,Yes,1.0,3,No
+EMP0095, sales ,Mumbai,Junior,Male,26,19-09-2025,1.2,38000,No,3.0,3,Yes
+EMP0096,HUMAN RESOURCES,Gandhinagar,Mid-Level,Female,25,14-02-2017,9.8,58500,No,4.0,5,Yes
+EMP0097,Finance,Bengaluru,Junior,Female,21,2022-02-13,4.8,49500,No,2.0,3,No
+EMP0098,Engineering,Mumbai,Mid-Level,Female,27,2025-01-07,1.9,106000,Yes,2.0,4,Yes
+EMP0099,Engineering,Bengaluru,Mid-Level,Male,28,2022-07-09,4.4,79000,No,2.0,4,No
+EMP0100,Engineering,Bengaluru,Senior,Male,37,2020-12-02,6.0,145000,No,4.0,3,No
+EMP0101,Operations,Mumbai,Junior,Male,21,2025-04-26,1.6,37000,No,4.0,3,No
+EMP0102,Sales,Banglore,Senior,Male,32,15 Aug 2023,3.3," 109,500 ",No,2.0,4,No
+EMP0103,Operations,Mumbai,Junior,Female,28,2020-09-20,6.2," 35,500 ",No,3.0,5,No
+EMP0104,Sales,Gandhinagar,Mid-Level,Female,27,26-04-2025,1.6,59000,No,3.0,4,No
+EMP0105,Operations,Gandhinagar,Lead,Male,39,14-02-2017,9.8,119000,Yes,2.0,4,No
+EMP0106,Operations,Mumbai,Junior,Male,22,02 Jun 2025,1.5,INR 36500,No,2.0,2,Yes
+EMP0107,Operations,Mumbai,Junior,Male,24,2025-08-14,1.3,35000,Yes,4.0,2,No
+EMP0108,ENGINEERING,Mumbai,Senior,Male,36,2022-12-02,4.0,"₹131,500",No,4.0,5,No
+EMP0109,Engineering,Mumbai,Mid-Level,Female,29,27-04-2023,3.6,92500,No,3.0,4,No
+EMP0110,Engineering,Mumbai,Junior,Female,23,2025-08-14,1.3,61500,No,2.0,3,No
+EMP0111,Operations,Gandhinagar,Mid-Level,Male,25,14-02-2017,9.8,51500,No,3.0,2,Yes
+EMP0112,Operations,Gandhinagar,Mid-Level,Female,30,22-03-2023,3.7,46000,No,3.0,4,No
+EMP0113, human resources ,Gandhinagar ,Junior,Male,21,14-08-2026,0.3,31500,No,3.0,4,No
+EMP0114,Sales,Mumbai,Junior,Female,25,21-03-2024,2.7,38000,No,2.0,5,Yes
+EMP0115,Operations,Mumbai,Lead,Male,40,2017-02-14,9.8,119000,Yes,4.0,3,No
+EMP0116,Sales,Gandhinagar,Mid-Level,Female,26,2024-02-14,2.8," 64,000 ",Yes,4.0,3,Yes
+EMP0117,Engineering,Bengaluru,Junior,Female,24,2021-08-15,5.3,INR 57000,Yes,3.0,4,Yes
+EMP0118, engineering ,Bengaluru,Mid-Level,Female,25,02-12-2020,6.0,INR 89500,No,3.0,3,No
+EMP0119,Operations, BOMBAY,Senior,Female,37,09-01-2018,8.9,71500,No,1.0,3,No
+EMP0120,Human Resources,Bengaluru,Lead,Female,38,2017-02-14,9.8,117000,No,4.0,5,Yes
+EMP0121,ENGINEERING,Mumbai,Junior,Female,21,2024-12-01,2.0,62500,No,4.0,3,No
+EMP0122,Engineering  ,Mumbai,Mid-Level,Female,27,09 Jan 2018,8.9," 108,000 ",No,3.0,3,No
+EMP0123,Engineering  ,Bengaluru,Senior,Male,31,27-04-2023,3.6," 155,500 ",No,1.0,4,No
+EMP0124,Sales,Bengaluru,Mid-Level,Male,29,2021-09-20,5.2,55500,Yes,1.0,4,Yes
+EMP0125,Operations,Bengaluru,Mid-Level,Male,27,21 Mar 2025,1.7,54500,No,1.0,5,No
+EMP0126,Engineering,Gandhinagar,Mid-Level,Male,25,28 Oct 2019,7.1," 88,500 ", YES ,4.0,3,No
+EMP0127,Engineering,Gandhinagar,Junior,Male,26,02 Dec 2023,3.0,64500,No,3.0,3,No
+EMP0128,Engineering,Bengaluru,Junior,Male,27,12 Feb 2025,1.8,55500,Yes,2.0,4,Yes
+EMP0129,Engineering,Mumbai,Mid-Level,Male,25,02-06-2025,1.5,103000,Yes,1.0,4,No
+EMP0130,Engineering,gandinagar,Mid-Level,Male,32,26-04-2025,1.6,82500,No,1.0,3,Yes
+EMP0131,Engineering,Bengaluru,Junior,Male,22,09-07-2021,5.4,59000,No,3.0,5,No
+EMP0132,Sales,Mumbai,Senior,Male,32,2023-02-13,3.8,101500,No,1.0,4,yes
+EMP0133,Sales,Bengaluru,Mid-Level,Male,30,2023-09-20,3.2,64000,No,4.0,3,No
+EMP0134, sales ,Gandhinagar,Mid-Level,Female,29,2023-09-20,3.2,58000,No,4.0,5,No
+EMP0135,Engineering,Gandhinagar,Senior,Male,31,28-10-2018,8.1," 146,000 ",Yes,2.0,3,Yes
+EMP0136,Sales,Bengaluru,Junior,Non-Binary,27,15 Aug 2023,3.3,35500,No,1.0,5,No
+EMP0137,Sales,Bengaluru,Senior,Male,35,2023-07-09,3.4,101500, YES ,2.0,4,Yes
+EMP0138,Sales,Bengaluru,Junior,Male,25,2024-03-21,2.7,39000,Yes,3.0,3,Yes
+EMP0139,Human Resources,Mumbai,Junior,Male,27,08-01-2021,5.9,32500,No,3.0,3,No
+EMP0140,Operations,Mumbai,Senior,Female,35,2017-02-14,9.8," 76,500 ",Yes,3.0,5,Yes
+EMP0141,Engineering,Bengaluru,Lead,Female,34,04 Jun 2019,7.5,157000,No,3.0,2,Yes
+EMP0142,Engineering,Gandhinagar,Mid-Level,Female,31,27-04-2020,6.6,87500,no,2.0,3,Y
+EMP0143,Engineering,Bengaluru,Lead,Male,44,09-07-2021,5.4,201500,No,2.0,4,Yes
+EMP0144,Engineering,Bengaluru,Senior,Male,37,09 Jul 2023,3.4,118000,No,1.0,4,Yes
+EMP0145,Sales,Mumbai,Junior,Female,26,07-01-2026,0.9,37500,No,3.0,4,No
+EMP0146, engineering ,Bengaluru,Mid-Level,Male,22,2024-08-14,2.3,86000,Y,4.0,4,Yes
+EMP0147,Operations,Mumbai,Mid-Level,Male,31,2023-06-03,3.5,54500,Yes,3.0,3,No
+EMP0148,Sales,Banglore,Junior,Female,30,02 Jun 2024,2.5," 35,500 ",No,3.0,4,Yes
+EMP0149,Human Resources,Mumbai,Junior,Female,25,2023-02-13,3.8,34500,No,3.0,4,No
+EMP0150,Operations,Mumbai,Junior,Male,26,15 Aug 2020,6.3,33500,No,3.0,2,No
+EMP0151,Sales,Gandhinagar,Junior,Male,24,28-04-2019,7.6,37000,No,3.0,3,No
+EMP0152,Sales,Mumbai,Senior,Male,39,09-07-2023,3.4,110000,Yes,2.0,3,Yes
+EMP0153,Finance,Bengaluru,Mid-Level,Female,30,02 Jun 2025,1.5,INR 79000,No,3.0,5,No
+EMP0154,Finance,Bengaluru,Junior,Female,23,2022-08-15,4.3,"₹42,500",No,3.0,3,Yes
+EMP0155,Engineering,Gandhinagar,Mid-Level,Female,28,12 Feb 2025,1.8,"₹97,500",No,4.0,5,No
+EMP0156,FINANCE,Bengaluru,Junior,Male,25,2022-03-22,4.7,46000,No,3.0,3,No
+EMP0157,Operations,Mumbai,Junior,Female,27,2024-12-01,2.0,34500, NO,3.0,2,No
+EMP0158,Operations,mumbai ,Junior,Male,25,27-04-2023,3.6," 36,500 ",No,3.0,4,yes
+EMP0159,Engineering,Bengaluru,Mid-Level,Male,30,04-06-2017,9.5,106000,No,2.0,3,Yes
+EMP0160,Operations,Bengaluru,Junior,Female,21,15-08-2022,4.3,INR 33000,Yes,4.0,5,No
+EMP0161,Human Resources  ,Mumbai,Lead,Male,41,2021-03-22,5.7,107500,No,2.0,4,Yes
+EMP0162,Sales,Bengaluru,Senior,Male,37,15-08-2020,6.3,108000,No,2.0,5,No
+EMP0163,Sales,Mumbai,Senior,Male,38,27-04-2023,3.6,107000,No,2.0,3,No
+EMP0164,Engineering,Gandhinagar,Mid-Level,Female,27,2023-07-09,3.4,93000,No,3.0,4,No
+EMP0165,Operations,Bengaluru,Senior,Male,32,27-10-2022,4.1,88000, NO,2.0,5,No
+EMP0166,Finance,gandinagar,Mid-Level,Male,26,22 Mar 2022,4.7,"₹69,500",No,2.0,5,No
+EMP0167, sales ,Mumbai,Junior,Male,24,2024-01-08,2.9,43500, YES ,2.0,3,No
+EMP0168,Sales,Bengaluru,Junior,Male,24,03 Jun 2021,5.5,45000,No,1.0,4,Yes
+EMP0169,Engineering,Bengaluru,Senior,Female,31,2017-08-16,9.3,INR 146500,No,3.0,5,No
+EMP0170,Human Resources,Gandhinagar,Mid-Level,Female,21,2025-06-02,1.5,64000,No,1.0,5,No
+EMP0171,ENGINEERING,Bengaluru,Mid-Level,Male,24,27 Oct 2021,5.1,90500,No,4.0,4,No
+EMP0172,Operations,Banglore,Mid-Level,Female,36,01-12-2024,2.0,"₹49,000",Yes,1.0,4,Yes
+EMP0173,Engineering,Gandhinagar,Junior,Female,21,28-04-2017,9.6,"₹66,500",No,1.0,4,No
+EMP0174,Engineering,Gandhinagar,Mid-Level,Female,31,02 Dec 2023,3.0,80500,No,2.0,3,No
+EMP0175,Operations,Bengaluru,Junior,Female,25,09 Jul 2021,5.4,35500,No,2.0,4,No
+EMP0176,SALES,Banglore,Junior,Male,28,2021-12-02,5.0,"₹42,000",No,1.0,5,No
+EMP0177,SALES,Banglore,Junior,Male,27,26 Apr 2026,0.6,46000,No,1.0,3,Yes
+EMP0178,Engineering,mumbai ,Junior,Female,26,19 Sep 2025,1.2,56000,No,,3,No
+EMP0179, engineering , GANDHINAGAR,Mid-Level,Male,29,21-03-2025,1.7,108500,No,3.0,2,Yes
+EMP0180,Operations,gandinagar,Junior,Male,25,19 Sep 2025,1.2,30500,No,1.0,3,Yes
+EMP0181,ENGINEERING, BOMBAY,Lead,Female,39,16 Aug 2019,7.3,173500,Yes,3.0,5,Yes
+EMP0182,Operations,Bengaluru,Mid-Level,Male,27,2023-12-02,3.0,47000,Yes,3.0,3,No
+EMP0183,Finance,Gandhinagar,Junior,Male,30,26 Oct 2025,1.1,43000,Yes,3.0,2,No
+EMP0184,Sales,Gandhinagar,Mid-Level,Male,32,2024-12-01,2.0,"₹70,500",No,2.0,4,Yes
+EMP0185,Finance,Mumbai,Mid-Level,Male,31,2017-02-14,9.8,75000,yes,2.0,3,No
+EMP0186,FINANCE,Gandhinagar,Mid-Level,Female,27,22-03-2023,3.7,80500,Yes,3.0,5,Yes
+EMP0187,Operations,Mumbai,Mid-Level,Female,27,2024-07-08,2.4," 57,500 ",No,3.0,3,No
+EMP0188,Operations,Gandhinagar,Junior,Female,32,09-07-2023,3.4,32500,No,3.0,3,Yes
+EMP0189,Operations,Gandhinagar,Junior,Male,32,27-10-2021,5.1,30000,No,2.0,4,No
+EMP0190,Finance,Mumbai,Mid-Level,Male,27,15 Aug 2022,4.3,70000,Yes,4.0,3,No
+EMP0191,Engineering, BOMBAY,Junior,Male,22,22 Mar 2022,4.7,61500,No,1.0,4,No
+EMP0192,Engineering,Bengaluru,Mid-Level,Male,28,2017-12-03,9.0,INR 80500,No,1.0,5,No
+EMP0193,Engineering,Bengaluru,Lead,Male,41,2020-04-27,6.6,INR 165000,No,4.0,4,Yes
+EMP0194, engineering ,Mumbai,Junior,Non-Binary,22,26-10-2025,1.1,51000,No,3.0,4,Yes
+EMP0195,Operations  ,Bengaluru,Senior,Male,34,2022-04-28,4.6,70500,No,3.0,3,Yes
+EMP0196,Engineering,Gandhinagar,Mid-Level,Female,30,2022-03-22,4.7,101500,Yes,4.0,3,No
+EMP0197,Engineering  ,Bengaluru,Junior,Male,29,2024-01-08,2.9,62500,No,1.0,4,No
+EMP0198,OPERATIONS,Gandhinagar,Junior,Female,22,2026-07-08,0.4,29000,No,3.0,3,No
+EMP0199,Engineering,Mumbai,Mid-Level,Female,26,19-09-2024,2.2,105000,No,4.0,3,No
+EMP0200,Engineering,Mumbai  ,Junior,Male,27,2026-06-02,0.5,58000, YES ,1.0,4,Yes
+EMP0201,OPERATIONS,Gandhinagar ,Mid-Level,Female,32,2024-04-26,2.6,45500,Yes,3.0,3,yes
+EMP0202,Sales,mumbai ,Mid-Level,Male,32,08-01-2024,2.9,55500,No,3.0,3,No
+EMP0203, engineering ,Banglore,Mid-Level,Male,32,09 Jul 2023,3.4,"₹81,000",No,2.0,4,No
+EMP0204,Finance,Gandhinagar,Senior,Male,37,02 Dec 2022,4.0,97500,Yes,2.0,5,Yes
+EMP0205,SALES,Bengaluru,Senior,Male,26,2022-08-15,4.3,105000,No,3.0,4,No
+EMP0206,Sales,gandinagar,Mid-Level,Female,33,26-10-2024,2.1,62000,No,2.0,4,No
+EMP0207,Finance,Bengaluru,Mid-Level,Male,29,14 Feb 2017,9.8,86500,No,2.0,5,No
+EMP0208,Sales,Banglore,Junior,Female,28,26-04-2026,0.6,35500,No,1.0,5,No
+EMP0209,Finance,Mumbai,Mid-Level,Male,29,2023-08-15,3.3,66500, NO,3.0,3,No
+EMP0210,Finance,Bengaluru,Mid-Level,Male,30,2023-06-03,3.5,85500, YES ,4.0,5,No
+EMP0211,Engineering,Bengaluru,Junior,Female,26,12-02-2026,0.8,-55000,Yes,4.0,3,No
+EMP0212,SALES,Bengaluru,Junior,Non-Binary,24,2019-02-14,7.8,40000,No,4.0,2,No
+EMP0213,Engineering,Bengaluru,Lead,Male,35,2020-10-27,6.1,201500,No,3.0,4,No
+EMP0214,Sales  ,Gandhinagar,Senior,Female,39,27-10-2022,4.1,107500,No,1.0,4,No
+EMP0215,Finance,Bengaluru,Mid-Level,Male,29,08-01-2023,3.9,82000,No,4.0,3,No
+EMP0216,Human Resources  ,Mumbai,Mid-Level,Male,27,21 Mar 2025,1.7,59500,N,2.0,3,No
+EMP0217,Sales,Bengaluru,Mid-Level,Female,33,2022-12-02,4.0,66000,Yes,4.0,3,No
+EMP0218,Human Resources,Bengaluru,Senior,Female,37,2022-03-22,4.7,87500,No,4.0,3,No
+EMP0219,Engineering,Mumbai,Senior,Female,37,27 Apr 2023,3.6,130500,No,1.0,4,No
+EMP0220,Operations,Bengaluru,Senior,Female,33,14-02-2017,9.8,78000,No,2.0,4,No
+EMP0221, engineering ,Mumbai,Senior,Female,35,02-12-2020,6.0,"₹126,500",No,3.0,3,No
+EMP0222,Engineering,Gandhinagar,Senior,Female,33,03-06-2020,6.5,144000,Yes,4.0,3,Yes
+EMP0223,Operations,Gandhinagar,Junior,Male,28,28 Apr 2019,7.6,36000,N,1.0,4,Yes
+EMP0224,ENGINEERING,Mumbai,Mid-Level,Male,33,2020-02-14,6.8,85000,N,2.0,3,No
+EMP0225,Human Resources,Mumbai,Mid-Level,Male,31,2023-02-13,3.8,56500,Yes,3.0,3,No
+EMP0226,Engineering,Gandhinagar,Junior,Male,32,26 Oct 2025,1.1,51000,N,2.0,3,yes
+EMP0227,OPERATIONS,Bengaluru,Junior,Male,24,02 Dec 2022,4.0,35000,No,3.0,3,Yes
+EMP0228,Operations,Mumbai,Senior,Female,38,15 Aug 2023,3.3,82000,No,3.0,5,No
+EMP0229,Human Resources,Bengaluru,Mid-Level,Female,27,09-07-2023,3.4,68000,No,2.0,4,No
+EMP0230,Finance,Gandhinagar,Junior,Female,25,2018-04-28,8.6,48000,No,1.0,3,No
+EMP0231,Engineering,Mumbai,Junior,Non-Binary,21,21-03-2026,0.7,58500,Yes,4.0,2,Yes
+EMP0232,Finance,Gandhinagar,Mid-Level,Male,29,04-06-2017,9.5," 71,000 ",Yes,4.0,4,No
+EMP0233,Engineering  ,Bengaluru,Junior,Male,27,2025-04-26,1.6,"₹54,000",No,3.0,4,Yes
+EMP0234,Operations,Mumbai,Senior,Male,34,14-02-2020,6.8,76500,Yes,2.0,3,Yes
+EMP0235,Operations,Gandhinagar,Junior,Male,23,20-09-2021,5.2,"₹32,500",No,3.0,4,No
+EMP0236,Operations,Gandhinagar,Mid-Level,Female,29,2020-01-09,6.9,52000,No,2.0,3,Yes
+EMP0237,Sales,Gandhinagar,Junior,Male,26,22 Mar 2020,6.7,41500,Yes,2.0,5,Yes
+EMP0238, human resources ,Bengaluru,Junior,Female,24,19-09-2024,2.2,36500,No,3.0,5,No
+EMP0239,Engineering,Gandhinagar,Mid-Level,Male,32,2023-09-20,3.2,85000,No,1.0,3,Yes
+EMP0240,Finance,Mumbai,Mid-Level,Female,28,27 Oct 2022,4.1,73000,No,2.0,3,No
+EMP0241,Sales  ,Mumbai,Junior,Male,26,2023-12-02,3.0,41500,Yes,3.0,5,No
+EMP0242,Sales,Bengaluru,Junior,Male,23,03-12-2017,9.0,35500,Yes,2.0,5,No
+EMP0243,Operations,bangalore,Mid-Level,Non-Binary,30,02-06-2024,2.5,INR 56500,No,1.0,3,Yes
+EMP0244,Engineering,Gandhinagar ,Junior,Male,29,2026-04-26,0.6,50500,yes,3.0,3,Yes
+EMP0245,HUMAN RESOURCES,Mumbai,Lead,Male,40,02 Dec 2020,6.0,113500,Yes,1.0,2,Yes
+EMP0246,Engineering,Gandhinagar,Junior,Male,23,14 Aug 2025,1.3,"₹59,500",Yes,1.0,5,No
+EMP0247,Engineering,Bengaluru,Senior,Female,37,23-03-2017,9.7,"₹139,500",No,4.0,3,No
+EMP0248,Finance,Bengaluru,Senior,Male,34,2023-01-08,3.9,105500,No,2.0,3,No
+EMP0249,SALES,Mumbai,Senior,Male,33,28 Apr 2018,8.6,86500,No,3.0,5,No
+EMP0250,Engineering,Banglore,Mid-Level,Male,31,21-03-2025,1.7,83500,No,3.0,4,No
+EMP0251,Human Resources,Gandhinagar,Mid-Level,Male,27,01-12-2024,2.0,54000,No,2.0,4,No
+EMP0252,Engineering,Gandhinagar,Mid-Level,Male,30,2025-01-07,1.9,94500,No,4.0,4,No
+EMP0253,Operations,Mumbai,Junior,Male,23,2025-07-09,1.4,29500,No,4.0,3,No
+EMP0254, operations ,Bengaluru,Mid-Level,Male,29,2024-04-26,2.6,51000,no,4.0,4,No
+EMP0255,Sales  ,Bengaluru,Junior,Male,28,2025-02-12,1.8,35000,No,4.0,2,No
+EMP0256,Operations,Bengaluru,Junior,Male,25,20-09-2023,3.2,31000,No,4.0,4,No
+EMP0257,FINANCE,Mumbai,Junior,Female,21,08 Jul 2024,2.4,41500,No,1.0,3,No
+EMP0258,Sales  ,Bengaluru,Senior,Male,40,2022-07-09,4.4,"₹104,000",No,3.0,3,No
+EMP0259,SALES,  BENGALURU ,Mid-Level,Male,27,26 Oct 2024,2.1,55500,No,2.0,4,Yes
+EMP0260,Engineering,Mumbai,Junior,Female,26,02-06-2026,0.5,59000,Yes,4.0,3,No
+EMP0261,Engineering  ,Mumbai,Junior,Male,26,12 Feb 2025,1.8,64500,Yes,3.0,3,Yes
+EMP0262,Engineering,Mumbai  ,Mid-Level,Male,31,14-02-2017,9.8,INR 93000,No,4.0,4,No
+EMP0263,Engineering,gandinagar,Junior,Male,32,07-01-2025,1.9,"₹53,000",No,4.0,3,No
+EMP0264,Sales,Gandhinagar,Mid-Level,Male,27,14 Feb 2024,2.8,55500,No,2.0,5,Yes
+EMP0265,Finance,Banglore,Senior,Male,38,2017-09-22,9.2,126500,N,2.0,4,No
+EMP0266,Finance, BOMBAY,Junior,Female,22,20-09-2023,3.2," 41,000 ",No,1.0,2,No
+EMP0267,Operations,Mumbai,Senior,Female,35,28-04-2021,5.6,67500,Yes,3.0,2,No
+EMP0268,Engineering, GANDHINAGAR,Mid-Level,Female,28,27 Oct 2022,4.1,87500,No,3.0,3,Yes
+EMP0269,Finance,Bengaluru,Mid-Level,Male,26,2022-08-15,4.3,69000,No,2.0,5,No
+EMP0270,Sales,Bengaluru,Junior,Female,26,13-02-2023,3.8,37500,No,1.0,4,No
+EMP0271,Engineering,  BENGALURU ,Junior,Female,26,02-06-2024,2.5,49000,No,1.0,4,No
+EMP0272,Sales,bangalore,Junior,Male,24,2025-06-02,1.5,-41500,N,2.0,4,No
+EMP0273,Finance,Mumbai,Junior,Male,25,2023-04-27,3.6,55000,No,4.0,2,No
+EMP0274,Operations,Bengaluru,Senior,Male,33,09 Jan 2020,6.9,70500,No,1.0,3,No
+EMP0275,Engineering,Gandhinagar,Mid-Level,Male,34,2022-08-15,4.3,102500, NO,3.0,3,No
+EMP0276,Sales  ,Gandhinagar,Senior,Non-Binary,199,20-09-2023,3.2,107500,yes,3.0,3,No
+EMP0277,Sales,Bengaluru,Senior,Male,32,10-07-2018,8.4,90500,no,1.0,3,No
+EMP0278,Operations,Mumbai,Senior,Male,30,14-02-2017,9.8,INR 74000,Yes,4.0,4,No
+EMP0279,Engineering,Banglore,Junior,Male,27,02 Jun 2025,1.5,53500,no,4.0,3,No
+EMP0280,Engineering,Mumbai,Senior,Female,35,09-07-2023,3.4,INR 152500,No,2.0,3,Yes
+EMP0281,Finance,Bengaluru,Mid-Level,Female,30,2019-07-10,7.4,82000,Yes,1.0,3,No
+EMP0282,Human Resources,Gandhinagar,Senior,Male,39,15-08-2020,6.3,86000,Yes,4.0,3,Yes
+EMP0283,Operations,Gandhinagar,Junior,Female,21,14-08-2025,1.3,INR 34500,No,2.0,5,No
+EMP0284,Sales,Bengaluru,Lead,Female,37,22 Mar 2022,4.7,115000,No,2.0,4,Yes
+EMP0285, sales ,Gandhinagar,Junior,Male,21,14-08-2026,0.3,47000,No,2.0,2,No
+EMP0286,Engineering  ,Bengaluru,Mid-Level,Female,29,19 Sep 2024,2.2,106000,No,3.0,3,No
+EMP0287,Finance,Bengaluru,Junior,Male,26,22 Mar 2023,3.7,INR 42500,No,1.0,3,Yes
+EMP0288,Sales,Bengaluru,Mid-Level,Female,30,04 Jun 2019,7.5,63000,Yes,4.0,4,No
+EMP0289,Human Resources,Gandhinagar,Mid-Level,Male,28,2025-01-07,1.9,56500,Yes,2.0,3,No
+EMP0290,Sales,Gandhinagar,Mid-Level,Male,31,2024-07-08,2.4,62000,Yes,1.0,4,No
+EMP0291,Human Resources,Bengaluru,Junior,Female,33,2025-12-01,1.0,"₹33,500",Yes,3.0,3,Yes
+EMP0292,Finance,Bengaluru,Junior,Male,21,2025-02-12,1.8,55500,No,3.0,4,Yes
+EMP0293,Engineering,gandinagar,Mid-Level,Male,30,14-02-2017,9.8,79500,No,3.0,2,Yes
+EMP0294,Human Resources,Gandhinagar,Lead,Female,36,28 Oct 2018,8.1," 98,000 ",Yes,3.0,4,Yes
+EMP0295,Operations,Bengaluru,Junior,Male,23,03 Jun 2022,4.5,32000,No,3.0,3,No
+EMP0296,Sales,Banglore,Junior,Male,27,15-08-2022,4.3,43000,No,3.0,3,No
+EMP0297,Operations,  BENGALURU ,Mid-Level,Female,32,02-12-2023,3.0,47500,Yes,1.0,2,No
+EMP0298,Engineering, GANDHINAGAR,Junior,Female,32,2020-07-09,6.4,66500,No,1.0,3,No
+EMP0299,Engineering,Mumbai,Mid-Level,Male,26,15-08-2023,3.3,86500,No,3.0,4,No
+EMP0300,Sales,Bengaluru,Junior,Female,29,19 Sep 2025,1.2,47000,Yes,2.0,4,Yes
+EMP0301, engineering , GANDHINAGAR,Senior,Female,38,09-07-2021,5.4,"₹142,000",Yes,3.0,5,No
+EMP0302,Human Resources,Bengaluru,Senior,Female,35,23-03-2017,9.7,INR 81500,No,2.0,3,No
+EMP0303,Engineering,Mumbai,Mid-Level,Female,29,27-10-2022,4.1,97500,Yes,3.0,3,Yes
+EMP0304,Operations,Mumbai,Mid-Level,Female,23,20 Sep 2023,3.2,48500,Yes,2.0,5,No
+EMP0305,Sales,Bengaluru,Junior,Male,28,2026-03-21,0.7,35000,Yes,3.0,4,Yes
+EMP0306,FINANCE,Mumbai,Senior,Male,36,2023-08-15,3.3,103500,No,3.0,3,No
+EMP0307,Operations,Bengaluru,Junior,Male,27,2024-09-19,2.2,29500,Yes,4.0,4,Yes
+EMP0308,Sales,Bengaluru,Senior,Male,31,2017-02-14,9.8,109500,No,3.0,4,No
+EMP0309,SALES,Bengaluru,Mid-Level,Male,29,14 Feb 2017,9.8,59000,Yes,3.0,4,No
+EMP0310,ENGINEERING,Banglore,Junior,Non-Binary,28,02 Jun 2025,1.5,57000,Yes,2.0,5,No
+EMP0311,Engineering,Bengaluru,Junior,Male,24,23-03-2019,7.7,54000,No,2.0,4,No
+EMP0312,Human Resources,Bengaluru,Mid-Level,Male,23,22 Mar 2023,3.7,51000,Yes,3.0,4,No
+EMP0313,Sales,mumbai ,Mid-Level,Male,21,2024-04-26,2.6,72500,No,4.0,4,No
+EMP0314,Engineering,bangalore,Mid-Level,Female,31,02-12-2023,3.0,106500,No,1.0,5,No
+EMP0315,Sales,Gandhinagar,Mid-Level,Male,24,2024-12-01,2.0,58500,N,2.0,5,yes
+EMP0316,Finance,Gandhinagar ,Mid-Level,Male,32,2023-03-22,3.7,INR 87000,no,3.0,5,No
+EMP0317,Engineering,Gandhinagar ,Mid-Level,Male,24,2022-12-02,4.0,100500,Yes,3.0,3,No
+EMP0318,Finance,Bengaluru,Junior,Male,23,2026-08-14,0.3," 46,500 ",No,3.0,4,Yes
+EMP0319,OPERATIONS,gandinagar,Junior,Female,25,2020-03-22,6.7,INR 33500, NO,3.0,3,No
+EMP0320,Human Resources,bangalore,Junior,Male,21,20-09-2022,4.2,35000,N,3.0,3,Yes
+EMP0321,SALES,  BENGALURU ,Junior,Male,28,13-02-2023,3.8,43000,No,3.0,3,No
+EMP0322,Engineering,Bengaluru,Junior,Male,24,14-02-2020,6.8,58000,Yes,4.0,3,Yes
+EMP0323,Sales,Bengaluru,Mid-Level,Female,30,14-02-2017,9.8,73000,Yes,2.0,2,No
+EMP0324,Finance  ,Bengaluru,Senior,Female,36,2020-12-02,6.0,132000,No,2.0,5,No
+EMP0325,Operations,Bengaluru,Mid-Level,Female,31,14-02-2017,9.8,49000,No,2.0,5,Y
+EMP0326,Human Resources,Bengaluru,Junior,Male,27,01-12-2024,2.0,35500, NO,2.0,4,Yes
+EMP0327,Engineering,Bengaluru,Junior,Female,22,2018-06-04,8.5,53500,No,3.0,4,No
+EMP0328,Engineering,Bengaluru,Junior,Female,28,20 Sep 2023,3.2,61000,Yes,3.0,4,Yes
+EMP0329,Human Resources,Gandhinagar,Mid-Level,Male,27,09-07-2022,4.4,66500,Yes,4.0,3,No
+EMP0330,Human Resources,Bengaluru,Mid-Level,Female,26,08-01-2021,5.9,54000,No,4.0,3,No
+EMP0331,Engineering,Gandhinagar,Lead,Male,38,14-02-2017,9.8,172000,No,3.0,3,No
+EMP0332,Engineering,Gandhinagar,Senior,Male,35,03-06-2023,3.5,INR 131500,No,4.0,3,No
+EMP0333,Sales,Bengaluru,Mid-Level,Female,29,2024-07-08,2.4,74000,No,4.0,5,No
+EMP0334,Operations,Bengaluru,Senior,Male,35,13-02-2022,4.8,84500,Yes,4.0,4,No
+EMP0335,ENGINEERING,Gandhinagar ,Senior,Male,36,2018-02-14,8.8," 120,000 ",Yes,2.0,4,No
+EMP0336,Engineering,Gandhinagar,Junior,Female,23,27-10-2021,5.1," 53,000 ",yes,1.0,4,No
+EMP0337,Sales,Mumbai  ,Senior,Female,32,14-02-2017,9.8,88500, NO,,3,No
+EMP0338,Engineering,gandinagar,Junior,Female,24,19-09-2025,1.2,59000,No,1.0,4,No
+EMP0339,Engineering,Gandhinagar,Mid-Level,Male,27,2022-02-13,4.8,85000,No,2.0,5,No
+EMP0340,Sales,Mumbai,Senior,Male,37,04 Jun 2018,8.5,99500,Yes,3.0,5,No
+EMP0341,Sales,Bengaluru,Junior,Male,21,26 Apr 2025,1.6," 42,500 ",No,2.0,3,Yes
+EMP0342,Operations,Bengaluru,Junior,Female,26,2026-08-14,0.3,29000,No,2.0,5,No
+EMP0343,Sales,Banglore,Mid-Level,Female,26,02-12-2022,4.0,64000,Yes,3.0,3,No
+EMP0344,Sales,Gandhinagar,Mid-Level,Male,32,16 Aug 2018,8.3,INR 56000,No,3.0,4,No
+EMP0345,Operations  ,Gandhinagar,Junior,Male,27,21-03-2024,2.7,34500,yes,2.0,3,No
+EMP0346,Sales,Bengaluru,Mid-Level,Male,26,2017-02-14,9.8,66500,Yes,1.0,4,Yes
+EMP0347,Operations,Banglore,Mid-Level,Male,29,2024-09-19,2.2,48000, NO,2.0,3,No
+EMP0348,Engineering,Bengaluru,Mid-Level,Male,29,2021-08-15,5.3,INR 90000,No,4.0,4,No
+EMP0349,Sales,Mumbai  ,Mid-Level,Male,26,2024-10-26,2.1,71000,Yes,2.0,2,No
+EMP0350,Engineering,Bengaluru,Senior,Female,32,09-07-2023,3.4," 140,500 ",Yes,3.0,2,No
+EMP0351,Sales  ,Mumbai,Mid-Level,Male,30,23 Mar 2018,8.7,70500,No,1.0,3,Yes
+EMP0352,Human Resources,Bengaluru,Junior,Female,23,2017-07-10,9.4,38500,Yes,3.0,5,No
+EMP0353, finance , GANDHINAGAR,Junior,Male,23,2022-12-02,4.0,52000,No,2.0,2,No
+EMP0354,Engineering,Mumbai,Senior,Female,29,22-03-2023,3.7,149500,No,2.0,4,No
+EMP0355,Operations,Gandhinagar,Senior,Male,39,2020-08-15,6.3,88000,No,3.0,3,No
+EMP0356,Engineering,Bengaluru,Senior,Female,35,10 Jul 2018,8.4,143500,No,3.0,3,No
+EMP0357,Engineering,Mumbai,Mid-Level,Male,27,16 Aug 2019,7.3,85000,No,2.0,4,No
+EMP0358,Engineering,Banglore,Junior,Female,30,14 Feb 2024,2.8,55000,No,2.0,4,No
+EMP0359,Engineering,Bengaluru,Junior,Male,28,15-08-2022,4.3," 51,000 ",N,2.0,5,No
+EMP0360,Operations,Gandhinagar ,Mid-Level,Male,39,02-06-2025,1.5,INR 50000,No,3.0,4,No
+EMP0361,Engineering,Bengaluru,Junior,Male,28,2026-04-26,0.6,INR 53000,No,2.0,3,No
+EMP0362, finance ,Banglore,Lead,Female,39,02 Dec 2020,6.0," 167,500 ",Yes,1.0,4,No
+EMP0363,Finance,Gandhinagar,Mid-Level,Male,29,21-09-2019,7.2,72000,Yes,2.0,4,No
+EMP0364,Engineering,mumbai ,Junior,Male,23,10-07-2017,9.4,67000,No,1.0,5,Yes
+EMP0365,Operations,Mumbai,Mid-Level,Female,28,03-12-2019,7.0,56000,Yes,1.0,3,Y
+EMP0366,Operations,Gandhinagar,Junior,Female,21,08-07-2026,0.4,35000,Yes,2.0,3,Yes
+EMP0367,Engineering,Gandhinagar,Lead,Female,36,22-03-2021,5.7,183000,No,3.0,3,No
+EMP0368,Sales,Mumbai,Mid-Level,Male,25,22-03-2021,5.7,67000,N,2.0,4,No
+EMP0369,ENGINEERING,Banglore,Mid-Level,Female,33,2020-09-20,6.2,79500,No,3.0,4,No
+EMP0370,Human Resources,Mumbai,Senior,Male,34,2023-03-22,3.7,"₹99,000",No,1.0,3,Yes
+EMP0371, human resources ,Bengaluru,Junior,Male,26,2026-08-14,0.3,35500,No,3.0,5,No
+EMP0372,Finance,Bengaluru,Junior,Male,25,2026-04-26,0.6,46500,No,3.0,5,Yes
+EMP0373, engineering ,Mumbai,Junior,Male,27,19 Sep 2024,2.2,INR 50500, NO,2.0,4,No
+EMP0374,Sales,Bengaluru,Mid-Level,Female,26,02-06-2025,1.5,INR 62500,No,4.0,4,Yes
+EMP0375,Finance,Bengaluru,Lead,Female,38,28-04-2021,5.6,140000,No,2.0,3,No
+EMP0376,Engineering,Bengaluru,Mid-Level,Female,25,07 Jan 2025,1.9,95000,No,1.0,3,Yes
+EMP0377,Engineering,Mumbai,Junior,Male,22,07 Jan 2026,0.9,60000,Yes,3.0,3,No
+EMP0378,Operations,Bengaluru,Junior,Male,21,21 Mar 2026,0.7,35000,Yes,,2,No
+EMP0379,Operations,Gandhinagar,Mid-Level,Female,25,12-02-2025,1.8,61000, NO,3.0,3,No
+EMP0380,Finance,Gandhinagar,Junior,Female,31,12-02-2026,0.8,42500,No,4.0,4,Yes
+EMP0381,HUMAN RESOURCES,Gandhinagar,Mid-Level,Male,31,19 Sep 2024,2.2,50500,No,2.0,3,No
+EMP0382,Engineering,Gandhinagar,Mid-Level,Male,26,27 Apr 2023,3.6,94000,Yes,1.0,4,Yes
+EMP0383,Finance,bangalore,Mid-Level,Male,31,22 Mar 2021,5.7,"₹69,500",No,3.0,4,Yes
+EMP0384,SALES,Mumbai,Junior,Male,30,09-01-2018,8.9,45500, YES ,2.0,3,Yes
+EMP0385,Engineering,Gandhinagar,Junior,Female,24,21 Mar 2026,0.7,62500, NO,3.0,3,Yes
+EMP0386,Sales,mumbai ,Junior,Female,29,15 Aug 2021,5.3," 44,000 ",No,,5,No
+EMP0387,Engineering,Mumbai,Junior,Female,30,21-03-2025,1.7,66500,No,4.0,3,No
+EMP0388,Sales,Gandhinagar,Junior,Male,31,09-07-2025,1.4,41500,No,4.0,3,No
+EMP0389,Operations,Bengaluru,Mid-Level,Male,28,22-09-2018,8.2,52000,No,4.0,5,No
+EMP0390,Operations,Mumbai,Senior,Female,37,27 Oct 2020,6.1,78500,No,4.0,3,No
+EMP0391,Sales,Bengaluru,Junior,Male,23,20 Sep 2020,6.2,38000,No,2.0,3,No
+EMP0392,OPERATIONS,Mumbai,Junior,Female,24,07-01-2025,1.9,34000,No,1.0,3,Yes
+EMP0393,FINANCE,Bengaluru,Junior,Male,24,26 Apr 2026,0.6,50500,No,2.0,5,Yes
+EMP0394,Sales,Bengaluru,Senior,Female,31,10-07-2019,7.4," 82,000 ",No,1.0,4,Yes
+EMP0395,Human Resources,Gandhinagar,Mid-Level,Male,31,14 Feb 2020,6.8,65500,No,4.0,3,No
+EMP0396,Operations,Bengaluru,Junior,Male,25,2023-06-03,3.5,33000,No,3.0,3,No
+EMP0397,Finance,Bengaluru,Senior,Female,29,08-01-2022,4.9,101000,No,3.0,5,Yes
+EMP0398,Sales,mumbai ,Senior,Female,33,2021-01-08,5.9," 89,500 ",No,4.0,2,No
+EMP0399,Sales,Gandhinagar,Senior,Male,38,2022-10-27,4.1,INR 83000,No,4.0,2,No
+EMP0400,Engineering,Gandhinagar,Senior,Female,39,2021-10-27,5.1," 126,500 ",No,1.0,3,No
+EMP0401,Engineering,Mumbai,Mid-Level,Male,34,2024-07-08,2.4,101000,Yes,3.0,4,No
+EMP0402,Finance,  BENGALURU ,Mid-Level,Female,31,03 Dec 2019,7.0,69000,Yes,1.0,4,Yes
+EMP0403,Engineering,Mumbai,Mid-Level,Female,26,26 Oct 2024,2.1,95000,No,3.0,5,No
+EMP0404,Human Resources,Mumbai  ,Senior,Female,38,2023-03-22,3.7,100500,No,1.0,3,No
+EMP0405,Human Resources  ,Bengaluru,Junior,Male,22,2024-04-26,2.6,33000,Y,2.0,3,No
+EMP0406,Operations,Bengaluru,Mid-Level,Male,34,26 Oct 2024,2.1,INR 49000,No,2.0,4,No
+EMP0407,Operations,Bengaluru,Mid-Level,Female,31,14-02-2017,9.8,INR 47000,No,2.0,4,No
+EMP0408,Engineering,Gandhinagar,Junior,Male,24,2022-09-20,4.2,61500,No,4.0,4,No
+EMP0409,Finance,Bengaluru,Junior,Female,25,22-03-2022,4.7,47500,Yes,4.0,4,Yes
+EMP0410,Engineering,Bengaluru,Senior,Male,32,15 Aug 2021,5.3,127000,No,4.0,4,No
+EMP0411,Sales,Bengaluru,Senior,Female,37,02-12-2022,4.0,INR 98500,Yes,3.0,3,Yes
+EMP0412,Sales,Gandhinagar,Junior,Male,28,26-04-2025,1.6,43500,No,4.0,4,No
+EMP0413,ENGINEERING,Bengaluru,Mid-Level,Male,29,14-02-2017,9.8," 104,500 ",No,3.0,4,No
+EMP0414,ENGINEERING,Gandhinagar,Mid-Level,Male,29,2025-01-07,1.9,92500,Yes,3.0,4,No
+EMP0415,Engineering,Mumbai,Senior,Male,39,2023-08-15,3.3,131000,No,3.0,5,No
+EMP0416,Operations,gandinagar,Lead,Male,38,2020-08-15,6.3,99500,No,3.0,3,No
+EMP0417,Operations,mumbai ,Senior,Male,41,14 Feb 2020,6.8,85000,No,3.0,4,Yes
+EMP0418,FINANCE,Mumbai,Mid-Level,Female,31,2020-08-15,6.3,"₹68,000",Yes,2.0,3,No
+EMP0419,Operations,Mumbai  ,Mid-Level,Male,33,22 Sep 2018,8.2,57000,Yes,3.0,5,No
+EMP0420,Engineering,Gandhinagar,Lead,Female,40,2021-04-28,5.6,178500,No,2.0,2,Yes
+EMP0421,Engineering,Bengaluru,Junior,Male,30,21-03-2026,0.7,58500,No,2.0,3,Yes
+EMP0422,Sales,Bengaluru,Junior,Male,24,27-10-2022,4.1,42500,No,1.0,3,No
+EMP0423,Engineering,Gandhinagar,Mid-Level,Female,32,21 Mar 2025,1.7,106500,Yes,1.0,3,Yes
+EMP0424,Sales,Mumbai,Senior,Female,32,2022-04-28,4.6,104000,No,3.0,4,No
+EMP0425,Operations,Mumbai,Senior,Male,34,03 Jun 2022,4.5,74000,Yes,4.0,3,No
+EMP0426,Operations,Mumbai,Mid-Level,Male,29,21-03-2024,2.7,51000,No,3.0,4,No
+EMP0427,Operations  ,Mumbai,Junior,Female,22,15 Aug 2023,3.3,INR 37000,Yes,2.0,4,Yes
+EMP0428,Operations,Gandhinagar,Senior,Male,39,2017-04-28,9.6,71000,No,4.0,2,No
+EMP0429,Operations,Bengaluru,Mid-Level,Female,30,09-07-2025,1.4,60000,Yes,2.0,3,Yes
+EMP0430,Operations, BOMBAY,Mid-Level,Male,30,13-02-2021,5.8,53500,No,1.0,2,Yes
+EMP0431,Engineering,Bengaluru,Mid-Level,Non-Binary,21,2024-03-21,2.7,INR 97000,No,3.0,3,No
+EMP0432,Engineering,Bengaluru,Mid-Level,Male,34,2022-09-20,4.2,81500,No,2.0,4,Yes
+EMP0433,Engineering  ,Mumbai,Junior,Male,24,12-02-2026,0.8,INR 59500,No,1.0,4,No
+EMP0434,Operations,mumbai ,Mid-Level,Female,29,08 Jul 2024,2.4,52500,Yes,4.0,4,Yes
+EMP0435,Engineering, GANDHINAGAR,Senior,Female,36,09-07-2023,3.4,153500,No,3.0,3,No
+EMP0436,Engineering,Bengaluru,Junior,Female,21,02-06-2025,1.5,55000,Yes,3.0,4,Yes
+EMP0437,Sales,Gandhinagar,Junior,Female,26,14 Aug 2026,0.3,47000,No,2.0,5,Yes
+EMP0438,Engineering  ,Bengaluru,Junior,Female,24,01 Dec 2025,1.0,62000,No,3.0,3,No
+EMP0439,Operations  ,Gandhinagar,Mid-Level,Female,23,03-06-2020,6.5,60500,No,4.0,4,Yes
+EMP0440,Sales  ,Gandhinagar,Junior,Male,24,21 Mar 2026,0.7,38500,No,3.0,4,Yes
+EMP0441,Operations,Bengaluru,Junior,Male,24,22 Mar 2020,6.7,30500,yes,3.0,4,No
+EMP0442,Operations,Gandhinagar,Mid-Level,Male,29,21 Mar 2024,2.7,55000,No,2.0,2,No
+EMP0443,Operations,Gandhinagar,Junior,Male,21,26 Apr 2025,1.6,29000,No,3.0,3,Yes
+EMP0444,Sales,Gandhinagar,Senior,Male,34,2023-07-09,3.4,103000,No,2.0,4,No
+EMP0445,Finance  ,Gandhinagar,Mid-Level,Male,33,14 Feb 2017,9.8,87500, NO,3.0,2,No
+EMP0446,Engineering,Bengaluru,Mid-Level,Female,24,28-10-2017,9.1,100000,No,2.0,2,No
+EMP0447,Operations,Bengaluru,Junior,Male,26,15-08-2023,3.3,INR 29500,No,3.0,3,No
+EMP0448,Operations,Bengaluru,Senior,Female,29,27-04-2023,3.6,77500,No,3.0,3,Yes
+EMP0449,Operations,Bengaluru,Junior,Female,26,2018-10-28,8.1,32000,Yes,1.0,2,No
+EMP0450,Sales,Bengaluru,Senior,Male,37,03-06-2022,4.5,85500,N,3.0,4,No
+EMP0451,Sales,bangalore,Mid-Level,Male,14,02 Jun 2025,1.5,65000,Yes,3.0,5,Yes
+EMP0452,Finance,Mumbai,Junior,Male,22,15 Aug 2022,4.3," 53,000 ", NO,2.0,5,No
+EMP0453,Sales,Bengaluru,Mid-Level,Male,27,14 Aug 2024,2.3,"₹57,500",Yes,3.0,4,Yes
+EMP0454,Sales,Bengaluru,Lead,Female,40,2021-07-09,5.4," 108,000 ",Yes,3.0,3,No
+EMP0455,Engineering,Gandhinagar,Mid-Level,Female,34,14-02-2024,2.8," 85,000 ",No,1.0,3,No
+EMP0456,Operations,Mumbai,Senior,Female,31,2023-08-15,3.3,75000,Yes,1.0,3,Yes
+EMP0457,Engineering,Gandhinagar,Mid-Level,Male,27,22-03-2021,5.7,97000,yes,3.0,3,No
+EMP0458,Sales,Gandhinagar,Junior,Female,29,2026-08-14,0.3,41500,Yes,4.0,3,Yes
+EMP0459,ENGINEERING,Bengaluru,Senior,Male,34,2019-08-16,7.3,118000,No,2.0,4,Yes
+EMP0460,Operations,Bengaluru,Mid-Level,Female,28,27 Oct 2021,5.1,53500,No,3.0,3,No
+EMP0461,Operations,Gandhinagar,Junior,Female,28,2025-01-07,1.9,"₹28,000",No,2.0,4,Yes
+EMP0462, operations ,Bengaluru,Junior,Male,29,2023-04-27,3.6,33000,Yes,4.0,3,No
+EMP0463,Human Resources,Gandhinagar,Junior,Male,24,2026-03-21,0.7,34500,Yes,3.0,5,Yes
+EMP0464,Human Resources,Banglore,Junior,Male,24,14 Feb 2017,9.8,42000, YES ,4.0,4,No
+EMP0465,Human Resources,Bengaluru,Junior,Male,25,02 Jun 2026,0.5,32500,No,2.0,4,No
+EMP0466,Finance,Gandhinagar,Senior,Male,31,02-12-2021,5.0,115000, NO,4.0,5,No
+EMP0467,Finance,Mumbai,Senior,Female,33,13 Feb 2023,3.8,"₹123,000",No,3.0,3,No
+EMP0468,Engineering,Mumbai,Senior,Male,31,15 Aug 2022,4.3,122000,No,3.0,5,Y
+EMP0469,Engineering  ,Gandhinagar,Mid-Level,Male,30,28 Apr 2019,7.6,85500,No,4.0,4,No
+EMP0470,Engineering,Gandhinagar,Mid-Level,Non-Binary,31,27 Oct 2020,6.1," 90,000 ",Yes,4.0,3,No
+EMP0471,Sales,Gandhinagar,Junior,Female,24,2019-02-14,7.8,45000,No,3.0,4,Yes
+EMP0472,Sales,Bengaluru,Junior,Male,23,2025-10-26,1.1,36000,No,3.0,3,No
+EMP0473,Engineering,Gandhinagar,Mid-Level,Female,30,09-07-2022,4.4,80500,No,2.0,3,No
+EMP0474,Engineering,Bengaluru,Senior,Male,30,02 Dec 2021,5.0,136000,No,3.0,3,No
+EMP0475,Sales,Bengaluru,Mid-Level,Male,31,2024-08-14,2.3,66000,No,3.0,4,No
+EMP0476,Finance,Banglore,Senior,Male,36,2022-02-13,4.8,106000,No,4.0,3,No
+EMP0477,Operations,Bengaluru,Junior,Male,24,21 Mar 2024,2.7,30000,No,4.0,3,No
+EMP0478,Sales,Mumbai  ,Mid-Level,Female,30,02 Jun 2024,2.5,63500,No,2.0,3,No
+EMP0479,Engineering,Mumbai,Mid-Level,Male,33,2018-08-16,8.3,80000,No,4.0,3,Yes
+EMP0480,Operations, BOMBAY,Mid-Level,Female,28,09 Jul 2023,3.4,58000,Yes,2.0,5,Y
+EMP0481,Operations,Bengaluru,Junior,Female,21,2025-09-19,1.2,34000,No,1.0,3,Yes
+EMP0482,FINANCE,Gandhinagar,Mid-Level,Male,27,2024-04-26,2.6,80500,Yes,3.0,4,yes
+EMP0483,Operations,gandinagar,Junior,Male,25,2026-03-21,0.7,35500,No,3.0,3,No
+EMP0484,Engineering,Bengaluru,Junior,Male,24,28 Apr 2022,4.6," 52,000 ",No,1.0,5,No
+EMP0485,Sales  ,Gandhinagar,Lead,Female,36,13-02-2021,5.8,122000,No,3.0,4,No
+EMP0486,Finance,Bengaluru,Lead,Male,37,08 Jan 2021,5.9,136500,No,4.0,4,No
+EMP0487,Engineering,Bengaluru,Mid-Level,Male,32,2023-07-09,3.4,90000,Yes,2.0,4,No
+EMP0488,Engineering,mumbai ,Mid-Level,Female,199,26-04-2025,1.6,86500,No,2.0,4,Yes
+EMP0489,Finance,Gandhinagar,Senior,Male,31,2021-03-22,5.7,125000,Yes,1.0,4,No
+EMP0490,Sales,mumbai ,Lead,Female,38,28-04-2022,4.6," 141,500 ",No,3.0,5,No
+EMP0491,Sales,Bengaluru,Lead,Male,39,2022-08-15,4.3,140000,No,3.0,4,No
+EMP0492,Sales,Bengaluru,Junior,Female,30,2024-02-14,2.8,46000,No,2.0,3,No
+EMP0493,Operations  ,Gandhinagar,Mid-Level,Male,28,09-07-2025,1.4,46000,No,3.0,3,No
+EMP0494,Engineering,Gandhinagar,Lead,Male,36,09 Jul 2020,6.4,208000,No,3.0,5,No
+EMP0495,Operations,bangalore,Mid-Level,Female,32,26 Oct 2024,2.1,61000,Yes,1.0,3,Y
+EMP0496, human resources ,Mumbai,Junior,Female,21,2021-06-03,5.5,"₹33,000",Yes,4.0,4,No
+EMP0497,Engineering  ,Mumbai,Junior,Male,23,2023-03-22,3.7,62500,Yes,3.0,3,No
+EMP0498,Engineering,Bengaluru,Lead,Female,38,14 Feb 2017,9.8," 196,000 ",No,2.0,3,No
+EMP0499,SALES,Gandhinagar,Mid-Level,Male,27,14 Feb 2020,6.8,63500,No,2.0,4,No
+EMP0500,Engineering,Bengaluru,Mid-Level,Female,29,01-12-2024,2.0,94500,No,3.0,3,No
+EMP0501,Engineering,Bengaluru,Mid-Level,Male,27,2024-02-14,2.8,108000,No,3.0,4,No
+EMP0502,Sales,Bengaluru,Senior,Female,31,09-07-2023,3.4,97000,No,3.0,3,Yes
+EMP0503,Operations,Mumbai  ,Junior,Female,26,27 Apr 2023,3.6,30000,No,3.0,3,Yes
+EMP0504,Engineering,Gandhinagar,Lead,Male,41,27-10-2021,5.1,203000,No,1.0,3,No
+EMP0505,Engineering,Mumbai,Junior,Male,27,12 Feb 2026,0.8," 53,000 ",No,2.0,4,No
+EMP0506,OPERATIONS,bangalore,Junior,Female,21,07 Jan 2025,1.9,28500,No,1.0,3,Yes
+EMP0507, operations ,Bengaluru,Senior,Male,38,03-06-2023,3.5,90000,No,3.0,5,No
+EMP0508,Human Resources,Mumbai,Junior,Male,27,26-04-2025,1.6,"₹38,000",No,3.0,3,No
+EMP0509,Sales,Bengaluru,Senior,Female,36,27 Oct 2023,3.1,90000,No,3.0,3,Yes
+EMP0510,Engineering,Gandhinagar,Mid-Level,Male,27,20 Sep 2021,5.2,85000,No,2.0,2,No
+EMP0511,Engineering, GANDHINAGAR,Junior,Female,29,2024-12-01,2.0,INR 57500,No,4.0,4,No
+EMP0512,Engineering  ,  BENGALURU ,Senior,Male,37,15 Aug 2021,5.3,144500,No,3.0,4,No
+EMP0513,Engineering,Gandhinagar,Senior,Female,29,14 Feb 2019,7.8,"₹138,000",Yes,4.0,3,No
+EMP0514,Engineering,Bengaluru,Mid-Level,Male,28,2024-02-14,2.8," 91,000 ",No,4.0,4,No
+EMP0515,Sales,Mumbai,Mid-Level,Male,31,03-06-2023,3.5,56500,No,3.0,3,No
+EMP0516,Engineering,Gandhinagar,Senior,Female,38,09-07-2023,3.4,INR 147000,No,3.0,5,No
+EMP0517,Finance,Bengaluru,Junior,Male,21,19 Sep 2024,2.2," 52,500 ",no,3.0,3,No
+EMP0518,Operations,Mumbai,Senior,Male,33,03 Dec 2018,8.0,74000,yes,2.0,4,Yes
+EMP0519,Engineering,Bengaluru,Lead,Male,145,14 Feb 2017,9.8,207000,No,3.0,4,No
+EMP0520,Sales,Gandhinagar,Mid-Level,Male,25,2017-02-14,9.8,60000, NO,2.0,2,No
+EMP0521,Finance,Gandhinagar,Senior,Female,33,2023-04-27,3.6,130500,No,2.0,4,No
+EMP0522,Sales,Bengaluru,Junior,Female,24,01 Dec 2025,1.0,37000,No,3.0,3,No
+EMP0523, human resources ,Bengaluru,Mid-Level,Female,27,03 Jun 2020,6.5,68000,Yes,2.0,4,No
+EMP0524,ENGINEERING,Gandhinagar,Junior,Male,28,2017-02-14,9.8,51000,Yes,4.0,3,Yes
+EMP0525,Operations,Gandhinagar,Senior,Female,29,22-03-2023,3.7,70000,No,4.0,4,No
+EMP0526,Finance,Bengaluru,Mid-Level,Male,28,22-03-2021,5.7,88500,N,3.0,4,No
+EMP0527,Operations,Bengaluru,Mid-Level,Male,28,09-07-2025,1.4,"₹52,000",No,1.0,3,No
+EMP0528,Engineering,mumbai ,Mid-Level,Female,26,08 Jan 2023,3.9,108000,No,2.0,2,No
+EMP0529,Engineering,Mumbai,Mid-Level,Male,32,14 Feb 2024,2.8,100500,No,2.0,4,No
+EMP0530,Engineering,Mumbai,Mid-Level,Female,29,2023-12-02,3.0,"₹93,000",Yes,1.0,4,Yes
+EMP0531,Engineering,Bengaluru,Mid-Level,Female,33,26-10-2024,2.1,INR 108000,No,4.0,3,Yes
+EMP0532,Engineering,Bengaluru,Lead,Female,35,2017-02-14,9.8,INR 205500,No,3.0,4,Yes
+EMP0533, operations ,Mumbai,Mid-Level,Male,24,22 Mar 2021,5.7,57500, NO,1.0,3,Y
+EMP0534,SALES,Bengaluru,Mid-Level,Male,31,27-04-2023,3.6,65000,No,2.0,3,No
+EMP0535,Finance,Gandhinagar,Junior,Male,21,2025-12-01,1.0,48000,No,4.0,2,No
+EMP0536,Sales,Bengaluru,Mid-Level,Male,28,15-08-2023,3.3," 66,000 ",No,2.0,4,Yes
+EMP0537,Sales,bangalore,Mid-Level,Female,28,2023-04-27,3.6,72000,No,4.0,3,Yes
+EMP0538,Engineering,Bengaluru,Mid-Level,Male,28,28-04-2022,4.6,82000,No,1.0,4,No
+EMP0539,Finance,Mumbai,Junior,Female,26,15-08-2021,5.3,50000,Yes,2.0,4,No
+EMP0540,ENGINEERING,Mumbai,Mid-Level,Female,27,28 Apr 2021,5.6," 87,500 ",Yes,2.0,3,Yes
+EMP0541,Finance,Mumbai,Mid-Level,Female,28,08 Jan 2023,3.9,87000,No,4.0,4,No
+EMP0542,Finance,Mumbai,Lead,Male,40,22 Mar 2022,4.7,INR 146000,No,3.0,3,Yes
+EMP0543,Engineering,Gandhinagar,Senior,Female,37,09 Jan 2020,6.9,"₹123,500",No,2.0,5,Yes
+EMP0544,Engineering,Bengaluru,Mid-Level,Female,24,02 Jun 2025,1.5,"₹91,000", NO,3.0,3,No
+EMP0545,Finance,Gandhinagar,Junior,Male,30,02 Dec 2022,4.0,"₹43,000",No,3.0,2,Yes
+EMP0546,Engineering,Banglore,Junior,Male,24,02 Jun 2026,0.5,63500,Yes,4.0,3,Yes
+EMP0547,Sales,Gandhinagar,Mid-Level,Male,28,26-10-2024,2.1,70500,No,4.0,3,No
+EMP0548,OPERATIONS,Mumbai,Mid-Level,Male,36,2023-10-27,3.1,60500,Y,4.0,5,Y
+EMP0549,Finance,Gandhinagar,Junior,Female,23,26-04-2026,0.6,55000, NO,2.0,3,No
+EMP0550,Engineering,Bengaluru,Mid-Level,Male,32,22 Mar 2023,3.7,INR 95000,No,4.0,3,No
+EMP0551,Engineering,Mumbai,Mid-Level,Female,28,21 Sep 2019,7.2,101000,No,3.0,4,No
+EMP0552, engineering ,Banglore,Mid-Level,Female,34,03 Jun 2020,6.5," 86,500 ",No,4.0,4,No
+EMP0553,Engineering,Gandhinagar,Mid-Level,Female,28,14 Feb 2017,9.8,100000,No,2.0,4,No
+EMP0554,Operations,Gandhinagar,Senior,Female,33,2022-06-03,4.5,88000,Yes,2.0,5,yes
+EMP0555,Engineering,Bengaluru,Mid-Level,Male,24,26-04-2025,1.6,81500,No,2.0,5,No
+EMP0556,Human Resources,Bengaluru,Senior,Female,35,20 Sep 2021,5.2,INR 83500,No,3.0,3,No
+EMP0557,OPERATIONS, BOMBAY,Junior,Female,28,2026-02-12,0.8,29000,Yes,2.0,3,Yes
+EMP0558,Operations,Gandhinagar,Junior,Male,30,26 Oct 2024,2.1,37500,No,3.0,3,No
+EMP0559,Engineering,Gandhinagar,Senior,Male,31,09 Jul 2021,5.4,154000,No,3.0,3,No
+EMP0560,Human Resources,Mumbai,Mid-Level,Female,32,19 Sep 2024,2.2,INR 51500,No,3.0,3,No
+EMP0561,Operations,Bengaluru,Junior,Male,28,09-07-2025,1.4,30000,No,3.0,2,No
+EMP0562,Human Resources,Gandhinagar,Senior,Male,27,22 Mar 2021,5.7,92500,No,4.0,3,No
+EMP0563,Engineering,Bengaluru,Mid-Level,Male,30,2019-06-04,7.5,102000,No,3.0,3,Yes
+EMP0564,Operations,Gandhinagar,Senior,Female,28,15 Aug 2021,5.3,70000,No,3.0,3,No
+EMP0565,HUMAN RESOURCES,Gandhinagar,Mid-Level,Male,33,03 Jun 2023,3.5,67500,No,3.0,3,No
+EMP0566,Finance,Banglore,Lead,Male,43,23 Mar 2019,7.7,164000,Yes,4.0,4,No
+EMP0567,Engineering,Bengaluru,Mid-Level,Female,31,14 Feb 2017,9.8,86500,No,1.0,3,No
+EMP0568,Finance,  BENGALURU ,Mid-Level,Female,31,14 Feb 2017,9.8,75000,Yes,4.0,4,No
+EMP0569,Operations,gandinagar,Senior,Female,40,2023-08-15,3.3,81000,No,3.0,5,Yes
+EMP0570, sales ,Bengaluru,Mid-Level,Male,32,2021-07-09,5.4,"₹73,000",No,3.0,2,No
+EMP0571,Engineering,Mumbai,Mid-Level,Male,25,09-07-2025,1.4,89000,No,4.0,4,No
+EMP0572,Engineering,Mumbai,Senior,Male,35,2023-08-15,3.3,INR 146500,No,1.0,3,No
+EMP0573,OPERATIONS,Banglore,Mid-Level,Female,30,2018-06-04,8.5,50000,No,3.0,4,Yes
+EMP0574,Operations  ,Bengaluru,Senior,Male,31,22-03-2020,6.7,82000,No,4.0,3,No
+EMP0575,OPERATIONS,Banglore,Mid-Level,Female,30,02 Dec 2022,4.0,61000,No,3.0,3,No
+EMP0576,Sales,gandinagar,Lead,Male,38,14-02-2017,9.8,132500,No,1.0,3,No
+EMP0577,Finance,Mumbai,Mid-Level,Female,27,26-04-2024,2.6,77500,No,3.0,4,No
+EMP0578, engineering ,Mumbai,Senior,Male,35,2020-09-20,6.2,INR 118500,No,1.0,5,No
+EMP0579,Finance,Gandhinagar,Junior,Female,29,14 Feb 2024,2.8,48500,No,3.0,3,No
+EMP0580,OPERATIONS,Bengaluru,Mid-Level,Male,35,15-08-2022,4.3,56000,No,4.0,3,No
+EMP0581,Engineering  ,Banglore,Junior,Female,35,26-04-2025,1.6,61500,No,2.0,4,Yes
+EMP0582,Engineering,Gandhinagar,Lead,Male,32,09-01-2020,6.9,183500,No,3.0,3,No
+EMP0583,Engineering,Bengaluru,Junior,Male,27,2026-01-07,0.9,INR 53000,No,3.0,4,No
+EMP0584,Operations,Bengaluru,Junior,Female,22,19-09-2025,1.2,29000, NO,2.0,3,No
+EMP0585,Sales,Bengaluru,Senior,Male,36,13 Feb 2023,3.8,"₹92,000",No,4.0,3,No
+EMP0586,SALES,Gandhinagar,Mid-Level,Male,27,2017-02-14,9.8,57500,No,4.0,3,No
+EMP0587,OPERATIONS,Gandhinagar,Junior,Male,25,27 Oct 2021,5.1,28500,No,4.0,3,No
+EMP0588,Sales,Bengaluru,Mid-Level,Male,27,10 Jul 2019,7.4,71500,Y,4.0,3,No
+EMP0589,Engineering, BOMBAY,Mid-Level,Male,30,2025-03-21,1.7,85000,No,3.0,4,No
+EMP0590,Human Resources,  BENGALURU ,Lead,Female,38,13 Feb 2021,5.8,100000,Yes,1.0,3,No
+EMP0591,Finance  ,Gandhinagar,Junior,Male,22,26 Oct 2025,1.1,45500,No,2.0,5,No
+EMP0592,Operations,bangalore,Senior,Male,30,08-01-2022,4.9,77500,No,2.0,3,No
+EMP0593,Sales,Bengaluru,Lead,Male,41,14 Feb 2017,9.8,137000,Yes,1.0,4,No
+EMP0594,Human Resources,Mumbai,Mid-Level,Male,35,2023-04-27,3.6," 60,500 ",No,3.0,3,Yes
+EMP0595,Engineering,  BENGALURU ,Mid-Level,Male,24,2025-04-26,1.6,91500,No,3.0,3,No
+EMP0596,Engineering,  BENGALURU ,Senior,Female,36,10 Jul 2019,7.4,152000,N,4.0,3,Yes
+EMP0597,Sales  ,  BENGALURU ,Mid-Level,Female,34,26-04-2024,2.6,INR 63000,No,2.0,5,No
+EMP0598,Operations,Gandhinagar,Mid-Level,Female,27,14-02-2017,9.8,58500,no,4.0,4,Yes
+EMP0599,Operations,Gandhinagar,Junior,Male,25,2026-07-08,0.4,INR 33000,No,3.0,3,Yes
+EMP0600,Sales,Mumbai,Junior,Male,24,20 Sep 2023,3.2," 42,500 ",No,3.0,3,Yes
+EMP0601,Engineering,Bengaluru,Junior,Male,28,14 Feb 2017,9.8,56500,Yes,1.0,3,Yes
+EMP0602,OPERATIONS,Bengaluru,Mid-Level,Female,32,19-09-2024,2.2,47500,No,4.0,2,Yes
+EMP0603,SALES,Bengaluru,Junior,Female,25,12-02-2025,1.8,45000,Yes,3.0,4,Yes
+EMP0604,ENGINEERING,Gandhinagar,Junior,Male,23,21-03-2024,2.7,62000,No,2.0,2,No
+EMP0605,SALES,Bengaluru,Mid-Level,Male,27,21 Mar 2025,1.7,58500,No,4.0,2,No
+EMP0606,Sales,Mumbai,Senior,Male,39,2021-07-09,5.4,"₹88,500",Yes,2.0,4,No
+EMP0607,Sales,Bengaluru,Senior,Male,32,03-12-2017,9.0,88500,No,4.0,4,Yes
+EMP0608,Finance  ,Banglore,Senior,Male,33,14 Feb 2017,9.8,117000,Yes,2.0,3,No
+EMP0609,Engineering,Mumbai,Mid-Level,Male,32,2019-04-28,7.6,85000,Yes,3.0,4,No
+EMP0610,OPERATIONS,Mumbai,Junior,Female,21,07 Jan 2026,0.9,34000,Yes,2.0,4,Yes
+EMP0611,Operations,Bengaluru,Mid-Level,Male,36,28-04-2019,7.6,45000,yes,1.0,5,Yes
+EMP0612,Operations,Bengaluru,Mid-Level,Female,27,14-08-2024,2.3,54500,Yes,4.0,2,No
+EMP0613,Engineering,Bengaluru,Mid-Level,Male,28,2023-06-03,3.5,INR 90000,No,2.0,3,No
+EMP0614,Engineering,Bengaluru,Lead,Male,33,14 Feb 2017,9.8,208000,No,2.0,2,Yes
+EMP0615, engineering ,Mumbai,Junior,Male,24,14 Aug 2025,1.3,63000,No,3.0,4,No
+EMP0616,SALES,Gandhinagar,Junior,Male,21,21-03-2024,2.7,43000,No,4.0,3,Yes
+EMP0617,Sales,Mumbai,Lead,Female,34,13-02-2021,5.8,123000,Yes,4.0,4,No
+EMP0618,Finance,Bengaluru,Senior,Male,32,2019-12-03,7.0,101500,No,2.0,3,No
+EMP0619,Engineering,Gandhinagar,Mid-Level,Male,30,08 Jan 2023,3.9,107500,No,1.0,4,Yes
+EMP0620,Engineering,Bengaluru,Lead,Female,35,20-09-2021,5.2,155000,No,4.0,3,No
+EMP0621,ENGINEERING,Bengaluru,Junior,Male,26,28-04-2022,4.6,56000,Yes,1.0,5,No
+EMP0622,OPERATIONS,Gandhinagar,Mid-Level,Male,29,2017-02-14,9.8,60000,Yes,3.0,3,Y
+EMP0623,Sales,Bengaluru,Mid-Level,Female,32,03-12-2018,8.0,66000,Yes,2.0,4,Yes
+EMP0624,Sales,bangalore,Senior,Male,36,15-08-2020,6.3,"₹101,500", YES ,2.0,4,No
+EMP0625,Sales,Bengaluru,Junior,Female,32,2025-10-26,1.1,35500,No,4.0,2,No
+EMP0626,Sales,Gandhinagar,Mid-Level,Male,23,2024-10-26,2.1,55000,yes,3.0,2,No
+EMP0627,Operations,Mumbai,Mid-Level,Female,33,2021-07-09,5.4,46000,No,1.0,4,Yes
+EMP0628,Engineering  ,mumbai ,Junior,Male,24,2026-02-12,0.8,55000,Yes,2.0,3,No
+EMP0629,Human Resources,Bengaluru,Mid-Level,Male,28,13 Feb 2023,3.8,-68000,No,4.0,5,Yes
+EMP0630,Finance,Bengaluru,Mid-Level,Female,26,26-10-2024,2.1,77000,Yes,3.0,3,Yes
+EMP0631,Engineering,Mumbai,Senior,Male,34,2020-08-15,6.3,120000,No,2.0,4,No
+EMP0632,Engineering,Gandhinagar,Mid-Level,Male,27,22-09-2017,9.2,83000,No,3.0,3,Yes
+EMP0633,Sales,Mumbai,Mid-Level,Female,29,14-08-2024,2.3,60000,No,1.0,3,Yes
+EMP0634,Engineering,Bengaluru,Lead,Female,36,22-03-2021,5.7,155500,No,4.0,4,No
+EMP0635,Finance,Bengaluru,Mid-Level,Male,27,12-02-2025,1.8,INR 82000,No,3.0,3,No
+EMP0636,Engineering,Mumbai,Mid-Level,Male,33,21 Mar 2024,2.7,100500,yes,2.0,3,No
+EMP0637,Operations,Bengaluru,Senior,Female,32,2020-08-15,6.3,83000,No,2.0,3,No
+EMP0638,Sales,Mumbai,Senior,Female,32,2022-10-27,4.1,105000,N,2.0,3,No
+EMP0639,Sales,Bengaluru,Lead,Male,32,15 Aug 2022,4.3,INR 124500,No,2.0,3,Yes
+EMP0640,Engineering,Gandhinagar,Junior,Male,24,28 Apr 2021,5.6,54500, NO,3.0,5,No
+EMP0641,Engineering,Bengaluru,Junior,Male,25,04 Jun 2017,9.5,58500,Yes,4.0,3,yes
+EMP0642,ENGINEERING,Mumbai,Mid-Level,Male,30,2025-06-02,1.5,INR 103500,Yes,4.0,4,No
+EMP0643,Engineering,Mumbai,Mid-Level,Male,29,08 Jul 2024,2.4,86500,Yes,3.0,5,No
+EMP0644,SALES,Gandhinagar,Mid-Level,Female,35,2025-01-07,1.9,70500,Yes,4.0,4,No
+EMP0645,Engineering,Bengaluru,Senior,Male,37,2021-01-08,5.9,150000,No,4.0,5,Yes
+EMP0646,Sales,Gandhinagar,Junior,Male,24,26 Apr 2026,0.6,"₹40,500",Yes,4.0,4,No
+EMP0647,Finance,Gandhinagar,Mid-Level,Male,31,27-04-2023,3.6,84000,Yes,1.0,5,No
+EMP0648,Sales,Mumbai,Junior,Female,24,01-12-2025,1.0,41500,No,4.0,3,No
+EMP0649,Operations,Banglore,Junior,Male,23,21-03-2024,2.7,-35000,No,3.0,3,No
+EMP0650,Sales, BOMBAY,Mid-Level,Male,27,21 Mar 2025,1.7,73000,No,4.0,4,No
+EMP0651,Operations,Bengaluru,Junior,Female,25,27 Oct 2022,4.1,37500,Yes,3.0,3,No
+EMP0652,Sales  ,Gandhinagar,Junior,Male,31,09 Jan 2020,6.9,42000,Yes,4.0,3,No
+EMP0653,Operations,Mumbai,Senior,Female,34,09-07-2023,3.4,INR 72000,No,2.0,4,No
+EMP0654, operations ,Mumbai,Mid-Level,Male,29,03 Jun 2023,3.5," 55,000 ",No,2.0,4,Yes
+EMP0655,Human Resources,Gandhinagar,Mid-Level,Female,32,2019-06-04,7.5,65500,No,4.0,4,No
+EMP0656,Finance,Gandhinagar ,Junior,Male,24,2026-06-02,0.5,53500,No,4.0,4,No
+EMP0657,Human Resources, GANDHINAGAR,Mid-Level,Female,32,13-02-2023,3.8,55500,No,3.0,3,No
+EMP0658,Engineering,bangalore,Lead,Non-Binary,36,14 Feb 2017,9.8,156500,No,3.0,5,No
+EMP0659,OPERATIONS,Bengaluru,Lead,Female,40,14-02-2017,9.8,114500,No,3.0,3,No
+EMP0660,Operations,Gandhinagar,Senior,Male,32,2017-02-14,9.8,86500,Yes,2.0,4,No
+EMP0661,Engineering,Banglore,Mid-Level,Female,27,27-10-2023,3.1,93500,No,3.0,3,No
+EMP0662,Operations,Bengaluru,Junior,Male,26,2022-06-03,4.5,33500, NO,1.0,5,Yes
+EMP0663,ENGINEERING, GANDHINAGAR,Mid-Level,Male,26,21 Mar 2024,2.7,88000,No,3.0,3,No
+EMP0664,Sales,Mumbai,Junior,Male,23,2025-12-01,1.0,42000,No,3.0,4,No
+EMP0665,Engineering,Banglore,Mid-Level,Male,26,14 Feb 2017,9.8,85500,No,4.0,3,No
+EMP0666,Sales,gandinagar,Senior,Female,33,2018-10-28,8.1,93500,no,3.0,4,No
+EMP0667,Operations,Mumbai,Mid-Level,Male,27,15-08-2023,3.3,53000,No,2.0,4,Yes
+EMP0668,Engineering,Gandhinagar,Senior,Male,32,2021-06-03,5.5," 147,000 ", YES ,3.0,5,No
+EMP0669,Engineering,Bengaluru,Mid-Level,Male,31,28 Apr 2017,9.6,100000,Yes,4.0,4,No
+EMP0670,Operations,Mumbai,Junior,Male,24,22-09-2018,8.2,33500,Yes,2.0,3,No
+EMP0671,Operations,Gandhinagar,Mid-Level,Male,28,08-07-2024,2.4,60000,Yes,3.0,5,No
+EMP0672,Sales,Banglore,Mid-Level,Female,31,04 Jun 2017,9.5," 66,500 ",No,4.0,5,No
+EMP0673,Sales,Bengaluru,Mid-Level,Female,32,15-08-2021,5.3,INR 63000,No,4.0,5,No
+EMP0674,Engineering,Bengaluru,Junior,Male,22,14 Aug 2025,1.3,INR 65500,Yes,2.0,5,No
+EMP0675,Sales,Mumbai,Mid-Level,Female,31,07-01-2025,1.9,57500,No,3.0,5,No
+EMP0676,Operations,Banglore,Lead,Female,38,14 Feb 2020,6.8,117500, YES ,3.0,4,No
+EMP0677,Sales,Mumbai,Mid-Level,Male,32,2017-02-14,9.8,64500,No,3.0,5,No
+EMP0678,Operations,mumbai ,Senior,Male,29,03-06-2023,3.5,76500,Yes,4.0,3,Y
+EMP0679,Sales,Bengaluru,Junior,Male,23,20-09-2023,3.2,46500,No,2.0,3,yes
+EMP0680,Engineering,Mumbai,Mid-Level,Female,27,22 Mar 2021,5.7,96500,No,3.0,5,No
+EMP0681,ENGINEERING,Mumbai,Junior,Female,24,2025-10-26,1.1,60000,No,3.0,3,No
+EMP0682,Sales,Gandhinagar,Junior,Male,25,22-03-2022,4.7,INR 42500,Yes,3.0,3,No
+EMP0683,Sales,Bengaluru,Junior,Female,21,2024-08-14,2.3,"₹46,000",Yes,4.0,5,No
+EMP0684,Operations,bangalore,Junior,Female,21,01 Dec 2025,1.0," 29,000 ",Yes,1.0,4,Yes
+EMP0685,ENGINEERING,Bengaluru,Mid-Level,Male,31,14 Feb 2017,9.8,100500,No,4.0,2,No
+EMP0686,Sales,Bengaluru,Mid-Level,Female,31,23-03-2019,7.7,56500,Yes,4.0,4,Yes
+EMP0687, operations ,gandinagar,Mid-Level,Female,28,2024-09-19,2.2,46500,Yes,3.0,3,No
+EMP0688,Finance,Bengaluru,Mid-Level,Female,33,07-01-2025,1.9,74500, YES ,4.0,3,No
+EMP0689,Engineering,Bengaluru,Junior,Female,23,02-06-2025,1.5,64000,Yes,1.0,5,No
+EMP0690,Finance,Bengaluru,Mid-Level,Female,26,13 Feb 2022,4.8," 78,000 ",yes,2.0,3,No
+EMP0691, sales ,gandinagar,Junior,Male,25,2018-03-23,8.7,41500,Yes,1.0,2,No
+EMP0692,Engineering,Bengaluru,Mid-Level,Male,29,2020-09-20,6.2,94000,No,3.0,3,Yes
+EMP0693,Finance,Bengaluru,Junior,Male,33,2017-02-14,9.8,50000,No,3.0,5,No
+EMP0694,Sales,Bengaluru,Senior,Male,37,22 Mar 2020,6.7,84500,No,2.0,4,Yes
+EMP0695,Sales, BOMBAY,Junior,Male,26,2026-04-26,0.6,46500,No,3.0,5,No
+EMP0696,Sales,  BENGALURU ,Mid-Level,Male,31,2024-09-19,2.2,INR 56000,No,3.0,3,No
+EMP0697,ENGINEERING,Gandhinagar,Lead,Male,44,2019-06-04,7.5,190500,No,2.0,5,No
+EMP0698,Sales,Bengaluru,Lead,Male,36,2017-02-14,9.8,133000,Yes,2.0,4,Yes
+EMP0699,OPERATIONS,Bengaluru,Junior,Male,21,08 Jan 2023,3.9,36500,No,3.0,5,No
+EMP0700,Engineering,Gandhinagar,Mid-Level,Female,25,02 Dec 2020,6.0,103500,Yes,1.0,3,No
+EMP0701,Human Resources  ,mumbai ,Junior,Female,35,07 Jan 2026,0.9,32000,No,1.0,4,No
+EMP0702,Sales,bangalore,Junior,Female,27,08 Jan 2023,3.9,37500,Yes,1.0,3,Yes
+EMP0703,Sales,Bengaluru,Senior,Male,38,22 Mar 2023,3.7,94500,No,3.0,2,No
+EMP0704,Finance,Mumbai,Mid-Level,Male,31,19 Sep 2024,2.2,86000,yes,1.0,2,No
+EMP0705,Engineering, GANDHINAGAR,Lead,Female,32,14-02-2017,9.8,164000,Yes,1.0,2,No
+EMP0706,Sales,Gandhinagar,Mid-Level,Female,29,01 Dec 2024,2.0,INR 61500,No,4.0,2,No
+EMP0707,Human Resources,Bengaluru,Junior,Male,26,2026-08-14,0.3,40000,No,4.0,2,Y
+EMP0708,Operations,Bengaluru,Junior,Male,24,2023-07-09,3.4,32000,No,1.0,4,No
+EMP0709,Engineering,Gandhinagar,Junior,Female,24,26-10-2025,1.1,66500,No,2.0,3,No
+EMP0710, engineering ,Bengaluru,Mid-Level,Female,31,04-06-2019,7.5,"₹105,500",No,2.0,5,No
+EMP0711,Sales,Mumbai,Junior,Male,21,02 Dec 2023,3.0,37000,No,1.0,3,No
+EMP0712,Sales,gandinagar,Mid-Level,Male,32,2025-01-07,1.9,INR 57000,Yes,2.0,5,No
+EMP0713,Engineering,Mumbai,Senior,Male,36,15 Aug 2023,3.3,132000,No,4.0,3,No
+EMP0714,Engineering,Gandhinagar,Mid-Level,Male,25,2024-06-02,2.5," 100,000 ",No,4.0,3,No
+EMP0715,Operations,Bengaluru,Mid-Level,Male,26,14-02-2018,8.8,54000,No,3.0,4,No
+EMP0716,Human Resources,Mumbai,Mid-Level,Male,29,2017-02-14,9.8,INR 58000,No,3.0,3,No
+EMP0717,Human Resources,Gandhinagar,Mid-Level,Male,27,20 Sep 2023,3.2,"₹53,500",No,4.0,4,No
+EMP0718,Engineering  ,Bengaluru,Senior,Female,32,13 Feb 2023,3.8,INR 126000,No,4.0,3,No
+EMP0719,Operations,Bengaluru,Junior,Male,28,02-12-2023,3.0,38000,yes,3.0,4,yes
+EMP0720,Operations,Gandhinagar,Junior,Female,25,22 Sep 2018,8.2,36000,Yes,4.0,4,No
+EMP0721,Engineering,Bengaluru,Senior,Male,35,22 Mar 2022,4.7,144000,No,1.0,4,No
+EMP0722,Engineering,Gandhinagar,Mid-Level,Male,30,21-03-2024,2.7,101500,No,3.0,2,Yes
+EMP0723,Engineering,Bengaluru,Mid-Level,Male,27,2025-06-02,1.5,98000,No,3.0,4,Yes
+EMP0724,Operations,Gandhinagar,Junior,Female,28,2026-03-21,0.7,35500,Yes,2.0,3,Yes
+EMP0725,Engineering,Mumbai,Lead,Male,41,09-07-2022,4.4,199500,Yes,3.0,2,No
+EMP0726,Sales,Bengaluru,Junior,Male,25,19 Sep 2025,1.2,INR 45000,No,2.0,3,No
+EMP0727,Operations,gandinagar,Mid-Level,Male,28,2020-03-22,6.7,49000,Yes,1.0,2,Yes
+EMP0728, sales ,Mumbai,Lead,Female,41,28 Apr 2022,4.6,INR 114000,No,4.0,3,Yes
+EMP0729,Engineering,Banglore,Mid-Level,Female,26,28-04-2022,4.6,108000,No,2.0,3,Yes
+EMP0730,Engineering,Bengaluru,Mid-Level,Male,29,20 Sep 2020,6.2,87500,Yes,3.0,3,Yes
+EMP0731,Finance,Mumbai,Lead,Male,32,03 Dec 2017,9.0,148500,No,4.0,4,No
+EMP0732,Sales,Mumbai,Mid-Level,Female,27,14-02-2018,8.8,68000,Yes,4.0,4,No
+EMP0733,SALES,Bengaluru,Junior,Male,25,02 Jun 2025,1.5,45000,No,3.0,4,No
+EMP0734,Engineering,Mumbai,Junior,Male,26,2023-02-13,3.8,62000,Yes,1.0,3,Yes
+EMP0735,Engineering,bangalore,Junior,Male,25,14 Feb 2017,9.8,INR 52500,No,3.0,3,No
+EMP0736,Human Resources,bangalore,Senior,Male,34,22-03-2023,3.7,-91000,Yes,4.0,3,No
+EMP0737,Human Resources,Mumbai,Mid-Level,Female,27,14-02-2017,9.8,68500,Yes,1.0,3,No
+EMP0738,Engineering,Gandhinagar,Mid-Level,Female,15,2023-10-27,3.1,102000,No,3.0,3,No
+EMP0739,Operations,Gandhinagar,Junior,Female,23,2025-12-01,1.0,"₹31,500",Yes,3.0,4,No
+EMP0740,Human Resources, GANDHINAGAR,Mid-Level,Female,29,08 Jan 2021,5.9," 64,500 ",Yes,3.0,4,No
+EMP0741,Engineering,Bengaluru,Junior,Male,21,07 Jan 2025,1.9,65500,No,2.0,3,No
+EMP0742, operations ,Bengaluru,Junior,Female,25,02 Dec 2023,3.0," 32,000 ",Yes,3.0,3,No
+EMP0743,Operations,Gandhinagar,Mid-Level,Female,33,27-04-2023,3.6,57000,Yes,3.0,3,Y
+EMP0744,SALES,Gandhinagar,Junior,Female,23,27 Apr 2023,3.6,45000,Yes,1.0,4,Yes
+EMP0745,OPERATIONS,Mumbai,Senior,Male,35,16 Aug 2019,7.3,INR 76500,Yes,1.0,3,No
+EMP0746,SALES,Gandhinagar,Junior,Female,30,2026-01-07,0.9,36500,No,3.0,2,No
+EMP0747,Operations,Gandhinagar,Senior,Male,33,27-04-2020,6.6,74500,Yes,4.0,3,No
+EMP0748,SALES,  BENGALURU ,Junior,Male,21,02-12-2021,5.0,37500,Yes,2.0,3,Yes
+EMP0749,Operations,Mumbai,Mid-Level,Female,29,14-02-2017,9.8," 45,500 ",Yes,4.0,3,No
+EMP0750,Human Resources,Gandhinagar,Senior,Male,39,15 Aug 2021,5.3,88000,Yes,1.0,3,No
+EMP0751,Human Resources,Mumbai,Mid-Level,Male,25,2022-12-02,4.0,65000,No,3.0,3,No
+EMP0752,Sales,Bengaluru,Junior,Female,26,02-06-2026,0.5,38000,No,1.0,4,No
+EMP0753,Engineering,Gandhinagar,Junior,Male,26,22 Mar 2020,6.7,62500,Yes,1.0,3,No
+EMP0754,Engineering,Mumbai  ,Lead,Male,38,04-06-2019,7.5,174000,No,4.0,4,No
+EMP0755,Human Resources,Bengaluru,Junior,Male,26,14 Feb 2017,9.8,35500,No,3.0,3,No
+EMP0756,Engineering,Gandhinagar,Mid-Level,Male,31,09-07-2023,3.4,INR 91500,No,3.0,4,Yes
+EMP0757,Sales,Bengaluru,Mid-Level,Female,32,21-03-2025,1.7,"₹70,000",No,3.0,3,No
+EMP0758,Sales,Banglore,Junior,Female,22,2023-09-20,3.2,37000,No,3.0,3,No
+EMP0759, sales ,  BENGALURU ,Mid-Level,Non-Binary,30,02 Dec 2022,4.0,"₹73,500",yes,2.0,4,Yes
+EMP0760,Engineering,Mumbai,Mid-Level,Female,33,2024-02-14,2.8,101000,no,3.0,3,No
+EMP0761,Sales,Banglore,Mid-Level,Male,33,02-12-2021,5.0,74000,No,2.0,4,No
+EMP0762,Finance,Mumbai  ,Lead,Female,43,2019-12-03,7.0,"₹141,500",Yes,2.0,4,Yes
+EMP0763,Sales,Bengaluru,Senior,Male,30,21 Sep 2019,7.2,98000,No,1.0,3,No
+EMP0764,Sales,Banglore,Mid-Level,Female,31,2024-03-21,2.7,69500,yes,3.0,4,No
+EMP0765,Sales  ,  BENGALURU ,Junior,Female,26,13-02-2022,4.8,43500,Yes,2.0,3,Yes
+EMP0766,HUMAN RESOURCES,Gandhinagar,Senior,Female,32,09 Jan 2019,7.9,86000,No,2.0,4,No
+EMP0767,Human Resources,Gandhinagar,Mid-Level,Male,26,16 Aug 2019,7.3,60500,Yes,4.0,3,yes
+EMP0768,Engineering,Gandhinagar,Mid-Level,Female,29,14-02-2024,2.8,"₹95,500",Yes,3.0,3,No
+EMP0769,Operations,Bengaluru,Junior,Male,25,14-08-2025,1.3,33500,Y,2.0,5,No
+EMP0770,Sales, BOMBAY,Senior,Male,40,27-10-2021,5.1,97000,No,3.0,3,No
+EMP0771,Engineering,Bengaluru,Senior,Female,31,2022-12-02,4.0,137500,No,4.0,3,No
+EMP0772,SALES,Bengaluru,Lead,Male,44,22-03-2022,4.7,132500,Yes,3.0,4,Yes
+EMP0773, finance ,Bengaluru,Mid-Level,Female,25,2023-03-22,3.7,87500,No,3.0,3,No
+EMP0774,Engineering,Mumbai,Mid-Level,Male,29,2023-03-22,3.7,93000,Yes,3.0,4,Yes
+EMP0775,Operations  ,Gandhinagar,Junior,Male,29,03-06-2022,4.5,28500,No,3.0,5,No
+EMP0776,SALES,Bengaluru,Junior,Male,26,2025-03-21,1.7,36000,Yes,3.0,3,No
+EMP0777,Operations,Mumbai,Junior,Female,22,2023-06-03,3.5,28500,No,3.0,3,No
+EMP0778, engineering ,Gandhinagar,Junior,Male,29,2022-08-15,4.3,55000,Yes,4.0,4,Yes
+EMP0779,Operations,Bengaluru,Mid-Level,Female,31,15-08-2022,4.3,57500,No,3.0,4,No
+EMP0780,Finance,Bengaluru,Junior,Male,25,27-10-2020,6.1,43000,Yes,3.0,4,Yes
+EMP0781,Engineering,Bengaluru,Lead,Male,40,20-09-2021,5.2,168500,No,1.0,5,No
+EMP0782,Operations,mumbai ,Junior,Male,22,14 Feb 2017,9.8,32000,yes,2.0,4,Yes
+EMP0783,Engineering,Bengaluru,Mid-Level,Male,25,22-03-2022,4.7,INR 83000,No,3.0,4,Yes
+EMP0784,Engineering,Gandhinagar,Junior,Male,26,02-06-2025,1.5,59500,No,3.0,3,No
+EMP0785,Engineering,Gandhinagar,Junior,Male,25,01-12-2025,1.0," 59,000 ",No,1.0,5,No
+EMP0786,Engineering,Mumbai,Lead,Female,37,16-08-2018,8.3,166000,No,2.0,2,No
+EMP0787,Engineering,bangalore,Junior,Female,26,2023-08-15,3.3,51500,No,3.0,3,No
+EMP0788,Human Resources,  BENGALURU ,Mid-Level,Non-Binary,34,15-08-2022,4.3,60000,No,2.0,3,No
+EMP0789, engineering ,Bengaluru,Lead,Female,39,20-09-2021,5.2,205000,No,3.0,4,No
+EMP0790,Engineering,bangalore,Senior,Male,33,09 Jan 2019,7.9,125000,No,4.0,3,No
+EMP0791,Human Resources,Mumbai,Junior,Male,24,08-01-2024,2.9,-32500,No,2.0,4,No
+EMP0792,Engineering,Mumbai,Senior,Female,33,2017-02-14,9.8,118000,No,2.0,4,No
+EMP0793,Sales  , BOMBAY,Junior,Female,24,13-02-2021,5.8,35500,Yes,4.0,3,No
+EMP0794,Sales,Mumbai,Lead,Male,37,27 Apr 2020,6.6,125000,No,3.0,3,No
+EMP0795,Engineering, BOMBAY,Mid-Level,Male,26,2021-09-20,5.2,91000,No,2.0,3,No
+EMP0796,Sales  ,Mumbai,Mid-Level,Male,27,02 Dec 2022,4.0,72500,Y,4.0,3,Yes
+EMP0797,Engineering,Mumbai,Mid-Level,Male,33,03 Jun 2023,3.5,93000,Yes,2.0,4,Yes
+EMP0798,Finance,Gandhinagar,Mid-Level,Female,28,2023-01-08,3.9,75500,No,3.0,4,No
+EMP0799, engineering ,Bengaluru,Mid-Level,Male,28,22-03-2023,3.7,82500,No,3.0,3,Yes
+EMP0800, sales ,Bengaluru,Junior,Male,23,20-09-2022,4.2,46500,No,4.0,3,No
+EMP0801,Operations,Mumbai,Junior,Male,22,26-04-2026,0.6,28000,No,2.0,3,No
+EMP0802,Operations, BOMBAY,Mid-Level,Male,30,15 Aug 2023,3.3,47000,Yes,3.0,4,No
+EMP0803,Operations,Mumbai,Mid-Level,Male,27,08-01-2023,3.9,47000,No,2.0,4,No
+EMP0804,Sales,Gandhinagar,Junior,Male,26,14 Aug 2025,1.3,43000,Yes,3.0,3,Yes
+EMP0805,Sales,Bengaluru,Junior,Male,28,14 Feb 2017,9.8,42000,No,3.0,5,Yes
+EMP0806,Operations,Gandhinagar,Junior,Female,27,20 Sep 2023,3.2,29000,no,4.0,3,Yes
+EMP0807,Sales,Bengaluru,Lead,Male,39,09 Jul 2021,5.4,133500,No,2.0,4,No
+EMP0808,Engineering,bangalore,Junior,Female,24,26 Apr 2024,2.6,57500,No,2.0,3,Yes
+EMP0809,SALES,Bengaluru,Junior,Female,22,2024-01-08,2.9,37500,Yes,3.0,3,Yes
+EMP0810,Sales,Bengaluru,Mid-Level,Female,35,09 Jul 2025,1.4,66000,No,1.0,4,Yes
+EMP0811,Operations,Bengaluru,Mid-Level,Male,31,2025-04-26,1.6," 53,500 ",No,3.0,4,No
+EMP0812,Operations,gandinagar,Junior,Female,22,2024-06-02,2.5,INR 30000,No,3.0,4,Yes
+EMP0813,Engineering,bangalore,Lead,Female,33,2017-08-16,9.3,177500,yes,1.0,4,Yes
+EMP0814,Engineering,bangalore,Junior,Male,24,27-04-2023,3.6,54500,No,4.0,3,No
+EMP0815,Human Resources,Bengaluru,Mid-Level,Male,29,03-06-2020,6.5,68000,No,4.0,4,No
+EMP0816,Engineering,Bengaluru,Junior,Male,24,26-10-2024,2.1," 66,500 ",No,4.0,4,No
+EMP0817, sales ,Gandhinagar,Junior,Female,23,2023-06-03,3.5,34500,Yes,4.0,3,Yes
+EMP0818,Engineering,Banglore,Mid-Level,Male,27,26 Apr 2025,1.6,"₹82,500",N,2.0,3,No
+EMP0819,Engineering,Mumbai,Senior,Female,41,27-10-2021,5.1,INR 149000,no,3.0,5,No
+EMP0820, engineering ,Bengaluru,Lead,Male,35,27 Oct 2021,5.1,156000,No,3.0,4,No
+EMP0821,Operations,Mumbai,Senior,Male,31,2022-08-15,4.3,72500,Yes,3.0,4,No
+EMP0822,Operations,Bengaluru,Junior,Female,24,14-02-2024,2.8,INR 32500,No,2.0,3,No
+EMP0823,Engineering,Mumbai,Junior,Female,24,2025-07-09,1.4,53500,No,2.0,5,No
+EMP0824,Sales,Bengaluru,Lead,Male,41,14 Feb 2017,9.8,134500,No,2.0,3,No
+EMP0825,Operations,Bengaluru,Mid-Level,Female,30,2021-10-27,5.1,46000,No,4.0,3,No
+EMP0826, sales ,  BENGALURU ,Senior,Female,39,03 Jun 2023,3.5,-102000,No,2.0,4,Yes
+EMP0827,Engineering,Gandhinagar,Mid-Level,Male,28,2022-09-20,4.2,87000,No,2.0,3,Yes
+EMP0828,Human Resources,Bengaluru,Senior,Female,32,2019-12-03,7.0,76500,No,3.0,3,No
+EMP0829,Operations,Bengaluru,Senior,Male,37,08-01-2023,3.9,71000,Yes,3.0,4,No
+EMP0830,FINANCE,Gandhinagar,Junior,Male,28,2022-04-28,4.6,52500,Yes,3.0,4,Yes
+EMP0831,Engineering,Mumbai  ,Junior,Female,27,13 Feb 2021,5.8,54500,Y,4.0,4,No
+EMP0832,Human Resources,Bengaluru,Mid-Level,Non-Binary,34,15-08-2023,3.3,"₹57,000",Yes,4.0,2,No
+EMP0833,Engineering,Bengaluru,Lead,Female,39,14 Feb 2017,9.8,170500,No,4.0,5,No
+EMP0834,Sales,Mumbai,Mid-Level,Male,30,14 Feb 2017,9.8,64500,No,4.0,3,No
+EMP0835,Engineering,Bengaluru,Junior,Male,26,08 Jul 2026,0.4,66000,No,2.0,3,No
+EMP0836,Human Resources,Bengaluru,Mid-Level,Female,32,2021-08-15,5.3,"₹63,000",No,3.0,2,No
+EMP0837,Engineering,Mumbai,Junior,Male,26,21 Mar 2024,2.7,56500,Yes,3.0,3,yes
+EMP0838,Finance,Bengaluru,Junior,Male,28,19-09-2024,2.2,42500,No,3.0,3,No
+EMP0839,Engineering,Gandhinagar,Lead,Female,42,2017-02-14,9.8,186000,N,2.0,3,No
+EMP0840,ENGINEERING,Bengaluru,Senior,Male,34,22-03-2023,3.7,117500,No,2.0,3,No
+EMP0841,ENGINEERING,Banglore,Senior,Male,42,14-02-2019,7.8,137500,Yes,1.0,4,No
+EMP0842,Operations,Bengaluru,Mid-Level,Male,26,21 Mar 2025,1.7,57000,N,3.0,3,No
+EMP0843,Operations,Bengaluru,Mid-Level,Female,31,14 Feb 2017,9.8,55500,No,4.0,3,No
+EMP0844,Finance,Gandhinagar ,Junior,Female,29,2025-02-12,1.8,53500,No,2.0,3,No
+EMP0845,Engineering,Bengaluru,Mid-Level,Female,30,21-03-2024,2.7,91000,No,4.0,3,No
+EMP0846, finance ,Bengaluru,Mid-Level,Male,27,22-03-2023,3.7,79000,Yes,3.0,4,Yes
+EMP0847, engineering ,Gandhinagar,Junior,Male,26,2020-09-20,6.2,59000,No,1.0,4,No
+EMP0848,Engineering,Gandhinagar,Mid-Level,Female,29,09 Jul 2022,4.4,103000, NO,2.0,4,No
+EMP0849,Sales,Gandhinagar,Mid-Level,Male,34,26-10-2024,2.1,71000, NO,3.0,4,No
+EMP0850,Operations,Gandhinagar,Senior,Male,34,15-08-2022,4.3,78000,No,3.0,3,No
+EMP0851,Sales,Mumbai,Mid-Level,Female,31,16-08-2019,7.3,72000,Yes,3.0,3,Yes
+EMP0852,Engineering,Bengaluru,Junior,Female,32,19-09-2025,1.2,58000,Yes,2.0,3,No
+EMP0853,Human Resources,Mumbai,Senior,Male,35,16 Aug 2019,7.3,89000,N,2.0,3,No
+EMP0854,Sales,Gandhinagar,Mid-Level,Male,26,26-04-2025,1.6,68000,No,4.0,3,Yes
+EMP0855,Human Resources,Gandhinagar,Mid-Level,Male,30,13-02-2021,5.8,60500,No,3.0,4,No
+EMP0856,Operations,Mumbai,Senior,Male,29,09-07-2021,5.4,67000,Yes,4.0,4,No
+EMP0857,Human Resources,Gandhinagar,Junior,Male,25,19 Sep 2025,1.2,36500,No,4.0,3,No
+EMP0858,Finance,Mumbai,Junior,Male,24,01 Dec 2025,1.0,55000,No,4.0,3,No
+EMP0859,Sales,Bengaluru,Lead,Female,37,02 Dec 2020,6.0,122500,Yes,2.0,4,Yes
+EMP0860,Operations,Bengaluru,Junior,Female,30,03 Dec 2019,7.0,32500,No,4.0,4,No
+EMP0861,Engineering,Bengaluru,Senior,Female,34,20 Sep 2022,4.2,149000,No,3.0,4,No
+EMP0862,Operations,Mumbai,Junior,Female,23,20 Sep 2021,5.2,36000,no,4.0,4,No
+EMP0863,Finance,Mumbai,Senior,Male,38,2017-02-14,9.8,102000,No,1.0,3,Yes
+EMP0864,Operations,Gandhinagar,Senior,Female,37,22-03-2023,3.7,73000, NO,2.0,3,No
+EMP0865,SALES,Gandhinagar,Junior,Male,29,01-12-2024,2.0,46000,Yes,3.0,3,No
+EMP0866,Sales,Bengaluru,Junior,Female,26,2023-09-20,3.2,39000,Yes,2.0,4,No
+EMP0867,Engineering,Mumbai,Junior,Female,24,27-10-2020,6.1,61000,No,3.0,3,No
+EMP0868,Finance  ,Mumbai,Senior,Male,42,20-09-2020,6.2,125500,No,2.0,5,No
+EMP0869,Sales,Mumbai,Mid-Level,Female,28,20-09-2022,4.2,71000,No,3.0,2,No
+EMP0870,Finance, GANDHINAGAR,Junior,Male,22,14 Feb 2017,9.8,44500,No,4.0,4,No
+EMP0871,Sales,Banglore,Mid-Level,Female,26,26-04-2024,2.6,64000,No,2.0,3,No
+EMP0872,Human Resources  ,Mumbai,Junior,Male,27,2023-02-13,3.8,39500, NO,4.0,5,No
+EMP0873,Finance,Gandhinagar,Junior,Male,23,14-08-2025,1.3,40500,No,3.0,4,No
+EMP0874,Engineering,Bengaluru,Senior,Male,37,2021-12-02,5.0," 136,500 ",N,2.0,3,No
+EMP0875,Finance,Bengaluru,Junior,Female,21,08-07-2026,0.4," 51,000 ",No,2.0,4,Yes
+EMP0876,Sales,Gandhinagar,Junior,Male,22,15 Aug 2020,6.3,41000,No,3.0,4,No
+EMP0877,Operations  ,Bengaluru,Mid-Level,Male,32,26-10-2024,2.1,47500,No,3.0,4,No
+EMP0878,Operations,Mumbai,Mid-Level,Female,29,13-02-2022,4.8,55500,Yes,4.0,4,No
+EMP0879,Human Resources,Bengaluru,Mid-Level,Male,30,14 Feb 2017,9.8,61500,No,1.0,5,No
+EMP0880,Engineering  ,gandinagar,Mid-Level,Male,28,14-02-2017,9.8,81500,Yes,3.0,3,Yes
+EMP0881,Operations,Bengaluru,Mid-Level,Male,30,20 Sep 2022,4.2,"₹59,000",Yes,4.0,5,Yes
+EMP0882,Human Resources,Bengaluru,Mid-Level,Male,30,2021-10-27,5.1,67000,No,4.0,5,No
+EMP0883,Sales,Bengaluru,Mid-Level,Female,25,02-12-2020,6.0,56000,N,1.0,4,No
+EMP0884,Sales,Gandhinagar,Senior,Female,28,22 Mar 2023,3.7,85500,Yes,3.0,3,Yes
+EMP0885,Operations,Bengaluru,Mid-Level,Male,29,02 Jun 2025,1.5,59000,No,3.0,3,No
+EMP0886,Human Resources  ,Bengaluru,Mid-Level,Male,32,08 Jan 2023,3.9,50500,No,4.0,4,No
+EMP0887,OPERATIONS,Bengaluru,Junior,Female,21,2025-07-09,1.4,INR 36000,No,3.0,4,No
+EMP0888,Sales,Bengaluru,Mid-Level,Female,27,08-07-2024,2.4,"₹59,000",No,1.0,4,Y
+EMP0889,FINANCE,Gandhinagar,Senior,Male,32,2017-02-14,9.8," 115,000 ",No,2.0,4,No
+EMP0890,Finance,Mumbai,Junior,Female,21,08 Jul 2024,2.4,54500,No,1.0,5,No
+EMP0891, engineering ,Gandhinagar,Lead,Female,39,27-10-2021,5.1,189500,No,3.0,4,Yes
+EMP0892,Human Resources,Gandhinagar,Lead,Female,41,03 Jun 2022,4.5,107500,Yes,3.0,3,No
+EMP0893,Finance  ,Mumbai,Mid-Level,Female,31,19 Sep 2024,2.2,66000,No,1.0,2,Yes
+EMP0894,Finance,Bengaluru,Junior,Male,22,2017-02-14,9.8,44500,No,1.0,4,No
+EMP0895,Sales,Bengaluru,Mid-Level,Male,32,2024-09-19,2.2,68500,No,3.0,3,No
+EMP0896,Human Resources,Mumbai,Senior,Female,33,03-06-2021,5.5,94000,Yes,3.0,3,No
+EMP0897,Finance,Bengaluru,Mid-Level,Female,27,02 Jun 2025,1.5,85000,No,2.0,3,Yes
+EMP0898,Human Resources, BOMBAY,Lead,Male,38,21-09-2019,7.2,99000,No,2.0,3,No
+EMP0899,Engineering,Mumbai,Mid-Level,Female,30,14 Aug 2024,2.3,INR 103500,Yes,2.0,5,No
+EMP0900,Engineering,  BENGALURU ,Lead,Male,43,2020-07-09,6.4,183500,N,4.0,3,Yes
+EMP0901,Engineering,Gandhinagar,Mid-Level,Female,32,28 Apr 2021,5.6,104500,No,3.0,3,No
+EMP0902,Operations,Mumbai,Senior,Female,38,2017-04-28,9.6,70500,Yes,3.0,4,No
+EMP0903, operations ,  BENGALURU ,Junior,Male,22,02 Jun 2025,1.5,34000,No,2.0,4,No
+EMP0904,Engineering,Mumbai,Junior,Female,31,12 Feb 2026,0.8," 66,500 ",No,1.0,4,No
+EMP0905,Engineering,Mumbai,Mid-Level,Male,26,08-01-2024,2.9,107000,No,3.0,4,No
+EMP0906,Engineering,Bengaluru,Senior,Female,35,15 Aug 2020,6.3," 133,500 ", NO,3.0,2,No
+EMP0907,ENGINEERING,Bengaluru,Junior,Female,24,07 Jan 2025,1.9,53500,No,4.0,3,No
+EMP0908,Engineering,Bengaluru,Senior,Female,38,09 Jul 2022,4.4," 154,000 ",No,4.0,4,No
+EMP0909,Engineering,Gandhinagar,Junior,Male,31,28-04-2019,7.6,INR 49000,no,3.0,2,No
+EMP0910,OPERATIONS,Mumbai,Mid-Level,Male,31,08-01-2024,2.9,57500,No,3.0,5,No
+EMP0911,Finance,Bengaluru,Senior,Male,37,03 Jun 2020,6.5,"₹111,500",No,1.0,2,No
+EMP0912,Engineering,Gandhinagar,Senior,Female,33,2022-01-08,4.9,127500,No,2.0,4,No
+EMP0913,Engineering,Bengaluru,Mid-Level,Male,27,28 Apr 2021,5.6,96000, NO,4.0,5,No
+EMP0914,Engineering,mumbai ,Junior,Male,26,21 Sep 2019,7.2,57500,No,4.0,4,No
+EMP0915, engineering ,Bengaluru,Junior,Female,27,27-10-2023,3.1,61000,Yes,2.0,3,No
+EMP0916,Operations,Bengaluru,Junior,Male,24,08 Jan 2023,3.9,35500,No,3.0,3,No
+EMP0917, sales ,Bengaluru,Junior,Male,28,02-06-2026,0.5,35000,No,3.0,2,No
+EMP0918,Finance,Gandhinagar ,Junior,Male,31,2023-12-02,3.0,45500,No,3.0,4,No
+EMP0919,Engineering,Bengaluru,Junior,Female,26,07 Jan 2026,0.9,66500,no,4.0,3,No
+EMP0920,Sales,Gandhinagar,Senior,Female,33,2022-04-28,4.6,106500,No,4.0,4,No
+EMP0921,Engineering,Bengaluru,Senior,Female,36,13-02-2023,3.8,"₹121,500",No,2.0,4,Yes
+EMP0922,Sales,Bengaluru,Junior,Female,24,27-04-2023,3.6,34500,No,4.0,3,No
+EMP0923,Finance  ,Gandhinagar ,Junior,Male,26,26 Oct 2025,1.1,44000,No,2.0,3,No
+EMP0924,Finance,Bengaluru,Mid-Level,Female,30,07-01-2025,1.9,86000,No,4.0,4,No
+EMP0925,Finance,Mumbai  ,Senior,Male,36,09 Jul 2021,5.4,INR 120000,No,3.0,3,No
+EMP0926,Operations,Gandhinagar,Mid-Level,Male,199,2024-08-14,2.3,"₹50,000",Yes,3.0,3,No
+EMP0927,Sales,Bengaluru,Mid-Level,Male,30,2025-04-26,1.6,72000,N,3.0,4,Yes
+EMP0928,Sales,Bengaluru,Mid-Level,Female,26,27-10-2021,5.1,66000,No,1.0,5,Yes
+EMP0929,Engineering,Mumbai,Mid-Level,Male,31,2023-12-02,3.0,81000, YES ,4.0,3,No
+EMP0930,Operations,bangalore,Mid-Level,Female,32,26 Apr 2025,1.6,60500,Yes,4.0,3,Yes
+EMP0931, finance ,  BENGALURU ,Mid-Level,Female,29,22 Mar 2022,4.7,77500,Yes,2.0,4,Yes
+EMP0932,Finance,Bengaluru,Senior,Male,36,28 Oct 2019,7.1,INR 125000,Yes,4.0,3,No
+EMP0933, engineering ,Bengaluru,Junior,Male,23,2024-02-14,2.8,52000,No,1.0,5,No
+EMP0934,Operations,Gandhinagar,Senior,Male,34,10-07-2019,7.4,"₹73,000",Yes,3.0,4,No
+EMP0935,Operations,Gandhinagar,Mid-Level,Male,28,26-04-2024,2.6,"₹55,500",No,4.0,3,No
+EMP0936,Operations, BOMBAY,Junior,Female,27,12 Feb 2025,1.8,36000,No,4.0,5,No
+EMP0937,Engineering  ,bangalore,Junior,Female,28,2025-03-21,1.7,INR 58000,Y,4.0,3,Yes
+EMP0938,Operations,Bengaluru,Mid-Level,Female,29,2024-08-14,2.3," 58,000 ",No,4.0,5,Yes
+EMP0939,Operations,  BENGALURU ,Senior,Male,39,2022-06-03,4.5,71000,No,1.0,3,Yes
+EMP0940,Operations,Banglore,Senior,Female,33,2018-04-28,8.6,INR 76500,No,3.0,3,No
+EMP0941,Engineering,  BENGALURU ,Lead,Male,37,09-07-2022,4.4,"₹193,500",No,4.0,3,Yes
+EMP0942,Sales  ,Bengaluru,Lead,Male,37,22 Sep 2018,8.2,125500,no,3.0,3,No
+EMP0943,Engineering,Bengaluru,Mid-Level,Male,33,03-06-2022,4.5,105500,No,3.0,5,No
+EMP0944,Engineering,Mumbai,Junior,Female,28,28-10-2017,9.1," 54,000 ",Yes,4.0,3,Yes
+EMP0945,Operations,Bengaluru,Mid-Level,Male,32,28-04-2022,4.6,49000,Yes,4.0,5,No
+EMP0946,Sales  ,Mumbai,Junior,Male,21,08-01-2023,3.9,43500,No,4.0,4,yes
+EMP0947,Engineering,Gandhinagar,Junior,Male,25,26-04-2024,2.6,"₹63,500",No,4.0,2,No
+EMP0948,Sales,mumbai ,Mid-Level,Male,32,2024-07-08,2.4,65500,Yes,2.0,5,Yes
+EMP0949,ENGINEERING,Mumbai  ,Senior,Male,27,2022-04-28,4.6,"₹119,500",No,4.0,4,No
+EMP0950,SALES,Gandhinagar ,Senior,Male,33,09-07-2023,3.4,99000,Yes,2.0,3,Yes
+EMP0951,Engineering,Mumbai,Mid-Level,Male,30,02-12-2021,5.0," 96,500 ",No,1.0,3,No
+EMP0952,Operations  ,Bengaluru,Junior,Male,29,26-04-2025,1.6,30000,Y,3.0,4,No
+EMP0953,Operations,Gandhinagar,Senior,Male,35,16-08-2018,8.3,85500,No,4.0,3,Yes
+EMP0954,Engineering,Gandhinagar,Senior,Male,36,2021-08-15,5.3,133500,No,3.0,4,No
+EMP0955, engineering ,Mumbai  ,Junior,Female,21,14 Feb 2017,9.8,58500,No,3.0,4,No
+EMP0956,Sales,  BENGALURU ,Lead,Male,35,2017-10-28,9.1,"₹111,500",Yes,3.0,3,No
+EMP0957,Engineering, GANDHINAGAR,Mid-Level,Female,28,21 Mar 2025,1.7,87500,No,3.0,4,No
+EMP0958, sales ,Bengaluru,Mid-Level,Male,28,28-04-2022,4.6,74500,Yes,3.0,4,Yes
+EMP0959,Engineering,Gandhinagar,Mid-Level,Female,27,28 Apr 2021,5.6,105000,No,1.0,4,No
+EMP0960,Sales,Bengaluru,Mid-Level,Male,29,02-12-2022,4.0,67500,Yes,4.0,3,Y
+EMP0961,Engineering,Mumbai  ,Mid-Level,Female,27,08 Jan 2023,3.9,102500,N,2.0,4,No
+EMP0962,SALES,Bengaluru,Junior,Female,24,27 Oct 2022,4.1,34500,No,3.0,4,No
+EMP0963,Human Resources,Bengaluru,Junior,Male,24,2023-04-27,3.6,38000,No,1.0,5,Yes
+EMP0964,Engineering,Gandhinagar,Lead,Male,38,09 Jul 2021,5.4,171500,No,3.0,4,Y
+EMP0965,Operations,Mumbai,Junior,Male,26,28-10-2018,8.1,29500,No,3.0,3,No
+EMP0966, sales ,Gandhinagar,Mid-Level,Female,33,08 Jul 2024,2.4,65500,Yes,3.0,4,Yes
+EMP0967,Engineering,Bengaluru,Mid-Level,Male,27,03 Dec 2019,7.0,79500,N,2.0,3,No
+EMP0968,Engineering, GANDHINAGAR,Senior,Male,40,20 Sep 2022,4.2,138500,No,3.0,2,No
+EMP0969,Finance,Gandhinagar,Senior,Female,32,09-07-2022,4.4,97000,No,3.0,2,No
+EMP0970,Operations,Mumbai,Senior,Male,32,08 Jan 2023,3.9,90000, NO,2.0,4,Yes
+EMP0971,Engineering,Gandhinagar,Mid-Level,Male,26,21 Mar 2024,2.7," 102,500 ",No,1.0,4,No
+EMP0972,Finance,Mumbai,Mid-Level,Male,27,14-02-2024,2.8,73000,Yes,2.0,5,Yes
+EMP0973,Human Resources,mumbai ,Senior,Male,29,14-02-2017,9.8,92000,No,4.0,3,Yes
+EMP0974,Engineering,Gandhinagar,Lead,Female,39,14 Feb 2017,9.8," 201,500 ",Yes,2.0,3,No
+EMP0975,Sales,Gandhinagar,Mid-Level,Female,28,23 Mar 2018,8.7,65000,Yes,1.0,3,Y
+EMP0976,ENGINEERING,Bengaluru,Mid-Level,Female,29,27-10-2022,4.1,INR 103000, NO,1.0,5,Yes
+EMP0977,Finance,Mumbai,Mid-Level,Male,26,08-01-2024,2.9,73000,No,4.0,2,Yes
+EMP0978,Operations,Bengaluru,Mid-Level,Male,25,02-06-2025,1.5,54000,Yes,4.0,3,Yes
+EMP0979,Engineering,Bengaluru,Senior,Male,29,03-06-2020,6.5,127500,No,3.0,4,Yes
+EMP0980,Operations,Gandhinagar,Senior,Male,30,27 Oct 2023,3.1,INR 72500,Yes,1.0,4,Yes
+EMP0981,Engineering  ,Gandhinagar ,Mid-Level,Female,26,21 Mar 2024,2.7,90000,No,3.0,3,No
+EMP0982,Sales,Gandhinagar ,Mid-Level,Male,26,27 Oct 2023,3.1,69000,No,1.0,3,No
+EMP0983,Human Resources,mumbai ,Senior,Non-Binary,34,2021-10-27,5.1,82000,N,1.0,4,No
+EMP0984,Sales,Bengaluru,Junior,Female,25,09 Jul 2023,3.4,43000,Yes,4.0,5,No
+EMP0985,Finance,Mumbai,Senior,Male,34,2023-06-03,3.5,INR 131000,No,2.0,3,Yes
+EMP0986,Engineering,Gandhinagar,Mid-Level,Male,33,03-06-2023,3.5,99500,Y,3.0,3,No
+EMP0987,Engineering,Bengaluru,Lead,Male,40,14-02-2017,9.8,177500,No,1.0,3,No
+EMP0988,ENGINEERING,Bengaluru,Mid-Level,Female,30,19-09-2024,2.2,80000,No,4.0,4,No
+EMP0989,Human Resources,bangalore,Junior,Female,28,2024-07-08,2.4,31000,No,3.0,3,No
+EMP0990,Engineering,Banglore,Lead,Male,40,27-10-2021,5.1,159500, NO,2.0,4,Yes
+EMP0991,SALES,Mumbai,Junior,Female,24,15-08-2021,5.3,36000,Yes,3.0,3,Yes
+EMP0992,Engineering,Banglore,Junior,Female,22,09-07-2020,6.4,"₹66,000",No,4.0,3,No
+EMP0993,Human Resources,Banglore,Junior,Male,21,04-06-2019,7.5,34000,No,3.0,4,No
+EMP0994,Sales,Gandhinagar,Lead,Male,38,20 Sep 2022,4.2,107500,No,2.0,3,No
+EMP0995,Sales  ,Banglore,Mid-Level,Male,25,09-07-2023,3.4,60000,No,4.0,5,No
+EMP0996, finance ,Gandhinagar,Junior,Female,27,23 Mar 2017,9.7,45500,No,2.0,2,No
+EMP0997,Sales  ,Bengaluru,Junior,Male,30,07 Jan 2025,1.9,45500,No,1.0,4,No
+EMP0998, finance ,Mumbai,Lead,Non-Binary,39,14 Feb 2017,9.8,172000,No,1.0,3,No
+EMP0999,Operations,gandinagar,Mid-Level,Male,27,27 Oct 2020,6.1,55500,Yes,2.0,3,Yes
+EMP1000,Operations,Bengaluru,Mid-Level,Female,29,21-03-2024,2.7,"₹56,500",No,4.0,5,No
+EMP1001,Operations  ,Bengaluru,Junior,Female,24,2022-10-27,4.1,33500,No,3.0,3,No
+EMP1002,Operations,Mumbai,Junior,Male,24,15-08-2020,6.3,31000,Yes,3.0,4,Yes
+EMP1003,Engineering,Gandhinagar,Junior,Female,21,21-03-2024,2.7,66000,No,3.0,3,No
+EMP1004,Sales,Gandhinagar,Mid-Level,Male,32,20 Sep 2023,3.2,72000,No,3.0,4,Yes
+EMP1005,Engineering  ,gandinagar,Mid-Level,Male,22,14-02-2024,2.8,93500,No,4.0,4,No
+EMP1006, sales ,Mumbai,Junior,Female,23,23 Mar 2019,7.7,44000,Yes,2.0,3,Yes
+EMP1007, sales ,Gandhinagar,Mid-Level,Male,36,03-12-2018,8.0,57500,No,3.0,3,No
+EMP1008,Human Resources  ,Bengaluru,Mid-Level,Male,27,2024-01-08,2.9,54000,N,4.0,3,No
+EMP1009,Engineering,Mumbai,Senior,Male,33,2023-03-22,3.7,"₹155,500",No,4.0,4,No
+EMP1010,Operations,Gandhinagar,Lead,Male,39,23 Mar 2019,7.7,104000,No,4.0,3,No
+EMP1011,Finance,Gandhinagar,Junior,Female,28,15-08-2021,5.3," 47,500 ",No,2.0,3,Yes
+EMP1012,Human Resources  ,  BENGALURU ,Senior,Male,34,2019-01-09,7.9,79500,No,2.0,4,No
+EMP1013,Engineering,Gandhinagar ,Mid-Level,Male,22,22-03-2022,4.7,"₹81,000", NO,4.0,3,No
+EMP1014,Engineering,Mumbai,Senior,Male,33,22-03-2023,3.7,160000,No,1.0,3,No
+EMP1015,Sales,Bengaluru,Mid-Level,Male,24,28-10-2018,8.1,"₹60,500",Yes,3.0,3,Yes
+EMP1016,Engineering  ,Gandhinagar,Senior,Male,35,2022-04-28,4.6,"₹131,000",No,4.0,3,yes
+EMP1017,Human Resources,Bengaluru,Senior,Non-Binary,32,27-10-2020,6.1," 80,000 ",No,2.0,4,No
+EMP1018,Engineering,  BENGALURU ,Junior,Male,25,2026-01-07,0.9,64500,No,1.0,3,No
+EMP1019,Operations,Mumbai  ,Mid-Level,Female,30,27-10-2021,5.1," 56,500 ",No,1.0,4,Y
+EMP1020,Sales,Bengaluru,Lead,Female,39,2018-12-03,8.0,134000,No,3.0,3,No
+EMP1021,Human Resources  ,Banglore,Senior,Female,41,2023-08-15,3.3,91000,No,2.0,3,No
+EMP1022,Operations,Gandhinagar,Mid-Level,Male,26,2020-08-15,6.3,60000,Yes,3.0,3,No
+EMP1023,Operations,  BENGALURU ,Mid-Level,Male,27,22 Mar 2022,4.7,47500,Yes,3.0,3,No
+EMP1024,Engineering,Mumbai,Lead,Male,41,03-06-2022,4.5," 173,500 ",No,3.0,3,No
+EMP1025,Sales,Bengaluru,Junior,Male,24,22-03-2022,4.7,39000,Yes,3.0,3,Yes
+EMP1026,Engineering,Gandhinagar,Mid-Level,Male,30,02 Dec 2022,4.0,103000, NO,4.0,5,No
+EMP1027,Engineering,Mumbai,Mid-Level,Male,26,14-02-2017,9.8,94000,No,3.0,4,No
+EMP1028,Operations,bangalore,Junior,Female,32,26-10-2024,2.1,38000,No,1.0,3,No
+EMP1029,Sales,gandinagar,Junior,Female,27,08-07-2026,0.4,38500,Yes,3.0,3,Yes
+EMP1030,Operations,Gandhinagar,Mid-Level,Male,31,27-10-2023,3.1,INR 57000,No,2.0,3,Yes
+EMP1031,Human Resources,Mumbai,Mid-Level,Female,28,14-02-2017,9.8,INR 55500,Yes,3.0,5,No
+EMP1032,Engineering,Mumbai,Mid-Level,Male,27,02 Jun 2025,1.5,94000,No,3.0,5,No
+EMP1033,Operations,Mumbai,Junior,Male,23,2025-03-21,1.7,28500,No,3.0,4,No
+EMP1034,Engineering,Mumbai,Senior,Female,31,15-08-2022,4.3,142000,No,2.0,3,Yes
+EMP1035,Engineering,Gandhinagar,Junior,Male,30,02 Jun 2026,0.5," 59,000 ",Yes,2.0,4,Yes
+EMP1036, sales ,Bengaluru,Junior,Female,26,2024-12-01,2.0,45000,Yes,3.0,2,Yes
+EMP1037,Sales,Gandhinagar,Senior,Female,32,22-03-2022,4.7,86500,Yes,1.0,2,No
+EMP1038,Human Resources,Bengaluru,Junior,Male,24,21 Mar 2026,0.7,INR 38000,No,3.0,4,No
+EMP1039,Engineering,Mumbai,Lead,Female,37,2020-08-15,6.3,"₹201,500",Yes,4.0,3,No
+EMP1040,Operations,Bengaluru,Senior,Female,31,14 Feb 2017,9.8,76000,No,2.0,4,Y
+EMP1041,Engineering  ,Bengaluru,Senior,Female,32,14-02-2017,9.8,142500,Yes,1.0,3,No
+EMP1042, engineering ,Gandhinagar,Mid-Level,Male,29,2018-01-09,8.9," 96,500 ",No,3.0,3,Yes
+EMP1043,Engineering,  BENGALURU ,Junior,Female,28,20 Sep 2021,5.2,INR 61000, YES ,3.0,4,No
+EMP1044, human resources ,Bengaluru,Mid-Level,Female,31,28-04-2017,9.6,68000,No,3.0,3,No
+EMP1045,Engineering,Gandhinagar,Lead,Male,36,14 Feb 2017,9.8,194000,Yes,2.0,3,Yes
+EMP1046,Human Resources,bangalore,Senior,Male,34,27 Apr 2020,6.6,78500,No,1.0,3,No
+EMP1047,Engineering,Mumbai,Senior,Male,32,27-10-2022,4.1,133500,no,4.0,5,No
+EMP1048,Operations,Banglore,Senior,Female,39,09-01-2019,7.9,82000,No,2.0,5,No
+EMP1049,Sales,Gandhinagar,Mid-Level,Female,26,2023-10-27,3.1,56000,Yes,3.0,4,No
+EMP1050,Human Resources,Bengaluru,Lead,Male,40,13 Feb 2022,4.8,131500,Yes,2.0,5,Yes
+EMP1051, finance ,Bengaluru,Mid-Level,Male,31,2024-02-14,2.8,68500,No,2.0,3,No
+EMP1052,Sales,Mumbai,Lead,Female,37,28-10-2019,7.1,INR 135500,No,3.0,2,Yes
+EMP1053,Engineering,Bengaluru,Mid-Level,Female,30,20-09-2021,5.2,INR 95500,No,1.0,4,No
+EMP1054,Sales,  BENGALURU ,Junior,Male,27,2022-04-28,4.6,INR 45500,Yes,4.0,3,yes
+EMP1055,Operations,Mumbai,Senior,Male,37,02 Dec 2022,4.0,68000,No,4.0,3,No
+EMP1056,Operations  ,Bengaluru,Mid-Level,Male,26,2023-12-02,3.0,57000, YES ,4.0,5,No
+EMP1057,Operations,Bengaluru,Mid-Level,Female,32,2025-01-07,1.9,55500,Yes,4.0,3,No
+EMP1058,Engineering,Bengaluru,Mid-Level,Female,24,26-04-2024,2.6,INR 79000,No,3.0,4,No
+EMP1059,Operations,bangalore,Mid-Level,Female,33,2024-07-08,2.4,61000,Yes,4.0,2,Yes
+EMP1060,Operations,Bengaluru,Lead,Male,38,28-04-2021,5.6,88000,No,2.0,3,Yes
+EMP1061,Engineering  ,Mumbai,Senior,Female,39,13 Feb 2022,4.8,INR 156000,Yes,3.0,5,No
+EMP1062,Engineering  ,Bengaluru,Mid-Level,Female,29,02-06-2025,1.5,85500,Yes,2.0,3,No
+EMP1063,Engineering,Gandhinagar,Mid-Level,Male,30,09-07-2025,1.4,83500,No,3.0,4,Yes
+EMP1064,Human Resources,Gandhinagar ,Mid-Level,Female,29,21-03-2024,2.7,64000,Yes,1.0,3,Yes
+EMP1065,Operations,Gandhinagar,Mid-Level,Female,31,2017-07-10,9.4,53000,No,4.0,3,No
+EMP1066, operations ,Mumbai,Mid-Level,Male,31,12 Feb 2025,1.8,59000,No,1.0,5,No
+EMP1067,Engineering,Gandhinagar,Junior,Male,21,2021-08-15,5.3," 53,500 ",No,1.0,5,No
+EMP1068,OPERATIONS,Bengaluru,Junior,Female,26,09-07-2022,4.4,29500,Yes,2.0,4,Yes
+EMP1069,Engineering,Mumbai,Junior,Male,29,19 Sep 2025,1.2,INR 54500,No,2.0,3,No
+EMP1070,Engineering,Mumbai,Senior,Female,33,08-01-2022,4.9,127000,No,4.0,3,No
+EMP1071, human resources ,Bengaluru,Mid-Level,Female,28,2023-03-22,3.7,61000,no,3.0,4,No
+EMP1072,ENGINEERING,Gandhinagar ,Senior,Female,37,14 Feb 2017,9.8,157000,yes,2.0,3,No
+EMP1073,Sales,Gandhinagar,Mid-Level,Male,32,02 Jun 2025,1.5,INR 62000,No,3.0,3,No
+EMP1074,Sales,Gandhinagar ,Mid-Level,Male,32,2021-12-02,5.0,62500,No,3.0,5,No
+EMP1075,Operations,Bengaluru,Mid-Level,Female,25,01 Dec 2024,2.0," 47,000 ",Yes,3.0,3,Yes
+EMP1076,Sales,Bengaluru,Junior,Female,26,14-08-2026,0.3,45500,No,4.0,3,No
+EMP1077,Engineering,Gandhinagar,Mid-Level,Male,32,02 Dec 2021,5.0,79500,No,4.0,4,No
+EMP1078,Engineering,Mumbai  ,Senior,Male,38,08 Jan 2023,3.9," 141,500 ",No,1.0,3,No
+EMP1079,Engineering,Bengaluru,Junior,Male,25,08-01-2024,2.9,49500,Yes,3.0,4,No
+EMP1080,Human Resources,Bengaluru,Lead,Male,32,28 Apr 2022,4.6,123000,No,4.0,4,No
+EMP1081,Engineering,Mumbai  ,Lead,Female,41,28-04-2022,4.6,INR 209000,No,3.0,5,No
+EMP1082,Sales  ,mumbai ,Junior,Female,22,09 Jul 2025,1.4," 39,000 ",Yes,3.0,4,Yes
+EMP1083,Sales,Gandhinagar,Mid-Level,Female,27,08-01-2021,5.9,61500,No,3.0,3,No
+EMP1084,Sales,Mumbai,Mid-Level,Male,30,27-10-2023,3.1,55500,No,1.0,3,No
+EMP1085,Finance,Mumbai,Mid-Level,Female,33,26 Apr 2025,1.6,78500,Yes,3.0,4,Yes
+EMP1086,Operations, GANDHINAGAR,Mid-Level,Male,25,2025-01-07,1.9,50000,No,3.0,2,No
+EMP1087,Sales,Bengaluru,Senior,Male,36,02-12-2021,5.0,103500,No,2.0,4,Yes
+EMP1088,SALES,Bengaluru,Mid-Level,Male,27,26-04-2025,1.6,73000,No,2.0,4,Yes
+EMP1089,Engineering,Bengaluru,Mid-Level,Male,31,2020-02-14,6.8,INR 102500,No,2.0,4,Yes
+EMP1090,Engineering  ,Mumbai,Mid-Level,Male,28,27 Apr 2023,3.6,80500,No,4.0,3,No
+EMP1091,Engineering,Mumbai,Mid-Level,Female,31,20-09-2021,5.2,103500,Yes,2.0,5,Yes
+EMP1092,Sales,Gandhinagar,Junior,Male,21,20 Sep 2022,4.2,41000,Yes,4.0,3,No
+EMP1093,Operations,Bengaluru,Mid-Level,Male,29,2020-10-27,6.1,56500,Yes,3.0,3,Yes
+EMP1094,Engineering  ,Bengaluru,Mid-Level,Male,28,2024-09-19,2.2,100500,Yes,2.0,4,No
+EMP1095, sales ,Mumbai,Mid-Level,Male,33,2022-12-02,4.0,62000,No,4.0,5,No
+EMP1096,SALES,Bengaluru,Junior,Male,25,14-02-2019,7.8,INR 45000,No,3.0,4,No
+EMP1097,Human Resources,Bengaluru,Senior,Male,38,22 Mar 2021,5.7,74000,No,4.0,3,No
+EMP1098,Operations,Bengaluru,Lead,Male,39,2020-09-20,6.2,95000,No,2.0,4,No
+EMP1099,Human Resources,Gandhinagar,Senior,Male,32,20-09-2023,3.2,77000,No,3.0,3,No
+EMP1100,Engineering,Bengaluru,Senior,Female,38,22 Mar 2023,3.7,150000,Yes,4.0,5,Yes
+EMP1101,Operations,Gandhinagar,Lead,Male,36,22 Mar 2022,4.7,97500,No,3.0,5,Yes
+EMP1102,Finance  ,Gandhinagar,Lead,Female,42,14 Feb 2017,9.8,158000,N,4.0,5,No
+EMP1103,Operations,Bengaluru,Junior,Male,24,2022-10-27,4.1,36000,No,1.0,3,No
+EMP1104,Sales,Bengaluru,Junior,Female,32,12 Feb 2026,0.8,46000,Yes,3.0,2,Yes
+EMP1105,Finance  ,Mumbai,Mid-Level,Male,33,03-06-2021,5.5,87500,No,2.0,5,No
+EMP1106,Engineering,Mumbai,Mid-Level,Male,28,2024-10-26,2.1,INR 94000,Y,3.0,4,No
+EMP1107,Engineering,Bengaluru,Senior,Female,29,27-10-2023,3.1,149000,No,3.0,3,No
+EMP1108,Sales,Bengaluru,Mid-Level,Female,27,2021-12-02,5.0," 67,500 ",Yes,4.0,5,No
+EMP1109,Sales,Bengaluru,Senior,Female,31,22 Sep 2018,8.2,98000,No,2.0,3,No
+EMP1110,Sales,  BENGALURU ,Mid-Level,Male,32,28 Apr 2019,7.6,"₹69,000",No,4.0,4,No
+EMP1111,Operations  ,Bengaluru,Mid-Level,Male,29,20-09-2020,6.2,53500,Yes,4.0,3,No
+EMP1112,Engineering,Mumbai,Mid-Level,Male,29,02 Dec 2021,5.0,87500,No,4.0,3,No
+EMP1113,Engineering,Bengaluru,Mid-Level,Male,27,02 Dec 2020,6.0,"₹101,000",No,4.0,3,No
+EMP1114,Finance,Mumbai,Senior,Female,37,02 Dec 2022,4.0,113000,No,1.0,2,No
+EMP1115,Finance,Gandhinagar,Junior,Male,27,2024-12-01,2.0,INR 44000,No,1.0,5,No
+EMP1116,ENGINEERING,Mumbai  ,Junior,Male,27,2026-07-08,0.4,50000,No,4.0,4,Yes
+EMP1117,Engineering  ,Bengaluru,Junior,Female,23,26-10-2025,1.1,"₹50,000",No,4.0,3,No
+EMP1118,Operations  ,Gandhinagar,Mid-Level,Female,28,20 Sep 2020,6.2,52500,Yes,1.0,3,Yes
+EMP1119,Engineering,Bengaluru,Mid-Level,Male,27,14-02-2024,2.8,101000,No,2.0,4,No
+EMP1120,Sales,  BENGALURU ,Junior,Female,22,2019-09-21,7.2,38000,yes,2.0,3,Yes
+EMP1121,Sales,Mumbai,Mid-Level,Male,26,2025-04-26,1.6,73500,No,2.0,3,Yes
+EMP1122,Operations,Bengaluru,Junior,Male,29,15 Aug 2021,5.3,"₹30,500",no,3.0,3,No
+EMP1123,Engineering,Mumbai,Mid-Level,Male,29,2023-01-08,3.9,"₹98,500",No,2.0,3,No
+EMP1124,Human Resources,bangalore,Mid-Level,Male,31,14-08-2024,2.3,53500,No,3.0,3,No
+EMP1125,Engineering,Bengaluru,Senior,Male,32,2022-09-20,4.2,"₹122,000",Yes,2.0,2,Yes
+EMP1126,Human Resources,Gandhinagar,Junior,Male,23,02-06-2026,0.5,37000,No,1.0,3,No
+EMP1127, engineering ,Bengaluru,Mid-Level,Female,28,14 Feb 2017,9.8,82000,No,4.0,4,No
+EMP1128, sales ,Mumbai,Mid-Level,Female,27,26-10-2024,2.1,62500,Yes,3.0,3,No
+EMP1129,Engineering,  BENGALURU ,Mid-Level,Male,31,14 Feb 2017,9.8,99500,Yes,1.0,5,Yes
+EMP1130,Operations  ,Gandhinagar,Mid-Level,Female,32,2020-12-02,6.0,47500,Y,2.0,5,No
+EMP1131,Engineering,Bengaluru,Mid-Level,Male,30,08-07-2024,2.4,101000,No,4.0,5,No
+EMP1132,Engineering,Gandhinagar,Senior,Male,34,2022-12-02,4.0,150500,No,3.0,3,No
+EMP1133,OPERATIONS,Bengaluru,Mid-Level,Male,27,21 Mar 2024,2.7,-48500,N,4.0,3,No
+EMP1134,Engineering,Gandhinagar,Junior,Female,24,02 Jun 2025,1.5,51000,No,3.0,4,No
+EMP1135,Sales  ,Gandhinagar,Lead,Male,38,20-09-2021,5.2,"₹120,000",No,3.0,5,No
+EMP1136,Engineering,Bengaluru,Mid-Level,Male,32,27 Oct 2021,5.1,81000,Yes,2.0,5,Yes
+EMP1137,Sales,Mumbai,Mid-Level,Male,31,02 Jun 2024,2.5,58500,No,2.0,4,No
+EMP1138,Engineering,Mumbai,Mid-Level,Female,34,09 Jul 2025,1.4,87000,No,3.0,4,No
+EMP1139,Sales, GANDHINAGAR,Mid-Level,Male,31,2025-03-21,1.7,INR 75500,Y,,4,Yes
+EMP1140,Sales,Bengaluru,Junior,Male,26,2025-09-19,1.2,"₹37,500",Yes,4.0,3,Yes
+EMP1141,Human Resources  ,Gandhinagar,Mid-Level,Male,28,27-04-2023,3.6," 59,500 ",No,3.0,2,No
+EMP1142,Engineering,Bengaluru,Junior,Male,21,01-12-2024,2.0,65000,No,1.0,4,No
+EMP1143,Engineering,Gandhinagar,Junior,Female,14,14 Aug 2025,1.3,61000,No,2.0,3,No
+EMP1144,Engineering,Bengaluru,Mid-Level,Female,35,28 Apr 2021,5.6,87500,No,3.0,3,No
+EMP1145,Engineering,Gandhinagar,Lead,Male,38,02 Dec 2021,5.0,192500,N,4.0,4,Yes
+EMP1146,Engineering,Bengaluru,Junior,Female,22,28-04-2022,4.6,56000,No,3.0,3,No
+EMP1147,Sales,Gandhinagar,Junior,Female,24,2023-07-09,3.4,"₹41,500",No,3.0,2,No
+EMP1148,Finance,Mumbai,Senior,Male,30,2023-10-27,3.1,INR 100500,No,4.0,4,No
+EMP1149,Engineering,Bengaluru,Senior,Male,37,2019-08-16,7.3,132000,No,3.0,5,yes
+EMP1150, operations ,Gandhinagar,Junior,Male,21,14 Feb 2024,2.8,32000,Yes,2.0,4,No
+EMP1151,Sales  ,Bengaluru,Mid-Level,Female,27,08-07-2024,2.4,"₹67,000",Yes,2.0,2,No
+EMP1152, human resources ,Mumbai,Mid-Level,Female,29,2019-12-03,7.0,67000,No,2.0,3,No
+EMP1153,Sales,Mumbai,Junior,Female,22,09-07-2020,6.4,41500,No,1.0,5,No
+EMP1154,Operations,Mumbai,Mid-Level,Male,31,2019-09-21,7.2,INR 59500, NO,3.0,4,No
+EMP1155,ENGINEERING,Gandhinagar,Mid-Level,Male,27,21-03-2025,1.7,105500,No,4.0,3,No
+EMP1156,Finance  , GANDHINAGAR,Mid-Level,Female,24,03-06-2020,6.5," 86,000 ", NO,4.0,3,No
+EMP1157,Engineering,Mumbai,Mid-Level,Male,31,21-03-2025,1.7,89000,Yes,3.0,3,No
+EMP1158,Engineering,Gandhinagar,Senior,Male,36,20-09-2023,3.2,156500,No,3.0,3,No
+EMP1159,Finance,Bengaluru,Senior,Male,37,27 Oct 2022,4.1,132000,no,2.0,3,No
+EMP1160,Human Resources,Bengaluru,Senior,Male,37,27-10-2022,4.1,84000,No,3.0,4,No
+EMP1161,Operations,Bengaluru,Senior,Male,26,03-12-2019,7.0,76000,Yes,3.0,3,No
+EMP1162,Sales, BOMBAY,Junior,Female,23,16-08-2018,8.3,36000,Yes,2.0,4,Yes
+EMP1163,Sales,Bengaluru,Mid-Level,Male,34,2024-12-01,2.0,73000,N,1.0,3,Yes
+EMP1164,Sales,Bengaluru,Mid-Level,Male,30,2024-03-21,2.7,63500,No,4.0,4,No
+EMP1165,Human Resources,Mumbai,Junior,Male,24,15-08-2022,4.3,"₹32,000",No,3.0,2,No
+EMP1166,ENGINEERING,Bengaluru,Junior,Female,21,19-09-2024,2.2,51000,No,3.0,4,Yes
+EMP1167,Human Resources,Gandhinagar,Junior,Male,23,21 Mar 2025,1.7,40500,No,2.0,3,No
+EMP1168,Engineering,Gandhinagar,Mid-Level,Male,29,2024-07-08,2.4,92000,No,2.0,3,No
+EMP1169,OPERATIONS,Mumbai,Mid-Level,Male,27,2017-02-14,9.8,52000,No,1.0,3,No
+EMP1170,Engineering  ,Mumbai,Mid-Level,Female,30,12 Feb 2025,1.8,81000,No,3.0,4,No
+EMP1171, engineering ,Bengaluru,Mid-Level,Female,27,2024-09-19,2.2,103500,Yes,3.0,4,Y
+EMP1172,Operations,  BENGALURU ,Mid-Level,Male,26,09 Jul 2023,3.4,58500,No,1.0,2,Yes
+EMP1173,Sales,Bengaluru,Senior,Female,38,2023-12-02,3.0,105500,No,2.0,5,No
+EMP1174,Sales,Mumbai,Junior,Female,30,14 Feb 2017,9.8,"₹40,500",No,1.0,4,No
+EMP1175,FINANCE,Gandhinagar,Senior,Male,32,16 Aug 2017,9.3,105000,No,4.0,3,No
+EMP1176,Engineering,Gandhinagar,Senior,Female,36,03-12-2017,9.0,140000,No,4.0,4,No
+EMP1177,Operations,Mumbai,Mid-Level,Female,30,2025-01-07,1.9,45000,No,4.0,3,No
+EMP1178,Sales,Gandhinagar,Senior,Female,35,03-06-2021,5.5," 92,000 ",Yes,1.0,3,No
+EMP1179,Engineering,Gandhinagar,Senior,Male,34,14 Feb 2017,9.8,135000,Yes,2.0,4,No
+EMP1180,OPERATIONS,Bengaluru,Junior,Male,21,2026-02-12,0.8,32000,No,3.0,3,Yes
+EMP1181,Sales, GANDHINAGAR,Junior,Male,23,08-07-2024,2.4,"₹34,500",no,1.0,4,Yes
+EMP1182,Sales  ,Gandhinagar,Mid-Level,Female,27,08 Jan 2022,4.9," 60,500 ",No,,4,Yes
+EMP1183,Sales,Bengaluru,Senior,Female,35,23-03-2019,7.7,"₹88,000",No,2.0,5,Yes
+EMP1184,SALES,Bengaluru,Mid-Level,Male,34,2023-01-08,3.9,"₹62,500",Yes,3.0,3,No
+EMP1185,Operations,Gandhinagar,Senior,Male,32,2019-08-16,7.3,84500,No,4.0,5,No
+EMP1186,FINANCE,Bengaluru,Senior,Female,39,20 Sep 2023,3.2,97000,No,4.0,3,No
+EMP1187,Operations,Bengaluru,Junior,Female,28,09 Jul 2025,1.4,37500,No,3.0,4,No
+EMP1188,Human Resources,Gandhinagar,Senior,Male,38,09-07-2021,5.4,92000,No,4.0,2,No
+EMP1189,Sales,Bengaluru,Mid-Level,Male,31,08-07-2024,2.4,71000,No,4.0,4,No
+EMP1190,Operations,Mumbai,Senior,Male,38,2023-10-27,3.1,74500,No,2.0,3,No
+EMP1191,Engineering,Mumbai,Mid-Level,Male,33,20 Sep 2021,5.2,INR 104500,No,1.0,4,No
+EMP1192,Engineering,Bengaluru,Mid-Level,Male,27,08-01-2023,3.9,103000,Yes,4.0,5,Yes
+EMP1193,Operations,Bengaluru,Junior,Female,21,26 Apr 2026,0.6,37500,Yes,2.0,5,No
+EMP1194,Engineering,Bengaluru,Senior,Female,34,13-02-2021,5.8,160500,No,1.0,4,No
+EMP1195,Human Resources,Gandhinagar,Senior,Male,35,2021-09-20,5.2,80000,No,4.0,2,No
+EMP1196,Sales  , GANDHINAGAR,Mid-Level,Male,30,22 Mar 2020,6.7,60000,Yes,4.0,3,Yes
+EMP1197,Engineering,Gandhinagar,Senior,Female,32,2021-10-27,5.1,152500,No,2.0,4,No
+EMP1198, engineering ,Gandhinagar,Junior,Female,29,21-03-2025,1.7,"₹58,500",Yes,3.0,5,No
+EMP1199,Engineering,Bengaluru,Junior,Female,23,26 Apr 2026,0.6,"₹57,500",Yes,1.0,4,Yes
+EMP1200,OPERATIONS,Mumbai,Mid-Level,Female,21,2021-06-03,5.5,48500,No,2.0,2,No
+EMP1201,Engineering,Bengaluru,Mid-Level,Male,35,01-12-2024,2.0,92500,No,4.0,4,No
+EMP1202,Sales,Banglore,Mid-Level,Female,28,14 Feb 2024,2.8,65000,Yes,4.0,3,Yes
+EMP1203,Operations,Gandhinagar,Senior,Male,34,2023-04-27,3.6," 85,500 ",No,2.0,5,No
+EMP1204,Operations,Mumbai,Mid-Level,Female,29,26 Apr 2024,2.6," 56,000 ",Yes,1.0,3,No
+EMP1205,Sales,mumbai ,Mid-Level,Female,26,26-10-2024,2.1,73000,Yes,3.0,3,No
+EMP1206,Operations,bangalore,Junior,Male,26,2026-02-12,0.8,34000,No,3.0,3,No
+EMP1207,Sales,Bengaluru,Mid-Level,Male,29,14-08-2024,2.3,"₹65,500",no,3.0,5,No
+EMP1208, engineering , GANDHINAGAR,Mid-Level,Male,30,2021-06-03,5.5,INR 104000,No,2.0,4,No
+EMP1209, human resources ,Mumbai,Junior,Male,24,26-10-2025,1.1," 38,500 ",No,3.0,3,No
+EMP1210,Operations,Gandhinagar,Mid-Level,Female,31,20 Sep 2023,3.2,48000,Yes,1.0,4,Yes
+EMP1211,Engineering,Mumbai,Junior,Female,23,01-12-2025,1.0,59000,Yes,3.0,3,No
+EMP1212,Sales,Banglore,Senior,Male,32,27 Oct 2023,3.1,INR 86500,No,1.0,4,Yes
+EMP1213,Engineering,Bengaluru,Mid-Level,Male,30,2018-09-22,8.2," 106,500 ",No,3.0,3,Yes
+EMP1214,Operations, GANDHINAGAR,Mid-Level,Male,32,15-08-2023,3.3,51000,No,3.0,3,No
+EMP1215,Sales,Mumbai,Lead,Female,36,2022-02-13,4.8,146500,No,3.0,3,Yes
+EMP1216,Engineering,Mumbai,Senior,Female,38,2023-07-09,3.4,159500,No,4.0,3,No
+EMP1217,Operations  ,Gandhinagar,Senior,Male,41,20 Sep 2023,3.2,88500,Yes,3.0,4,Yes
+EMP1218,Finance,bangalore,Lead,Male,38,2017-12-03,9.0,162000, NO,1.0,3,No
+EMP1219,Engineering,Gandhinagar,Junior,Male,28,02 Jun 2025,1.5,63000,No,3.0,3,No
+EMP1220,Engineering,  BENGALURU ,Junior,Male,21,2023-08-15,3.3,53000,No,3.0,5,No
+EMP1221,Engineering,Mumbai,Junior,Female,26,27 Oct 2022,4.1,60000,Yes,4.0,5,Yes
+EMP1222,Human Resources, GANDHINAGAR,Junior,Male,29,19-09-2025,1.2,39000,no,4.0,3,Yes
+EMP1223,Finance  ,Gandhinagar,Mid-Level,Non-Binary,21,13-02-2022,4.8,86500,Yes,1.0,3,No
+EMP1224,Operations,Bengaluru,Mid-Level,Male,27,28-10-2018,8.1,50500,No,2.0,4,No
+EMP1225,Sales, GANDHINAGAR,Mid-Level,Female,31,09 Jan 2018,8.9,66000,No,3.0,4,Yes
+EMP1226,OPERATIONS,Bengaluru,Senior,Non-Binary,35,20-09-2022,4.2,80500,No,3.0,3,No
+EMP1227,Engineering,Bengaluru,Mid-Level,Male,33,21 Mar 2025,1.7," 79,500 ",No,2.0,4,No
+EMP1228,ENGINEERING,Gandhinagar ,Senior,Male,27,15 Aug 2022,4.3,131500,No,1.0,3,No
+EMP1229,Engineering,Bengaluru,Mid-Level,Male,28,20 Sep 2023,3.2,105500, YES ,1.0,4,No
+EMP1230, engineering ,Gandhinagar,Mid-Level,Male,27,08-01-2023,3.9,89500,Yes,4.0,3,No
+EMP1231,Engineering,Gandhinagar,Mid-Level,Female,25,2018-10-28,8.1,91000,N,2.0,5,No
+EMP1232,Engineering,Mumbai,Junior,Male,27,26 Oct 2025,1.1,61500,N,4.0,3,No
+EMP1233,Sales,Bengaluru,Mid-Level,Female,29,08 Jan 2024,2.9,72500,Yes,1.0,3,Yes
+EMP1234,Sales,Bengaluru,Junior,Male,26,28-04-2021,5.6,34000, YES ,2.0,4,Yes
+EMP1235,Engineering,Mumbai,Mid-Level,Male,28,27 Oct 2023,3.1,104000,No,4.0,3,No
+EMP1236,Sales,Bengaluru,Mid-Level,Female,29,15 Aug 2020,6.3,63000,Yes,3.0,3,No
+EMP1237,Operations,Mumbai,Junior,Female,25,09 Jul 2025,1.4,36500,No,1.0,5,Yes
+EMP1238,Operations,Gandhinagar,Mid-Level,Female,28,2025-06-02,1.5,47000,No,2.0,4,No
+EMP1239,Engineering, GANDHINAGAR,Senior,Female,34,2021-09-20,5.2,148500,No,4.0,3,No
+EMP1240,Finance,Mumbai,Senior,Female,32,02 Dec 2021,5.0,119000,Yes,3.0,4,Yes
+EMP1241,Finance,Bengaluru,Junior,Female,29,19-09-2025,1.2,INR 47000,Y,1.0,4,Yes
+EMP1242,Engineering,Mumbai,Senior,Male,33,2017-02-14,9.8,151000,no,1.0,5,Yes
+EMP1243,Engineering,Bengaluru,Junior,Male,23,26 Apr 2026,0.6,60500,No,1.0,4,Yes
+EMP1244,Operations,Bengaluru,Junior,Male,25,2025-06-02,1.5,37500,No,1.0,5,No
+EMP1245,Engineering,Mumbai,Junior,Male,24,14-02-2024,2.8,65500,No,3.0,5,No
+EMP1246,Sales  ,Mumbai,Senior,Male,36,14 Feb 2017,9.8,94000,No,2.0,3,Yes
+EMP1247,Sales,Mumbai,Senior,Male,37,2020-06-03,6.5,"₹83,500", NO,2.0,5,No
+EMP1248,ENGINEERING,Mumbai,Junior,Female,26,26 Apr 2025,1.6,64000,No,2.0,3,Yes
+EMP1249,Sales,Gandhinagar,Junior,Female,27,03-12-2018,8.0,36000, NO,3.0,4,No
+EMP1250,Sales,Gandhinagar,Senior,Male,42,2020-04-27,6.6,"₹85,000",No,4.0,2,No
+EMP1251,Human Resources,Gandhinagar,Mid-Level,Female,28,09-07-2025,1.4,54500,Yes,4.0,3,No
+EMP1252,Sales,Mumbai,Junior,Female,26,08-07-2024,2.4,38000,No,1.0,4,No
+EMP1253, finance ,Mumbai,Mid-Level,Male,29,20 Sep 2023,3.2,75500,No,2.0,4,yes
+EMP1254,Engineering,Gandhinagar,Senior,Female,32,23-03-2017,9.7,135000,No,3.0,4,Y
+EMP1255,Human Resources,Bengaluru,Senior,Female,31,08 Jan 2023,3.9,82500,No,3.0,4,Yes
+EMP1256,Sales,Gandhinagar,Junior,Female,21,2023-03-22,3.7,"₹43,500",Yes,4.0,4,Yes
+EMP1257,OPERATIONS,Bengaluru,Mid-Level,Female,25,26 Apr 2025,1.6,59000,Yes,2.0,4,Yes
+EMP1258,Sales,Bengaluru,Mid-Level,Female,35,09 Jul 2025,1.4,61000,No,3.0,5,No
+EMP1259,Sales,bangalore,Junior,Male,25,2021-02-13,5.8,40000,Yes,3.0,3,No
+EMP1260,ENGINEERING,Gandhinagar,Junior,Female,26,2025-06-02,1.5,67000,No,3.0,4,No
+EMP1261,Sales,Banglore,Mid-Level,Female,31,26 Apr 2025,1.6,INR 62500,Yes,1.0,4,Yes
+EMP1262,Operations,Bengaluru,Junior,Male,34,22 Sep 2018,8.2,37000,No,3.0,3,No
+EMP1263,Human Resources,Gandhinagar,Mid-Level,Male,29,02 Jun 2025,1.5,55500,No,4.0,4,No
+EMP1264,Sales,Bengaluru,Mid-Level,Female,25,14 Aug 2024,2.3,70500,Yes,4.0,2,No
+EMP1265, engineering ,Gandhinagar,Junior,Male,23,16 Aug 2017,9.3,59000, NO,3.0,5,No
+EMP1266,Sales,Mumbai,Mid-Level,Male,37,15 Aug 2023,3.3,62000,Yes,3.0,3,Yes
+EMP1267,Engineering,Bengaluru,Mid-Level,Male,34,02 Jun 2025,1.5,98000,No,4.0,4,No
+EMP1268,Operations,Bengaluru,Junior,Female,27,08 Jan 2022,4.9,31000,No,2.0,5,No
+EMP1269,Operations,Mumbai,Lead,Male,32,27 Apr 2020,6.6,118000,No,1.0,4,No
+EMP1270,Operations,Bengaluru,Mid-Level,Female,36,02-06-2025,1.5,45000,Yes,2.0,3,Yes
+EMP1271,Engineering  ,Mumbai  ,Senior,Male,34,2019-12-03,7.0,138000,No,2.0,4,No
+EMP1272,Engineering, GANDHINAGAR,Senior,Male,30,2023-08-15,3.3,156500,No,2.0,4,No
+EMP1273,Human Resources,Bengaluru,Lead,Female,35,28-04-2022,4.6,126500,No,2.0,2,No
+EMP1274,Finance,Gandhinagar,Mid-Level,Non-Binary,26,08-01-2021,5.9,89000,No,2.0,3,No
+EMP1275,Engineering,Bengaluru,Mid-Level,Male,29,2021-10-27,5.1,101000, YES ,4.0,5,Yes
+EMP1276,Human Resources,Banglore,Junior,Female,23,14 Feb 2019,7.8,39000,No,1.0,3,No
+EMP1277,Human Resources,  BENGALURU ,Junior,Male,29,2025-08-14,1.3,41000,No,3.0,4,No
+EMP1278,OPERATIONS,Gandhinagar,Mid-Level,Male,27,2017-09-22,9.2," 56,000 ",No,3.0,4,No
+EMP1279,Engineering,Bengaluru,Junior,Male,28,08-07-2026,0.4,53000,No,2.0,5,No
+EMP1280,Operations,Bengaluru,Mid-Level,Male,28,26 Apr 2025,1.6,50000, NO,3.0,3,No
+EMP1281,Sales  ,Gandhinagar,Mid-Level,Female,29,2025-06-02,1.5,70500,No,1.0,3,Yes
+EMP1282,Operations,Gandhinagar,Senior,Male,32,2017-09-22,9.2,81000,Yes,3.0,3,Yes
+EMP1283,Sales, GANDHINAGAR,Junior,Female,25,16 Aug 2019,7.3,36500,No,3.0,3,No
+EMP1284,Operations,Mumbai,Mid-Level,Male,29,26-10-2024,2.1," 60,500 ",Yes,4.0,5,Yes
+EMP1285,Sales,Bengaluru,Mid-Level,Male,34,03-06-2023,3.5,56500,No,2.0,3,No
+EMP1286,Engineering,Gandhinagar,Mid-Level,Female,31,27 Oct 2023,3.1," 98,000 ",No,2.0,3,No
+EMP1287,Engineering,Mumbai,Mid-Level,Female,31,09 Jul 2022,4.4,102500,No,4.0,4,No
+EMP1288,Operations,Gandhinagar,Lead,Female,38,14 Feb 2017,9.8,"₹97,500",Yes,4.0,3,Yes
+EMP1289,Operations, GANDHINAGAR,Senior,Female,31,22-03-2022,4.7,68500,Yes,3.0,4,No
+EMP1290,Finance,  BENGALURU ,Senior,Female,30,20-09-2023,3.2,105000,Yes,3.0,3,No
+EMP1291,Operations,Bengaluru,Lead,Male,42,13 Feb 2021,5.8,"₹92,500",Yes,1.0,4,yes
+EMP1292,Sales,Bengaluru,Senior,Male,35,2022-07-09,4.4,92000,Yes,,5,No
+EMP1293,Human Resources  ,Gandhinagar,Senior,Female,37,14-02-2017,9.8,"₹76,500",No,3.0,5,No
+EMP1294,Sales,bangalore,Junior,Female,23,04 Jun 2019,7.5,38000,No,3.0,3,Yes
+EMP1295,Finance  ,Mumbai,Mid-Level,Male,28,16 Aug 2019,7.3,INR 83500,No,3.0,3,No
+EMP1296,Human Resources, BOMBAY,Mid-Level,Female,27,26-10-2024,2.1,INR 59500,No,1.0,4,No
+EMP1297,Human Resources,Bengaluru,Junior,Male,27,21 Mar 2026,0.7,40500,Yes,2.0,3,No
+EMP1298,Finance,Bengaluru,Lead,Male,35,15-08-2022,4.3,164000,No,1.0,4,Yes
+EMP1299,Human Resources  ,Gandhinagar,Junior,Male,21,2025-12-01,1.0,38000,Yes,3.0,4,Yes
+EMP1300,Operations,Gandhinagar,Junior,Female,28,07-01-2026,0.9,"₹30,000",Yes,3.0,4,No
+EMP1301,Human Resources,Mumbai,Junior,Male,26,2026-04-26,0.6,34500,No,2.0,3,No
+EMP1302,Sales,Mumbai  ,Junior,Female,27,12-02-2025,1.8,40500,No,4.0,4,Yes
+EMP1303,Engineering,Bengaluru,Lead,Male,36,28-04-2022,4.6,182500,No,2.0,3,No
+EMP1304,Human Resources,mumbai ,Junior,Male,23,2026-04-26,0.6,37500,No,4.0,4,No
+EMP1305,Sales,Bengaluru,Mid-Level,Female,24,02-06-2025,1.5," 63,500 ",Yes,3.0,4,Yes
+EMP1306,Operations,Bengaluru,Senior,Male,31,03 Jun 2022,4.5,67000,No,4.0,5,No
+EMP1307,Human Resources, BOMBAY,Mid-Level,Female,26,09 Jul 2023,3.4,59500,No,4.0,4,No
+EMP1308,Finance,Gandhinagar,Mid-Level,Female,31,2019-08-16,7.3,86000,Yes,3.0,5,No
+EMP1309,Operations,Gandhinagar,Mid-Level,Male,28,2019-06-04,7.5,47500,No,1.0,3,No
+EMP1310,Engineering  ,Bengaluru,Mid-Level,Non-Binary,30,26-10-2024,2.1,98000,No,3.0,3,No
+EMP1311,ENGINEERING,bangalore,Mid-Level,Male,32,10-07-2018,8.4," 101,500 ",No,2.0,3,Y
+EMP1312,Sales,Gandhinagar,Mid-Level,Male,28,14-08-2024,2.3,75000,No,3.0,3,No
+EMP1313,Operations,Mumbai,Mid-Level,Female,32,08 Jan 2022,4.9,INR 54500,Yes,2.0,4,Yes
+EMP1314,Engineering,Bengaluru,Senior,Male,34,20-09-2021,5.2,"₹118,000",No,3.0,2,No
+EMP1315,SALES,Bengaluru,Junior,Female,21,14 Feb 2017,9.8,43000, NO,4.0,4,Yes
+EMP1316,Finance,Mumbai  ,Junior,Male,24,14 Feb 2017,9.8,52000,Yes,1.0,4,Yes
+EMP1317,Operations,Gandhinagar,Senior,Female,36,2017-02-14,9.8,88500,Yes,4.0,4,Yes
+EMP1318,Engineering,Bengaluru,Mid-Level,Female,25,19-09-2024,2.2,105000,No,3.0,4,No
+EMP1319,Operations,Mumbai,Junior,Female,24,01-12-2024,2.0,34500,No,4.0,5,No
+EMP1320,Engineering  ,Gandhinagar,Junior,Male,23,09 Jul 2025,1.4,"₹62,500",No,1.0,2,Yes
+EMP1321,Sales  ,Banglore,Mid-Level,Female,29,19 Sep 2024,2.2,69000,No,1.0,3,No
+EMP1322,Operations,Gandhinagar,Mid-Level,Female,26,2024-09-19,2.2,INR 49500,No,3.0,3,No
+EMP1323,Human Resources,Gandhinagar,Junior,Male,21,21 Mar 2026,0.7,35500,No,3.0,4,Yes
+EMP1324,Sales,mumbai ,Mid-Level,Male,33,2019-03-23,7.7,74000,No,3.0,4,No
+EMP1325,Sales,Bengaluru,Junior,Male,26,08-01-2024,2.9,46000,No,1.0,3,No
+EMP1326,Engineering,Bengaluru,Senior,Female,31,27-10-2021,5.1,140000,Y,4.0,4,No
+EMP1327,Finance,Bengaluru,Mid-Level,Female,28,14-08-2024,2.3,72000,Yes,1.0,4,Yes
+EMP1328, operations ,Gandhinagar,Junior,Male,27,28-04-2022,4.6,32500,Y,2.0,3,Y
+EMP1329,Engineering,Mumbai,Mid-Level,Female,34,14-02-2017,9.8,93000,No,4.0,4,No
+EMP1330,Engineering,  BENGALURU ,Mid-Level,Male,31,14 Feb 2017,9.8,86000,No,2.0,4,No
+EMP1331,Operations,Banglore,Senior,Male,35,28 Apr 2022,4.6,"₹76,500",No,4.0,3,No
+EMP1332,Operations,Bengaluru,Mid-Level,Female,29,08 Jul 2024,2.4,46500,no,1.0,4,Yes
+EMP1333,Human Resources,Gandhinagar,Senior,Female,35,2017-02-14,9.8,92000,No,1.0,5,No
+EMP1334,Human Resources,bangalore,Junior,Female,14,2025-12-01,1.0,42500, NO,3.0,5,No
+EMP1335,Sales,Mumbai,Mid-Level,Male,30,27 Oct 2021,5.1,59500,No,4.0,4,No
+EMP1336,Human Resources  ,Bengaluru,Junior,Female,23,07-01-2026,0.9,INR 40000,No,3.0,4,Yes
+EMP1337,Finance,Bengaluru,Senior,Female,34,2019-01-09,7.9,INR 132500,Yes,2.0,4,Y
+EMP1338,Operations,Gandhinagar,Junior,Female,27,21-03-2026,0.7,36500,No,3.0,3,No
+EMP1339,Operations,Mumbai,Junior,Male,21,26 Apr 2025,1.6," 32,000 ",No,1.0,4,Yes
+EMP1340,Finance,Bengaluru,Junior,Female,24,14 Feb 2024,2.8,INR 52500,No,3.0,3,No
+EMP1341,Engineering,Mumbai,Senior,Female,30,2019-02-14,7.8," 156,000 ",No,2.0,3,No
+EMP1342,ENGINEERING,Mumbai,Senior,Male,33,14-02-2018,8.8,"₹150,000",No,2.0,3,No
+EMP1343,Engineering,Gandhinagar ,Mid-Level,Male,29,08 Jul 2024,2.4,87000,Yes,3.0,3,No
+EMP1344,Engineering  ,Bengaluru,Junior,Male,28,21-03-2025,1.7,52500,No,2.0,4,No
+EMP1345,SALES,Gandhinagar ,Junior,Female,21,02-12-2023,3.0,38000,Yes,2.0,4,No
+EMP1346,Engineering  ,mumbai ,Junior,Female,34,08 Jul 2026,0.4,53000,No,3.0,3,No
+EMP1347,Operations  ,Bengaluru,Junior,Male,21,2025-01-07,1.9,INR 28500,no,4.0,5,Yes
+EMP1348,Engineering,Mumbai,Mid-Level,Male,38,23 Mar 2019,7.7,88500,No,2.0,3,Yes
+EMP1349,Sales  ,Gandhinagar,Mid-Level,Male,31,2019-12-03,7.0,64500,Yes,4.0,3,Yes
+EMP1350,Engineering,Mumbai,Mid-Level,Female,26,20-09-2022,4.2,96500,No,3.0,3,No
+EMP1351,Engineering,Bengaluru,Senior,Male,37,10 Jul 2019,7.4,"₹131,000",No,4.0,5,No
+EMP1352,OPERATIONS,mumbai ,Junior,Male,25,01 Dec 2025,1.0,37000,No,4.0,3,Yes
+EMP1353,FINANCE,Gandhinagar,Lead,Female,35,28 Apr 2021,5.6,149500,No,3.0,3,No
+EMP1354,Finance,Bengaluru,Senior,Female,33,28 Oct 2019,7.1,99500, NO,4.0,3,No
+EMP1355,Finance,Gandhinagar,Senior,Male,31,14 Feb 2017,9.8,126500, YES ,4.0,3,No
+EMP1356,Engineering,bangalore,Junior,Female,26,03 Jun 2022,4.5,52500,No,1.0,3,Yes
+EMP1357,Human Resources,Bengaluru,Senior,Male,32,20 Sep 2023,3.2,97000, NO,4.0,4,No
+EMP1358,Engineering,Gandhinagar,Junior,Female,25,2024-04-26,2.6,66000,No,3.0,3,No
+EMP1359,Engineering,bangalore,Junior,Female,25,2025-12-01,1.0,62500,No,3.0,5,Yes
+EMP1360,Operations,bangalore,Junior,Male,25,22-03-2021,5.7,INR 36000,No,1.0,3,No
+EMP1361,Operations,Bengaluru,Senior,Male,29,02-12-2022,4.0,85500,No,3.0,3,No
+EMP1362,Engineering,Bengaluru,Junior,Male,27,09-01-2020,6.9,56500,Yes,3.0,5,No
+EMP1363,Sales,Bengaluru,Mid-Level,Female,28,2022-10-27,4.1,62000,No,1.0,3,No
+EMP1364,Finance,Gandhinagar,Senior,Female,35,09 Jul 2023,3.4,124000,Yes,4.0,3,No
+EMP1365,Sales,Bengaluru,Junior,Male,28,21-03-2026,0.7,35000,No,4.0,3,No
+EMP1366,Sales,Bengaluru,Senior,Male,35,27 Apr 2020,6.6,92500,Yes,2.0,4,Yes
+EMP1367,Engineering,Bengaluru,Mid-Level,Female,27,26 Oct 2024,2.1,99000,No,3.0,5,No
+EMP1368,Finance,Gandhinagar,Junior,Female,21,26-10-2025,1.1,55500,No,3.0,2,No
+EMP1369,Sales,gandinagar,Mid-Level,Male,33,09 Jan 2020,6.9,73500,Yes,1.0,3,Yes
+EMP1370,Operations,Bengaluru,Mid-Level,Male,29,09 Jul 2023,3.4,56000,Yes,2.0,4,No
+EMP1371,Operations,Bengaluru,Mid-Level,Male,33,20-09-2020,6.2,49500,Yes,3.0,3,Yes
+EMP1372,Engineering,gandinagar,Senior,Female,36,03-06-2021,5.5,129000,No,4.0,3,No
+EMP1373,Finance,Gandhinagar,Junior,Male,26,16 Aug 2017,9.3,52000,No,3.0,3,No
+EMP1374,Finance,Mumbai,Junior,Female,21,2026-07-08,0.4,47000,Yes,3.0,3,Yes
+EMP1375,FINANCE,Bengaluru,Senior,Female,36,09 Jul 2022,4.4,98500,No,1.0,3,No
+EMP1376,ENGINEERING,bangalore,Senior,Male,31,2022-06-03,4.5,122500,No,,2,No
+EMP1377,Operations,Gandhinagar ,Senior,Male,36,16 Aug 2018,8.3,68500,Yes,3.0,3,Yes
+EMP1378,Sales,Gandhinagar,Senior,Male,34,28 Apr 2018,8.6," 99,500 ",No,1.0,3,No
+EMP1379,Human Resources,Mumbai,Mid-Level,Female,24,14 Aug 2024,2.3,63500,No,1.0,3,No
+EMP1380,Sales,Mumbai,Mid-Level,Female,30,21 Mar 2025,1.7," 63,000 ",No,2.0,3,Yes
+EMP1381,Operations,Bengaluru,Junior,Female,25,22 Mar 2023,3.7,35000,Yes,3.0,4,Yes
+EMP1382,Engineering  ,Bengaluru,Senior,Male,36,2020-12-02,6.0,139500,No,3.0,4,No
+EMP1383,Human Resources,Mumbai,Mid-Level,Male,29,20-09-2022,4.2,INR 67500,Yes,2.0,3,Yes
+EMP1384,Sales,Mumbai,Junior,Female,23,19-09-2024,2.2,41000,N,1.0,4,No
+EMP1385,Engineering,Gandhinagar ,Mid-Level,Male,29,14 Feb 2017,9.8,INR 97500,No,4.0,4,No
+EMP1386,Engineering, GANDHINAGAR,Junior,Male,32,2018-10-28,8.1," 49,500 ",No,3.0,3,No
+EMP1387,Engineering,Bengaluru,Mid-Level,Male,32,2017-02-14,9.8,95000,No,,3,Yes
+EMP1388,Sales,Mumbai,Mid-Level,Non-Binary,29,26-04-2024,2.6,61500,yes,4.0,3,No
+EMP1389,Sales,Mumbai,Mid-Level,Male,26,09 Jul 2020,6.4,71500,yes,3.0,5,Yes
+EMP1390,Engineering,Bengaluru,Mid-Level,Female,33,2021-01-08,5.9,"₹94,500",No,1.0,3,No
+EMP1391,Operations,Gandhinagar,Junior,Female,25,02 Jun 2026,0.5,29500,No,2.0,3,No
+EMP1392,Engineering,Bengaluru,Mid-Level,Female,34,2023-04-27,3.6,93000,No,3.0,4,No
+EMP1393,Human Resources,gandinagar,Junior,Female,31,2025-02-12,1.8,INR 35500,Yes,2.0,4,No
+EMP1394,Sales,Gandhinagar,Lead,Female,39,2019-04-28,7.6,115500,No,2.0,4,No
+EMP1395,Sales,Mumbai,Mid-Level,Male,32,03-06-2023,3.5,INR 75000,Yes,4.0,4,No
+EMP1396,Sales,Bengaluru,Mid-Level,Female,30,2023-10-27,3.1,55500,Yes,4.0,2,Yes
+EMP1397,Sales,Mumbai,Junior,Male,28,02-06-2026,0.5,39000,No,2.0,4,Yes
+EMP1398,Finance,Bengaluru,Mid-Level,Female,27,15 Aug 2023,3.3,70000,No,3.0,5,No
+EMP1399,Sales,Mumbai,Mid-Level,Female,28,2025-03-21,1.7,70000,No,4.0,2,Yes
+EMP1400,Sales,Bengaluru,Senior,Female,37,2022-12-02,4.0,106500,No,3.0,4,No
+EMP1401,Sales,Bengaluru,Junior,Female,25,2024-03-21,2.7,34500,No,4.0,5,No
+EMP1402,Human Resources,Gandhinagar,Senior,Female,29,14 Feb 2017,9.8,85500, YES ,4.0,3,No
+EMP1403,ENGINEERING,bangalore,Senior,Male,39,20 Sep 2023,3.2,INR 132000,No,3.0,4,No
+EMP1404,Finance,Gandhinagar,Mid-Level,Female,30,26 Apr 2024,2.6,68500,No,2.0,4,No
+EMP1405, engineering ,Mumbai,Junior,Female,26,21-09-2019,7.2,56500,No,3.0,3,No
+EMP1406,Engineering,Bengaluru,Junior,Female,23,14-08-2026,0.3,61500,Yes,3.0,3,No
+EMP1407,FINANCE,mumbai ,Senior,Female,30,22-03-2021,5.7,129500,No,2.0,3,No
+EMP1408,SALES,bangalore,Mid-Level,Male,28,09 Jan 2019,7.9,59500,Yes,3.0,5,Yes
+EMP1409,Human Resources, BOMBAY,Junior,Male,24,27 Oct 2020,6.1,31000,No,4.0,3,No
+EMP1410,Finance  ,Bengaluru,Junior,Male,22,09-07-2022,4.4," 54,500 ",No,3.0,3,No
+EMP1411,Operations,Gandhinagar,Junior,Female,29,2025-10-26,1.1,30000,No,2.0,3,No
+EMP1412,Engineering,Bengaluru,Mid-Level,Male,33,08-01-2024,2.9,93500,Yes,2.0,3,Yes
+EMP1413,Sales,Bengaluru,Lead,Female,29,28 Apr 2021,5.6,112500,No,3.0,3,No
+EMP1414,Engineering,Gandhinagar,Mid-Level,Male,31,19 Sep 2024,2.2,91000,No,2.0,5,Yes
+EMP1415,SALES,Bengaluru,Junior,Male,25,22 Mar 2020,6.7," 43,500 ",No,2.0,4,No
+EMP1416,Engineering  ,Gandhinagar,Mid-Level,Male,29,2017-02-14,9.8,80000,No,3.0,3,Yes
+EMP1417,Engineering,Mumbai,Senior,Male,37,27 Oct 2023,3.1,149000,No,,3,No
+EMP1418,Finance,Mumbai,Mid-Level,Female,30,2024-04-26,2.6,68500,No,1.0,3,No
+EMP1419,ENGINEERING,bangalore,Senior,Female,31,20-09-2023,3.2,151000,No,4.0,3,No
+EMP1420,Sales,Gandhinagar,Junior,Male,21,08-01-2022,4.9,41500,yes,2.0,4,No
+EMP1421,Human Resources,Mumbai,Mid-Level,Male,33,28-04-2019,7.6,64500,No,1.0,3,No
+EMP1422,Sales,Bengaluru,Junior,Male,28,2021-12-02,5.0,36000,Yes,3.0,3,No
+EMP1423,Finance  ,Bengaluru,Mid-Level,Male,31,2022-12-02,4.0,INR 89500, NO,4.0,3,No
+EMP1424,Engineering,Bengaluru,Senior,Male,37,2018-06-04,8.5,118500,No,4.0,3,No
+EMP1425,Sales  , BOMBAY,Senior,Male,36,02-12-2021,5.0,91000,No,4.0,3,No
+EMP1426,Finance,Banglore,Senior,Female,35,2022-09-20,4.2,116000,Yes,3.0,2,No
+EMP1427,Sales  ,Bengaluru,Senior,Female,28,08-01-2023,3.9,104500,N,3.0,3,Yes
+EMP1428,Finance  ,Banglore,Junior,Female,24,21 Mar 2024,2.7,55000,No,2.0,5,No
+EMP1429,Human Resources,Gandhinagar,Junior,Female,23,12-02-2026,0.8,37500,N,2.0,3,Yes
+EMP1430,Sales,mumbai ,Junior,Male,25,08 Jan 2023,3.9,37500,No,3.0,4,No
+EMP1431, engineering ,Mumbai,Senior,Male,33,20-09-2022,4.2,"₹147,000",No,2.0,2,Yes
+EMP1432,SALES,Bengaluru,Lead,Female,39,2017-02-14,9.8,143500,No,3.0,5,Yes
+EMP1433,Finance,Bengaluru,Junior,Female,24,01-12-2025,1.0,41000,No,4.0,2,No
+EMP1434,Engineering  ,Mumbai,Junior,Male,26,19 Sep 2024,2.2,55500,No,2.0,3,No
+EMP1435,SALES, GANDHINAGAR,Senior,Female,33,22 Mar 2021,5.7," 83,000 ",No,2.0,4,No
+EMP1436, human resources ,Bengaluru,Junior,Male,23,2024-07-08,2.4,37000,No,4.0,2,No
+EMP1437,Engineering  ,Bengaluru,Lead,Male,38,10 Jul 2018,8.4,"₹189,000",No,3.0,3,No
+EMP1438,Operations,Bengaluru,Senior,Male,37,09-07-2023,3.4,77500,No,4.0,3,No
+EMP1439,Human Resources,Mumbai,Junior,Male,28,2025-12-01,1.0,41000,No,1.0,4,No
+EMP1440,Sales,Bengaluru,Senior,Male,35,28 Apr 2019,7.6,91000, YES ,2.0,2,Yes
+EMP1441,Operations,Mumbai  ,Junior,Male,27,2020-01-09,6.9,29000,No,1.0,3,Yes
+EMP1442,Engineering,Gandhinagar,Lead,Male,34,14 Feb 2017,9.8,INR 179500, NO,4.0,4,No
+EMP1443,OPERATIONS,Mumbai  ,Junior,Female,23,2022-10-27,4.1,34000,No,3.0,3,No
+EMP1444,Operations,Banglore,Junior,Male,26,08 Jan 2024,2.9,INR 28000,Yes,4.0,3,Yes
+EMP1445,OPERATIONS,  BENGALURU ,Senior,Male,30,2022-09-20,4.2,74500,No,2.0,2,No
+EMP1446,Operations,Gandhinagar,Junior,Male,27,26-04-2025,1.6,32500,No,4.0,3,No
+EMP1447,Engineering,Bengaluru,Junior,Female,24,2017-02-14,9.8,65000,Yes,4.0,5,No
+EMP1448,Engineering,Bengaluru,Mid-Level,Male,28,09 Jul 2025,1.4,91000,Yes,,3,No
+EMP1449, operations , GANDHINAGAR,Senior,Male,39,2017-02-14,9.8,72500,Yes,3.0,3,No
+EMP1450,OPERATIONS,Gandhinagar,Junior,Female,23,22-09-2017,9.2,35000,No,3.0,5,No
+EMP1451,Engineering,  BENGALURU ,Junior,Female,27,22-09-2017,9.2,52500,No,2.0,4,Yes
+EMP1452,Human Resources,Bengaluru,Lead,Female,40,14-02-2017,9.8,118000,No,3.0,3,No
+EMP1453,Sales,Bengaluru,Junior,Female,21,26 Apr 2025,1.6,"₹38,500",No,4.0,4,No
+EMP1454,Engineering  ,Gandhinagar,Mid-Level,Female,30,22 Mar 2021,5.7,"₹81,000",No,3.0,3,No
+EMP1455,Sales,Gandhinagar,Lead,Male,36,2021-03-22,5.7,INR 113000,No,3.0,4,No
+EMP1456,Human Resources,Bengaluru,Senior,Male,37,10-07-2019,7.4,96000,No,2.0,2,No
+EMP1457,Sales,Banglore,Mid-Level,Female,26,2024-02-14,2.8,55500,Yes,1.0,2,Y
+EMP1458,Human Resources,Gandhinagar,Mid-Level,Male,35,26-04-2025,1.6,60500,Yes,1.0,4,Yes
+EMP1459,Operations,bangalore,Mid-Level,Male,32,20 Sep 2023,3.2,60500,No,1.0,3,Y
+EMP1460,Engineering,Gandhinagar,Senior,Female,38,2023-02-13,3.8,144500,Yes,3.0,5,No
+EMP1461,ENGINEERING,Gandhinagar,Mid-Level,Male,28,23 Mar 2018,8.7,INR 94500,Yes,3.0,4,No
+EMP1462,Engineering,Gandhinagar,Junior,Male,25,2024-02-14,2.8,67000,No,3.0,3,Yes
+EMP1463,Operations,Bengaluru,Junior,Female,24,2025-02-12,1.8,"₹36,000",No,4.0,5,No
+EMP1464,Finance,Gandhinagar,Mid-Level,Male,32,03-06-2023,3.5,76000,No,3.0,3,No
+EMP1465,Engineering,Bengaluru,Junior,Female,23,2026-02-12,0.8,65000,No,2.0,4,No
+EMP1466,Human Resources,Bengaluru,Mid-Level,Male,35,08-07-2024,2.4,56500,No,3.0,3,No
+EMP1467,Sales  ,Gandhinagar,Mid-Level,Male,24,22-03-2022,4.7,INR 67000,Yes,2.0,4,No
+EMP1468,Engineering, GANDHINAGAR,Junior,Male,26,2020-10-27,6.1,59500,No,3.0,3,No
+EMP1469,Operations  ,Gandhinagar,Mid-Level,Male,29,2025-02-12,1.8,"₹54,000",No,3.0,3,No
+EMP1470,Engineering,Gandhinagar,Mid-Level,Female,30,02-12-2023,3.0,101000,No,3.0,3,No
+EMP1042, engineering ,Gandhinagar,Mid-Level,Male,29,2018-01-09,8.9," 96,500 ",No,3.0,3,Yes
+EMP0185,Finance,Mumbai,Mid-Level,Male,31,2017-02-14,9.8,75000,yes,2.0,3,No
+EMP1223,Finance  ,Gandhinagar,Mid-Level,Non-Binary,21,13-02-2022,4.8,86500,Yes,1.0,3,No
+EMP0068,Operations,Bengaluru,Junior,Female,28,02-12-2023,3.0,36500,Yes,4.0,3,Yes
+EMP0221, engineering ,Mumbai,Senior,Female,35,02-12-2020,6.0,"₹126,500",No,3.0,3,No
+EMP0495,Operations,bangalore,Mid-Level,Female,32,26 Oct 2024,2.1,61000,Yes,1.0,3,Y
+EMP0431,Engineering,Bengaluru,Mid-Level,Non-Binary,21,2024-03-21,2.7,INR 97000,No,3.0,3,No
+EMP0241,Sales  ,Mumbai,Junior,Male,26,2023-12-02,3.0,41500,Yes,3.0,5,No
+EMP0219,Engineering,Mumbai,Senior,Female,37,27 Apr 2023,3.6,130500,No,1.0,4,No
+EMP0050,Engineering,Bengaluru,Mid-Level,Male,29,02 Dec 2020,6.0,96500,Yes,4.0,2,Yes
+EMP0666,Sales,gandinagar,Senior,Female,33,2018-10-28,8.1,93500,no,3.0,4,No
+EMP0927,Sales,Bengaluru,Mid-Level,Male,30,2025-04-26,1.6,72000,N,3.0,4,Yes
+EMP0618,Finance,Bengaluru,Senior,Male,32,2019-12-03,7.0,101500,No,2.0,3,No
+EMP0362, finance ,Banglore,Lead,Female,39,02 Dec 2020,6.0," 167,500 ",Yes,1.0,4,No
+EMP1424,Engineering,Bengaluru,Senior,Male,37,2018-06-04,8.5,118500,No,4.0,3,No
+EMP1245,Engineering,Mumbai,Junior,Male,24,14-02-2024,2.8,65500,No,3.0,5,No
+EMP1251,Human Resources,Gandhinagar,Mid-Level,Female,28,09-07-2025,1.4,54500,Yes,4.0,3,No
+EMP0753,Engineering,Gandhinagar,Junior,Male,26,22 Mar 2020,6.7,62500,Yes,1.0,3,No
+EMP0272,Sales,bangalore,Junior,Male,24,2025-06-02,1.5,-41500,N,2.0,4,No
+EMP1056,Operations  ,Bengaluru,Mid-Level,Male,26,2023-12-02,3.0,57000, YES ,4.0,5,No
+EMP0260,Engineering,Mumbai,Junior,Female,26,02-06-2026,0.5,59000,Yes,4.0,3,No
+EMP0429,Operations,Bengaluru,Mid-Level,Female,30,09-07-2025,1.4,60000,Yes,2.0,3,Yes
+EMP1027,Engineering,Mumbai,Mid-Level,Male,26,14-02-2017,9.8,94000,No,3.0,4,No
+EMP0278,Operations,Mumbai,Senior,Male,30,14-02-2017,9.8,INR 74000,Yes,4.0,4,No
+EMP1106,Engineering,Mumbai,Mid-Level,Male,28,2024-10-26,2.1,INR 94000,Y,3.0,4,No
+EMP1117,Engineering  ,Bengaluru,Junior,Female,23,26-10-2025,1.1,"₹50,000",No,4.0,3,No
+EMP0671,Operations,Gandhinagar,Mid-Level,Male,28,08-07-2024,2.4,60000,Yes,3.0,5,No
+EMP0620,Engineering,Bengaluru,Lead,Female,35,20-09-2021,5.2,155000,No,4.0,3,No
+EMP1047,Engineering,Mumbai,Senior,Male,32,27-10-2022,4.1,133500,no,4.0,5,No
+EMP0248,Finance,Bengaluru,Senior,Male,34,2023-01-08,3.9,105500,No,2.0,3,No
+EMP1260,ENGINEERING,Gandhinagar,Junior,Female,26,2025-06-02,1.5,67000,No,3.0,4,No
+EMP0734,Engineering,Mumbai,Junior,Male,26,2023-02-13,3.8,62000,Yes,1.0,3,Yes
+EMP0583,Engineering,Bengaluru,Junior,Male,27,2026-01-07,0.9,INR 53000,No,3.0,4,No
+EMP0465,Human Resources,Bengaluru,Junior,Male,25,02 Jun 2026,0.5,32500,No,2.0,4,No
+EMP1237,Operations,Mumbai,Junior,Female,25,09 Jul 2025,1.4,36500,No,1.0,5,Yes
+EMP0705,Engineering, GANDHINAGAR,Lead,Female,32,14-02-2017,9.8,164000,Yes,1.0,2,No
+EMP1041,Engineering  ,Bengaluru,Senior,Female,32,14-02-2017,9.8,142500,Yes,1.0,3,No
+EMP0865,SALES,Gandhinagar,Junior,Male,29,01-12-2024,2.0,46000,Yes,3.0,3,No
+EMP0052,Operations,mumbai ,Mid-Level,Male,28,20 Sep 2021,5.2," 59,500 ",No,1.0,3,No
+EMP1308,Finance,Gandhinagar,Mid-Level,Female,31,2019-08-16,7.3,86000,Yes,3.0,5,No
+EMP0169,Engineering,Bengaluru,Senior,Female,31,2017-08-16,9.3,INR 146500,No,3.0,5,No
+EMP1095, sales ,Mumbai,Mid-Level,Male,33,2022-12-02,4.0,62000,No,4.0,5,No
+EMP1114,Finance,Mumbai,Senior,Female,37,02 Dec 2022,4.0,113000,No,1.0,2,No
+EMP0766,HUMAN RESOURCES,Gandhinagar,Senior,Female,32,09 Jan 2019,7.9,86000,No,2.0,4,No
+EMP0364,Engineering,mumbai ,Junior,Male,23,10-07-2017,9.4,67000,No,1.0,5,Yes
+EMP0262,Engineering,Mumbai  ,Mid-Level,Male,31,14-02-2017,9.8,INR 93000,No,4.0,4,No
+EMP0947,Engineering,Gandhinagar,Junior,Male,25,26-04-2024,2.6,"₹63,500",No,4.0,2,No
+EMP0592,Operations,bangalore,Senior,Male,30,08-01-2022,4.9,77500,No,2.0,3,No
+EMP0529,Engineering,Mumbai,Mid-Level,Male,32,14 Feb 2024,2.8,100500,No,2.0,4,No
+EMP0893,Finance  ,Mumbai,Mid-Level,Female,31,19 Sep 2024,2.2,66000,No,1.0,2,Yes
+EMP0430,Operations, BOMBAY,Mid-Level,Male,30,13-02-2021,5.8,53500,No,1.0,2,Yes
+EMP0310,ENGINEERING,Banglore,Junior,Non-Binary,28,02 Jun 2025,1.5,57000,Yes,2.0,5,No
+EMP0124,Sales,Bengaluru,Mid-Level,Male,29,2021-09-20,5.2,55500,Yes,1.0,4,Yes
+EMP0965,Operations,Mumbai,Junior,Male,26,28-10-2018,8.1,29500,No,3.0,3,No
+EMP1220,Engineering,  BENGALURU ,Junior,Male,21,2023-08-15,3.3,53000,No,3.0,5,No
